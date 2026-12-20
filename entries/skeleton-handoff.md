@@ -1,0 +1,29 @@
+---
+id: "skeleton-handoff"
+title: "Skeleton-to-content handoff"
+kind: "pattern"
+summary: "Reveal loaded content through the loading shimmer."
+tags: ["animation", "microinteraction", "loading"]
+aliases: []
+status: "mapped"
+source_ids: ["S001"]
+updated: "2026-12-20"
+---
+
+# Skeleton-to-content handoff
+
+## What it does
+
+Coordinate the loading overlay with the ready state instead of swapping two unrelated surfaces.
+
+## Apply it
+
+Suggested implementation approach: specify the resting, active, interrupted and completed states first. Use the project's existing stack and provide a reduced-motion version with the same meaning. Exact durations and curves are not supplied as verified values.
+
+## Evidence and next research
+
+[S001](../sources/S001.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+## Related
+
+[Geometry-matched skeleton](geometry-matched-skeleton.md).

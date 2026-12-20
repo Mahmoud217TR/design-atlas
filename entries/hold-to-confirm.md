@@ -1,0 +1,29 @@
+---
+id: "hold-to-confirm"
+title: "Hold to confirm"
+kind: "pattern"
+summary: "Require a sustained press with reversible progress."
+tags: ["animation", "microinteraction", "confirmation", "destructive-actions"]
+aliases: []
+status: "mapped"
+source_ids: ["S001"]
+updated: "2026-12-20"
+---
+
+# Hold to confirm
+
+## What it does
+
+Progress accumulates during a press and reverses if released before completion. Activate only once the threshold is met.
+
+## Apply it
+
+Suggested implementation approach: specify the resting, active, interrupted and completed states first. Use the project's existing stack and provide a reduced-motion version with the same meaning. Exact durations and curves are not supplied as verified values.
+
+## Constraints
+
+Provide a keyboard-operable alternative and clear cancellation. A hold gesture does not replace server-side authorization or an undo policy.
+
+## Evidence and next research
+
+[S001](../sources/S001.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.

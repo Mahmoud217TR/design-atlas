@@ -1,0 +1,19 @@
+# Changes
+
+## 2026-12-20 — Component handoff update
+
+- Added source S046: one new documentation checklist, three enriched existing entries, and a scope clarification for action labels. No duplicate concepts created.
+- Catalog now contains 135 concepts across 46 sources.
+- Prepared the collection for the owner-created public repository; the earlier ZIP remains a historical snapshot.
+
+## 2026-12-20 — Initial intake
+
+- Named the collection **Design Atlas** at the owner's request; suggested public repository slug: `design-atlas`.
+- Registered 48 submitted URLs as 45 unique sources. The second batch repeated three links; they did not create duplicate source records.
+- Created 134 atomic concept records: interaction patterns, principles, one messaging framework, a critique checklist and resource references.
+- Merged recurring rolling-number, contrast, active-indicator, validation, grouping, palette and success-feedback concepts across sources.
+- Preserved important distinctions: a loading placeholder's geometry differs from its animated handoff; Fitts's principle differs from a concrete hit-area implementation; a library reference differs from an interaction technique.
+- Read public captions for all sources and sampled selected visible video frames. No complete audiovisual inspection or implementation test is claimed. Twenty-four sources need additional extraction; the others are mapped at caption level. Resource identities and licenses remain research leads unless explicitly checked.
+- Added AGENTS.md intake rules, metadata templates, generated Markdown indexes, standard-library filtering and validation, related-concept links and a measured format comparison.
+- Verified multi-tag AND, tag OR groups, exclusions, alias queries, kind/status filters, limits and empty results. Validated metadata, unique IDs/URLs, local links and generated catalog consistency.
+- Public repository creation remains pending authentication/capability. This saved bundle is a reviewable initial snapshot, not evidence of a published GitHub repository.
