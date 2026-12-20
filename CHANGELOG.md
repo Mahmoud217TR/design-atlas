@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-12-20 — Twenty-one-source interaction and resource intake
+
+- Added S084–S104 for twenty-one unique Instagram links; the later repeated sidebar link resolves to S100. Preserved four owner-selected carousel locators.
+- Added 93 atomic concept/reference records; enriched 23 existing records and added provenance to 19 other existing records without duplicating their mechanics.
+- Inspected ten palette images, six component study slides, three design-system screenshots and a complete fifteen-card poster, plus captions and selected frames for the reels. Scoped each source’s evidence and unfinished timeline review explicitly.
+- Mapped AI interaction states, mobile feedback, motion/typography principles, usability refinements, expressive effects, card surfaces and component/library references. Kept overlapping navigation skins in the existing indicator/material notes.
+- Checked primary text for four component libraries and three design systems; retained unidentified advertised items, incomplete hero/navigation lists, attribution relationships and numerical claims as explicit gaps.
+- Catalog now contains 282 concept/reference entries across 104 unique sources.
+
 ## 2026-12-20 — Interface carousel intake
 
 - Inspected all twelve slides of S083: cover, ten design examples and closing prompt.

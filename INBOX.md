@@ -1,6 +1,6 @@
 # Pending source extraction
 
-The collection now records 56 unique Instagram sources, 15 Dribbble shots and 12 website/type references (83 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
+The collection now records 77 unique Instagram sources, 15 Dribbble shots and 12 website/type references (104 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
 
 Dribbble references and inspected carousel examples are indexed in [Design references](DESIGNS.md). The Dribbble media and animation still await visual review; S083 was inspected across all twelve still slides. Website/type resources are indexed in [Reference websites](WEBSITES.md). Do not infer an implementation stack from a title, still image or marketing copy.
 
@@ -42,6 +42,23 @@ Dribbble references and inspected carousel examples are indexed in [Design refer
 ## Carousel attribution and implementation gaps
 
 - [S083: Ten interface compositions](sources/S083.md) — All ten designs mapped from still images; original designers, live sites, responsive states and interactions remain unverified. Repeated brand labels are separated by section purpose.
+
+## Current 17-source batch gaps
+
+- [S084](sources/S084.md), [S085](sources/S085.md), [S088](sources/S088.md), [S089](sources/S089.md), [S092](sources/S092.md), [S093](sources/S093.md), [S094](sources/S094.md), [S095](sources/S095.md), [S096](sources/S096.md): captions and overview frames mapped. Exact timelines, gated code and unshown states remain unverified. S085’s velocity-slider behavior remains partial.
+- [S086](sources/S086.md): ten palette images read, including the selected blue slide; accessible token roles still require choosing actual foreground/background pairs.
+- [S087](sources/S087.md): all six component identities and sampled slide visuals mapped, including selected warp carousel. Full video timelines, exact component URLs, licenses and two caption/display-name credit relationships remain unverified.
+- [S090](sources/S090.md), [S097](sources/S097.md), [S098](sources/S098.md), [S100](sources/S100.md): full caption lists mapped with sampled frames; remaining demonstrations were not reviewed end to end. S098 numerical claims are unverified.
+- [S091](sources/S091.md): six library identities mapped; seventh advertised identity unknown. Primary page text checked for four; Cult UI/Eldora UI identity details and all adoption/license checks remain unfinished.
+- [S099](sources/S099.md): two navigation frames mapped; seven advertised variants remain unextracted.
+- The repeated Dg_5UqMBoK8 submission is one source, S100. No duplicate record was added.
+
+## Four added sources
+
+- [S101](sources/S101.md): three design-system screenshots mapped, including selected Fluent 2 slide. Primary documentation supports identity and token distinctions; adoption and licensing review remains unfinished.
+- [S102](sources/S102.md): seventeen hero labels identified; three final labels, direct example URLs and full motion remain unextracted. Supported media download was canceled; browser-frame evidence is recorded explicitly.
+- [S103](sources/S103.md): complete twenty-item caption list mapped. Two combined effects need visual clarification; full timeline, project code and browser translations remain unverified.
+- [S104](sources/S104.md): all fifteen card treatments visible in a single poster, kept as surface variants rather than duplicate interactions.
 
 ## Website inspection gap
 

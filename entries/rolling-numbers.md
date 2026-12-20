@@ -6,7 +6,7 @@ summary: "Roll digit columns to a new numeric value."
 tags: ["animation", "microinteraction", "css", "numbers"]
 aliases: ["odometer", "rolling counter", "animated digits"]
 status: "mapped"
-source_ids: ["S003", "S026"]
+source_ids: ["S003", "S026", "S103"]
 updated: "2026-12-20"
 ---
 
@@ -31,3 +31,10 @@ Check support and exact arithmetic for negatives, decimals, localization and dig
 ## Related
 
 [Ease motion deliberately](easing.md), [Frequency-sensitive animation](frequency-sensitive-motion.md).
+
+
+## Further source context
+
+The caption includes a numeric count-up reference. This establishes another animated-number use case, not evidence that the video uses digit columns. Choose value interpolation or rolling presentation deliberately; the existing column technique is not implied by the new source.
+
+Evidence: [S103](../sources/S103.md). This does not verify a working implementation.

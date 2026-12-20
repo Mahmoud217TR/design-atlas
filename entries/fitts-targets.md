@@ -6,7 +6,7 @@ summary: "Consider how far and how precisely users must point."
 tags: ["ux", "interaction-design"]
 aliases: []
 status: "mapped"
-source_ids: ["S009"]
+source_ids: ["S009", "S094"]
 updated: "2026-12-20"
 ---
 
@@ -27,3 +27,6 @@ Suggested application: adapt this concept to the actual task and content, then c
 ## Related
 
 [Comfortable hit areas](touch-target-sizing.md).
+
+
+Additional overlapping source evidence: [S094](../sources/S094.md). No distinct behavior was established beyond the existing scope.

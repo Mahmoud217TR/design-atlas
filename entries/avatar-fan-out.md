@@ -6,7 +6,7 @@ summary: "Spread overlapping avatars for inspection."
 tags: ["animation", "microinteraction"]
 aliases: []
 status: "mapped"
-source_ids: ["S003"]
+source_ids: ["S003", "S093"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,10 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Evidence and next research
 
 [S003](../sources/S003.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+## Additional source variation
+
+The inbox study presents grouped recipients as an inspection target. Keep every recipient discoverable and distinguish decorative avatar movement from revealing actual recipient identity.
+
+Evidence: [S093](../sources/S093.md). These observations do not verify code, timing or production behavior.

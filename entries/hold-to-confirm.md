@@ -6,7 +6,7 @@ summary: "Require a sustained press with reversible progress."
 tags: ["animation", "microinteraction", "confirmation", "destructive-actions"]
 aliases: []
 status: "mapped"
-source_ids: ["S001"]
+source_ids: ["S001", "S093"]
 updated: "2026-12-20"
 ---
 
@@ -27,3 +27,10 @@ Provide a keyboard-operable alternative and clear cancellation. A hold gesture d
 ## Evidence and next research
 
 [S001](../sources/S001.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+## Additional source variation
+
+The inbox overview applies a sustained press to draft deletion. Keep progress cancelable before completion and provide an equivalent accessible confirmation route.
+
+Evidence: [S093](../sources/S093.md). These observations do not verify code, timing or production behavior.

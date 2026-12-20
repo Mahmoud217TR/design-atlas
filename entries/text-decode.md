@@ -6,7 +6,7 @@ summary: "Resolve temporary character noise into readable text."
 tags: ["animation", "microinteraction"]
 aliases: []
 status: "mapped"
-source_ids: ["S003"]
+source_ids: ["S003", "S103"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,10 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Evidence and next research
 
 [S003](../sources/S003.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+## Further source context
+
+The caption repeats noise-to-text resolution and adds a marker-accompanied variant. Keep both in the same resolution family; the marker’s exact movement was not inspected.
+
+Evidence: [S103](../sources/S103.md). This does not verify a working implementation.

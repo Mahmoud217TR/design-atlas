@@ -4,9 +4,9 @@ title: "Before-and-after comparison"
 kind: "pattern"
 summary: "Present two states so differences are easy to inspect."
 tags: ["comparison", "layout"]
-aliases: []
+aliases: ["before after hero", "comparison slider"]
 status: "mapped"
-source_ids: ["S082"]
+source_ids: ["S082", "S097"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,10 @@ This is an interpretation of a named thumbnail, not a recovered implementation. 
 ## Evidence
 
 [S082](../sources/S082.md). Read those records for inspection scope.
+
+
+## Additional source variation
+
+The caption describes a draggable dividing line that wipes between two hero states. Keep an accessible alternative for setting the divider and clearly label which states are compared.
+
+Evidence: [S097](../sources/S097.md). These observations do not verify code, timing or production behavior.

@@ -6,7 +6,7 @@ summary: "Open a panel from its triggering control."
 tags: ["animation", "microinteraction", "navigation", "popover"]
 aliases: []
 status: "mapped"
-source_ids: ["S001", "S002"]
+source_ids: ["S001", "S002", "S094", "S096"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,10 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Evidence and next research
 
 [S001](../sources/S001.md), [S002](../sources/S002.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+## Additional source variation
+
+The motion overview reinforces trigger-aware origins. The menu poster describes dots from a kebab trigger becoming action icons in its popover. Preserve a clear relationship to the trigger and manage focus independently of the visual transformation.
+
+Evidence: [S094](../sources/S094.md), [S096](../sources/S096.md). These observations do not verify code, timing or production behavior.

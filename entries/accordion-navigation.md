@@ -1,16 +1,16 @@
 ---
 id: "accordion-navigation"
-title: "Accordion navigation"
+title: "Accordion disclosure groups"
 kind: "pattern"
-summary: "Expand groups within a navigation column."
-tags: ["navigation", "sidebar"]
-aliases: []
+summary: "Expand related navigation or content in place."
+tags: ["navigation", "sidebar", "content", "disclosure"]
+aliases: ["accordion navigation", "content accordion"]
 status: "mapped"
-source_ids: ["S008"]
+source_ids: ["S008", "S085", "S100"]
 updated: "2026-12-20"
 ---
 
-# Accordion navigation
+# Accordion disclosure groups
 
 ## What it does
 
@@ -23,3 +23,13 @@ Suggested application: adapt this concept to the actual task and content, then c
 ## Evidence and next research
 
 [S008](../sources/S008.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+## Additional source variation
+
+The overview applies the same in-place group disclosure to shipping, returns and warranty content. Use a labeled toggle with a clear expanded state; preserve destination semantics for navigation links and content semantics for detail panels.
+
+Evidence: [S085](../sources/S085.md). These observations do not verify code, timing or production behavior.
+
+
+Additional overlapping source evidence: [S100](../sources/S100.md). No distinct behavior was established beyond the existing scope.

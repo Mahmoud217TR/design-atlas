@@ -6,7 +6,7 @@ summary: "Measure foreground/background contrast instead of guessing."
 tags: ["accessibility", "color", "typography"]
 aliases: ["gray text", "WCAG contrast"]
 status: "researched"
-source_ids: ["S030", "S042"]
+source_ids: ["S030", "S042", "S090"]
 updated: "2026-12-20"
 ---
 
@@ -35,3 +35,10 @@ W3C SC 1.4.3: normal text requires at least 4.5:1; large text at least 3:1, with
 ## Related
 
 [Base and accent color roles](base-and-accent-palette.md).
+
+
+## Additional source variation
+
+The usability caption extends the review to every interaction state. Check actual foreground/background pairings in hover, focus, selected, loading and error states. The existing researched scope remains the linked text-contrast standard; this extra reel has not been independently audited.
+
+Evidence: [S090](../sources/S090.md). These observations do not verify code, timing or production behavior.

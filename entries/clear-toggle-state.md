@@ -6,7 +6,7 @@ summary: "Make the current setting understandable at a glance."
 tags: ["settings", "ux", "content", "accessibility", "switch", "visual-style"]
 aliases: ["liquid glass toggle", "skeuomorphic switch", "neumorphic toggle", "pixel switch", "gooey toggle"]
 status: "mapped"
-source_ids: ["S036", "S046", "S073"]
+source_ids: ["S036", "S046", "S073", "S093"]
 updated: "2026-12-20"
 ---
 
@@ -37,3 +37,10 @@ Name the setting itself, such as Email notifications, rather than a changing Ena
 The caption supplies eight skins: liquid glass, metal skeuomorphism, neumorphism, neo-brutalism, pixel, day/night, gooey and tactile 3D. Preserve one switch behavior and clear state across those visual variants; they are not eight new interaction mechanisms. Exact rendering and motion were not inspected.
 
 Additional evidence: [S073](../sources/S073.md).
+
+
+## Additional source variation
+
+The inbox study applies a soft-surface switch to muting alerts. Keep the current mute state explicit; a pressed shadow alone must not carry the meaning.
+
+Evidence: [S093](../sources/S093.md). These observations do not verify code, timing or production behavior.

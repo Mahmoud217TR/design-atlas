@@ -4,9 +4,9 @@ title: "Pill-to-menu morph"
 kind: "pattern"
 summary: "Transform compact pill navigation into a menu."
 tags: ["animation", "navigation", "menus"]
-aliases: []
+aliases: ["button to panel"]
 status: "mapped"
-source_ids: ["S018"]
+source_ids: ["S018", "S096"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,10 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Evidence and next research
 
 [S018](../sources/S018.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+## Additional source variation
+
+The menu poster applies the same enclosing-surface transformation to a small action button becoming an options panel. Preserve the trigger’s spatial identity while content enters, and keep collapsed items out of the focus order.
+
+Evidence: [S096](../sources/S096.md). These observations do not verify code, timing or production behavior.

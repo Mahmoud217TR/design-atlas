@@ -6,7 +6,7 @@ summary: "Keep duration appropriate to distance and frequency."
 tags: ["ux", "interaction-design", "animation"]
 aliases: []
 status: "mapped"
-source_ids: ["S009"]
+source_ids: ["S009", "S094"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,6 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Evidence and next research
 
 [S009](../sources/S009.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+Additional overlapping source evidence: [S094](../sources/S094.md). No distinct behavior was established beyond the existing scope.

@@ -1,0 +1,34 @@
+---
+id: "staggered-reveal"
+title: "Staggered reveal"
+kind: "pattern"
+summary: "Offset related item entrances to establish a readable sequence."
+tags: ["animation", "lists", "hierarchy"]
+aliases: []
+status: "mapped"
+source_ids: ["S094", "S096", "S103"]
+updated: "2026-12-20"
+---
+
+# Staggered reveal
+
+## Source observation
+
+The motion overview names staggering; the command-palette poster describes results arriving in a stagger.
+
+## Adaptation and constraints
+
+Keep the full list usable without waiting through a long cascade. Define interruption and a reduced-motion version with the same reading order.
+
+The adaptation advice is a handoff for future work, not recovered source code. No working implementation has been tested.
+
+## Evidence
+
+[S094](../sources/S094.md), [S096](../sources/S096.md). Read the source records for inspection scope and unfinished extraction.
+
+
+## Further source context
+
+The typography caption applies sequential timing to words. Preserve the semantic reading order and do not make a whole paragraph wait through a decorative word-by-word cascade.
+
+Evidence: [S103](../sources/S103.md). This does not verify a working implementation.

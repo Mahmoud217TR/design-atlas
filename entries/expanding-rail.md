@@ -6,7 +6,7 @@ summary: "Switch between an icon dock and labeled navigation."
 tags: ["navigation", "sidebar", "animation", "dashboard"]
 aliases: []
 status: "mapped"
-source_ids: ["S008", "S002"]
+source_ids: ["S008", "S002", "S100"]
 updated: "2026-12-20"
 ---
 
@@ -31,3 +31,6 @@ Expose the toggle as a real control. A shortcut such as Command-B may conflict w
 ## Related
 
 [Gliding active indicator](active-indicator-glide.md), [Origin-aware popover](origin-aware-popover.md).
+
+
+Additional overlapping source evidence: [S100](../sources/S100.md). No distinct behavior was established beyond the existing scope.

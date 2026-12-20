@@ -4,9 +4,9 @@ title: "Scroll-driven product exploration"
 kind: "pattern"
 summary: "Reveal product views as the page scroll progresses."
 tags: ["animation", "scroll", "3d", "product-presentation", "hero"]
-aliases: []
+aliases: ["exploded product view"]
 status: "partial"
-source_ids: ["S075"]
+source_ids: ["S075", "S097"]
 updated: "2026-12-20"
 ---
 
@@ -27,3 +27,10 @@ Inspect the full walkthrough before choosing image-sequence, video-scrubbing or 
 ## Related
 
 [Product-specific imagery](product-specific-imagery.md).
+
+
+## Additional source variation
+
+A caption describes a scroll-linked exploded product: labeled parts separate and then recombine. The opening frame shows separated layers. This adds a concrete variant to product exploration; asset segmentation, camera, scroll mapping and code are still unknown.
+
+Evidence: [S097](../sources/S097.md). These observations do not verify code, timing or production behavior.

@@ -4,9 +4,9 @@ title: "Perceived responsiveness"
 kind: "principle"
 summary: "Acknowledge input quickly and explain longer work."
 tags: ["ux", "interaction-design"]
-aliases: []
+aliases: ["doherty threshold"]
 status: "mapped"
-source_ids: ["S009"]
+source_ids: ["S009", "S094"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,10 @@ Suggested application: adapt this concept to the actual task and content, then c
 ## Evidence and next research
 
 [S009](../sources/S009.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+## Additional source variation
+
+The overview names the Doherty threshold. Treat it as a prompt to acknowledge input and explain real pending work; it does not establish a universal timing target for every task.
+
+Evidence: [S094](../sources/S094.md). These observations do not verify code, timing or production behavior.

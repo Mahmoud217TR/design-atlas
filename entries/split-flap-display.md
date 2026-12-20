@@ -4,9 +4,9 @@ title: "Split-flap display"
 kind: "pattern"
 summary: "Use a segmented flap metaphor for changing content."
 tags: ["animation", "typography"]
-aliases: []
+aliases: ["split flap headline"]
 status: "partial"
-source_ids: ["S082"]
+source_ids: ["S082", "S097"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,10 @@ This is an interpretation of a named thumbnail, not a recovered implementation. 
 ## Evidence
 
 [S082](../sources/S082.md). Read those records for inspection scope.
+
+
+## Additional source variation
+
+The caption applies the departure-board metaphor to a changing headline word. Keep the final text semantic and readable; exact flap geometry and animation remain unverified.
+
+Evidence: [S097](../sources/S097.md). These observations do not verify code, timing or production behavior.

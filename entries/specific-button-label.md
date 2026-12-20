@@ -6,7 +6,7 @@ summary: "Name the action and what it affects."
 tags: ["buttons", "content", "accessibility"]
 aliases: ["verb object", "button microcopy", "CTA wording"]
 status: "mapped"
-source_ids: ["S045", "S046"]
+source_ids: ["S045", "S046", "S090"]
 updated: "2026-12-20"
 ---
 
@@ -31,3 +31,6 @@ Verb-and-object guidance applies to action buttons. A stateful switch usually be
 ## Related
 
 [Primary action hierarchy](primary-action-hierarchy.md), [Submission pending state](submission-pending-state.md).
+
+
+Additional overlapping source evidence: [S090](../sources/S090.md). No distinct behavior was established beyond the existing scope.

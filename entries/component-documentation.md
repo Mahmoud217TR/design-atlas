@@ -6,7 +6,7 @@ summary: "Document component parts, tokens and content rules for consistent reus
 tags: ["design-systems", "components", "documentation", "handoff"]
 aliases: ["component anatomy", "design specs", "Figma handoff"]
 status: "mapped"
-source_ids: ["S046"]
+source_ids: ["S046", "S101"]
 updated: "2026-12-20"
 ---
 
@@ -35,3 +35,10 @@ The state/interaction checklist is a suggested extension; it was not verified as
 ## Related
 
 [Consistent spacing scale](spacing-scale.md), [Comfortable hit areas](touch-target-sizing.md), [Unambiguous toggle state](clear-toggle-state.md), [Specific action labels](specific-button-label.md).
+
+
+## Further source context
+
+The three design-system references give concrete places to study foundations, component guidance and handoff. Keep the system reference distinct from a single reusable interaction; token roles and documented states belong in the component specification.
+
+Evidence: [S101](../sources/S101.md). This does not verify a working implementation.

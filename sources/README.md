@@ -87,3 +87,24 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S081: Refero Styles directory](S081.md) | Refero | page-mapped | 1 | [Source](https://styles.refero.design/) |
 | [S082: Creative web-page layout vocabulary](S082.md) | davidm_ai | frame-mapped | 12 | [Source](https://www.instagram.com/reel/DhB0EiAgmwQ/) |
 | [S083: Ten interface compositions curated by Creative Vaani](S083.md) | creative_vaani (curator) | carousel-mapped | 11 | [Source](https://www.instagram.com/p/Dba5xP-jLqe/) |
+| [S084: iOS feedback vocabulary](S084.md) | davidm_ai | frame-mapped | 9 | [Source](https://www.instagram.com/reel/DhAZx5xAkoU/) |
+| [S085: Twenty microinteraction examples](S085.md) | davidm_ai | frame-mapped | 20 | [Source](https://www.instagram.com/reel/DgqQ5PBRJsp/) |
+| [S086: Ten tonal palette references](S086.md) | uiuxaadi | carousel-mapped | 1 | [Source](https://www.instagram.com/p/DgZPXN1GE8f/) |
+| [S087: Six selected component references](S087.md) | 21st_dev (curator) | carousel-frame-mapped | 6 | [Source](https://www.instagram.com/p/Dgd89wwmtcv/) |
+| [S088: Twenty AI interface microinteractions](S088.md) | davidm_ai | frame-mapped | 18 | [Source](https://www.instagram.com/reel/DhLHGNlAPQO/) |
+| [S089: Felt tab-bar treatments](S089.md) | ui_motion_prompts | frame-mapped | 2 | [Source](https://www.instagram.com/reel/DgMu_CFBLkf/) |
+| [S090: Ten practical web usability tips](S090.md) | theecommguy | caption-mapped | 10 | [Source](https://www.instagram.com/reel/DgnaAdmC_qd/) |
+| [S091: Animated UI library references](S091.md) | chouaib.ui | partial | 6 | [Source](https://www.instagram.com/p/DgpZsb2iFyH/) |
+| [S092: Six glass navigation treatments](S092.md) | mostafijur100 | frame-mapped | 2 | [Source](https://www.instagram.com/reel/Dg9R3l6hkWq/) |
+| [S093: Tactile inbox microinteraction study](S093.md) | ali.builds.things | frame-mapped | 7 | [Source](https://www.instagram.com/reel/DhH-iOTTrBK/) |
+| [S094: Motion principles and UX heuristics overview](S094.md) | davidm_ai | frame-mapped | 20 | [Source](https://www.instagram.com/reel/Dg59-Ltg-Ld/) |
+| [S095: Glassy navigation tabs V5](S095.md) | code.xr | frame-mapped | 2 | [Source](https://www.instagram.com/reel/DfUifHOTTjE/) |
+| [S096: Six menu open-and-close families](S096.md) | ui_motion_prompts | frame-mapped | 8 | [Source](https://www.instagram.com/reel/DfPXXuZD-1K/) |
+| [S097: Ten expressive website effects](S097.md) | theecommguy | caption-mapped | 10 | [Source](https://www.instagram.com/reel/Dgq1SwyiTUR/) |
+| [S098: Six UX comparison heuristics](S098.md) | motion_ui_interface | caption-mapped | 6 | [Source](https://www.instagram.com/reel/Del7XTgsuwI/) |
+| [S099: Ariakit Recipes navigation studies](S099.md) | ariakitjs | partial | 3 | [Source](https://www.instagram.com/reel/DgGo9CTiYUJ/) |
+| [S100: Eight sidebar-opening families](S100.md) | mdabdurrouf1996 | caption-mapped | 8 | [Source](https://www.instagram.com/reel/Dg_5UqMBoK8/) |
+| [S101: Three design-system references](S101.md) | uidesignmahsa | page-and-frame-mapped | 5 | [Source](https://www.instagram.com/p/DgxsiX6jtip/) |
+| [S102: Animated hero research collection](S102.md) | crownzdesigns | partial | 1 | [Source](https://www.instagram.com/reel/DhESFFfhT0P/) |
+| [S103: Twenty motion typography treatments](S103.md) | mykyta.videoediting | caption-mapped | 16 | [Source](https://www.instagram.com/reel/DgdCjdMx8Fk/) |
+| [S104: Fifteen card surface treatments](S104.md) | uiux.subash | frame-mapped | 4 | [Source](https://www.instagram.com/p/DhC_rNftIgE/) |
