@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-12-20 — Website reference collection
+
+- Added the owner's eleven website/type references as distinct reference records with sources S047–S057; no existing source or concept duplicated.
+- Classified Mona Sans and Hubot Sans as typography references. Stored AuthKit without its tracking query parameter.
+- Added a generated WEBSITES.md subindex, linked from the main catalog, using the website-reference tag.
+- Recorded published-text evidence separately from suggested visual review. Ithaca Protocol remains partial because its body content was not available.
+- Catalog now contains 146 concepts/references across 57 unique sources.
+
 ## 2026-12-20 — Component handoff update
 
 - Added source S046: one new documentation checklist, three enriched existing entries, and a scope clarification for action labels. No duplicate concepts created.

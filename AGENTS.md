@@ -37,7 +37,8 @@ Treat a new Instagram reel, video, article, website or library link sent for thi
 - Keep tags lowercase, concrete and reusable. Reuse existing tags first. Aliases carry synonyms such as odometer/rolling counter. Do not use engagement hashtags as taxonomy automatically.
 - Keep behavioral notes short. Add research and examples inside the existing file when useful; put substantial demos beside it and link them only on demand.
 - Accessibility, reduced motion, keyboard behavior and truthful product claims constrain examples. Decorative effects are optional, not default requirements.
-- README and `sources/README.md` are generated views. Change metadata/source records, then rebuild. Do not maintain a second JSON database by hand.
+- Use `website-reference` for supplied website inspiration and font specimen pages; WEBSITES.md is generated from that tag. Record page-text observations separately from unverified visual or animation details.
+- README, WEBSITES.md and `sources/README.md` are generated views. Change metadata/source records, then rebuild. Do not maintain a second JSON database by hand.
 
 ## Handoff
 

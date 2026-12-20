@@ -1,8 +1,10 @@
 # Pending source extraction
 
-All 46 unique source URLs were opened and their public captions read. Several sampled frames were also inspected. Video-file downloads were canceled by the browser tooling, so no complete video/transcript review is claimed. Do not infer missing list items, algorithms or resource links from titles.
+All 46 unique Instagram source URLs were opened and their public captions read. Several sampled frames were also inspected. Video-file downloads were canceled by the browser tooling, so no complete video/transcript review is claimed. Do not infer missing list items, algorithms or resource links from titles.
 
 49 links were supplied: 30 first, then 18 containing 15 unique new sources, followed by one new component-documentation reel. The three repeated URLs map to S033, S039 and S040.
+
+Eleven additional website/type references are indexed in [Reference websites](WEBSITES.md), bringing the source total to 57. Website mappings use published page text; rendered styling and interactions await a dedicated review.
 
 ## Sources requiring more extraction
 
@@ -30,6 +32,10 @@ All 46 unique source URLs were opened and their public captions read. Several sa
 - [S040: Apple-themed design skill](sources/S040.md) — Skill file, authorship and claimed Apple provenance are unverified.
 - [S043: Build for Good UX part 17](sources/S043.md) — The opening shows a Continue button, but its eventual UX lesson is not yet established.
 - [S044: Six AI-app design fixes](sources/S044.md) — The opening names six app fixes and starts a tab-bar example; exact recommendations remain uninspected.
+
+## Website inspection gap
+
+- [S056: Ithaca Protocol](sources/S056.md) — Only the title was readable; inspect the rendered page before describing its design.
 
 ## Repository
 

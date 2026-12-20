@@ -71,7 +71,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 
 `mapped` = caption/source concept identified; `partial` = important evidence missing; `researched` = specific primary references checked; `tested` = implementation verified. No complete audiovisual review or working-code test is claimed for this initial intake. Some entire source lists remain unextracted.
 
-[Agent intake rules](AGENTS.md) · [Source ledger](sources/README.md) · [Unfinished extraction](INBOX.md) · [Format and token decisions](docs/FORMAT.md) · [Entry template](templates/entry.md)
+[Reference websites](WEBSITES.md) · [Agent intake rules](AGENTS.md) · [Source ledger](sources/README.md) · [Unfinished extraction](INBOX.md) · [Format and token decisions](docs/FORMAT.md) · [Entry template](templates/entry.md)
 
 ## Catalog
 
@@ -79,8 +79,16 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
     source_text = "# Source ledger\n\nOne canonical record per URL. Coverage describes extraction, not implementation quality. All source records disclose their inspection level; do not infer a full video review from a mapped caption.\n\n| Source | Creator | Coverage | Concepts | Original |\n|---|---|---|---|---|\n"
     for s in source_records:
         n = sum(s["id"] in e["source_ids"] for e in records)
-        source_text += f"| [{s['id']}: {cell(s['title'])}]({s['id']}.md) | {cell(s['creator'])} | {s['coverage']} | {n} | [Reel]({s['url']}) |\n"
-    return {ROOT / "README.md": intro + table(records), ROOT / "sources" / "README.md": source_text}
+        source_text += f"| [{s['id']}: {cell(s['title'])}]({s['id']}.md) | {cell(s['creator'])} | {s['coverage']} | {n} | [Source]({s['url']}) |\n"
+    websites = [e for e in records if "website-reference" in e["tags"]]
+    source_by_id = {s["id"]: s for s in source_records}
+    website_text = "# Reference websites\n\nWebsite inspiration, product examples and type specimens saved by the owner. These are references, not extracted interaction techniques. Read the linked note for evidence and future review prompts.\n\nFilter locally with `python3 scripts/catalog.py search --tag website-reference`. Add another tag, such as `branding` or `typography`, to narrow the results. This index is generated from entry metadata.\n\n| Reference note | Original page | Tags | Focus | Status |\n|---|---|---|---|---|\n"
+    for e in websites:
+        source = source_by_id[e["source_ids"][0]]
+        tags = ", ".join(t for t in e["tags"] if t not in {"resources", "website-reference"})
+        values = [f"[{e['title']}](entries/{e['id']}.md)", f"[Visit]({source['url']})", tags, e["summary"], e["status"]]
+        website_text += "| " + " | ".join(cell(v) for v in values) + " |\n"
+    return {ROOT / "README.md": intro + table(records), ROOT / "sources" / "README.md": source_text, ROOT / "WEBSITES.md": website_text}
 
 
 def build():
