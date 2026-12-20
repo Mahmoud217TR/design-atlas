@@ -38,7 +38,8 @@ Treat a new Instagram reel, video, article, website or library link sent for thi
 - Keep behavioral notes short. Add research and examples inside the existing file when useful; put substantial demos beside it and link them only on demand.
 - Accessibility, reduced motion, keyboard behavior and truthful product claims constrain examples. Decorative effects are optional, not default requirements.
 - Use `website-reference` for supplied website inspiration and font specimen pages; WEBSITES.md is generated from that tag. Record page-text observations separately from unverified visual or animation details.
-- README, WEBSITES.md and `sources/README.md` are generated views. Change metadata/source records, then rebuild. Do not maintain a second JSON database by hand.
+- Use `design-reference` for individual visual studies (such as Dribbble shots); use `dribbble` for that source platform. DESIGNS.md is generated from the reference tag. Keep creator attribution and use the numeric shot ID to deduplicate changing URL slugs. Different reference artifacts can share themes without creating duplicate interaction patterns.
+- README, WEBSITES.md, DESIGNS.md and `sources/README.md` are generated views. Change metadata/source records, then rebuild. Do not maintain a second JSON database by hand.
 
 ## Handoff
 

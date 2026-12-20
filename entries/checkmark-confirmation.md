@@ -6,7 +6,7 @@ summary: "Draw a completion mark after an action succeeds."
 tags: ["animation", "microinteraction", "confirmation", "settings"]
 aliases: []
 status: "mapped"
-source_ids: ["S003", "S014", "S036"]
+source_ids: ["S003", "S014", "S036", "S074"]
 updated: "2026-12-20"
 ---
 
@@ -27,3 +27,9 @@ Animate only after confirmed success. A success mark must not silently stand in 
 ## Evidence and next research
 
 [S003](../sources/S003.md), [S014](../sources/S014.md), [S036](../sources/S036.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+## Multi-step authentication context
+
+A new source places the success mark after an OTP step, with the code display visually resolving into the mark. Reuse this confirmation concept while keeping the password-to-OTP handoff as its own transition.
+
+Additional evidence: [S074](../sources/S074.md).

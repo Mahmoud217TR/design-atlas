@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-12-20 — Dribbble and reel intake
+
+- Committed the previously pending fifteen Dribbble references with creator attribution, themes and explicit media-review limits (S058–S072).
+- Registered nine new reels plus Refero Styles (S073–S082). Merged switch styling and action/confirmation overlap into existing records.
+- Added distinct authentication/navigation transitions, product-scroll exploration, surface elevation, type scale and twelve named layout concepts.
+- Kept the unidentified logo workflow and unextracted UX-law list in intake without inventing entries.
+- Added a generated DESIGNS.md index for design references; linked it from the main catalog.
+- Catalog now contains 179 concept/reference entries across 82 unique sources.
+
 ## 2026-12-20 — Website reference collection
 
 - Added the owner's eleven website/type references as distinct reference records with sources S047–S057; no existing source or concept duplicated.

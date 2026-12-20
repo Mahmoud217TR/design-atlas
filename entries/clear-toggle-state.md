@@ -3,10 +3,10 @@ id: "clear-toggle-state"
 title: "Unambiguous toggle state"
 kind: "pattern"
 summary: "Make the current setting understandable at a glance."
-tags: ["settings", "ux", "content", "accessibility"]
-aliases: []
+tags: ["settings", "ux", "content", "accessibility", "switch", "visual-style"]
+aliases: ["liquid glass toggle", "skeuomorphic switch", "neumorphic toggle", "pixel switch", "gooey toggle"]
 status: "mapped"
-source_ids: ["S036", "S046"]
+source_ids: ["S036", "S046", "S073"]
 updated: "2026-12-20"
 ---
 
@@ -31,3 +31,9 @@ Name the setting itself, such as Email notifications, rather than a changing Ena
 ## Related
 
 [Squashing toggle](toggle-squash.md), [Drawn success confirmation](checkmark-confirmation.md).
+
+## Visual-treatment variants
+
+The caption supplies eight skins: liquid glass, metal skeuomorphism, neumorphism, neo-brutalism, pixel, day/night, gooey and tactile 3D. Preserve one switch behavior and clear state across those visual variants; they are not eight new interaction mechanisms. Exact rendering and motion were not inspected.
+
+Additional evidence: [S073](../sources/S073.md).

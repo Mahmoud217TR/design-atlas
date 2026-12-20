@@ -61,3 +61,28 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S055: Noon AI reference page](S055.md) | Noon AI | page-mapped | 1 | [Source](https://www.noon.ai/) |
 | [S056: Ithaca Protocol reference page](S056.md) | Ithaca Protocol | partial | 1 | [Source](https://www.ithacaprotocol.io/) |
 | [S057: Raycast reference page](S057.md) | Raycast | page-mapped | 1 | [Source](https://www.raycast.com/) |
+| [S058: AetherX — technology website — Dribbble](S058.md) | Phenomenon Labs for Phenomenon Studio | page-mapped | 1 | [Source](https://dribbble.com/shots/27846626-Military-Technology-Website-Design-AetherX) |
+| [S059: Payment-platform hero — Outcrowd — Dribbble](S059.md) | Outcrowd | page-mapped | 1 | [Source](https://dribbble.com/shots/26906421-Hero-Section-for-Payment-Platform) |
+| [S060: Fintech 3D hero — FANCY — Dribbble](S060.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/25500758-Hero-for-fintech-landing-page-web-design-3D-animation) |
+| [S061: AiAf Agents — 3D landing study — Dribbble](S061.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/25941150-AiAf-Agents-3D-Landing-page-animation-ai-agents) |
+| [S062: Fintech 3D landing — FANCY — Dribbble](S062.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/25519203-landing-page-for-fintech-web-design-3D-animation) |
+| [S063: Portals — 3D landing study — Dribbble](S063.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/26011595-Portals-landing-page-web-design-3D-animation) |
+| [S064: Prima Booking — 3D landing study — Dribbble](S064.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/27049819-Prima-Booking-landing-page-web-design-3D-animation) |
+| [S065: Designer-clothing hero — SYNTH ERA — Dribbble](S065.md) | Bato | page-mapped | 1 | [Source](https://dribbble.com/shots/26723901-Designer-Clothing-Hero-Section) |
+| [S066: Unorouter — brand-motion experiment — Dribbble](S066.md) | Deividas Bielskis | page-mapped | 1 | [Source](https://dribbble.com/shots/27921113-Unorouter) |
+| [S067: Futuristic Samurai — website concept — Dribbble](S067.md) | Nixtio | page-mapped | 1 | [Source](https://dribbble.com/shots/26385963-Futuristic-Samurai-Website-Design) |
+| [S068: Future Clinic — 3D landing study — Dribbble](S068.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/26960767-Future-clinic-Landing-page-doctor-web-design-3D-animation) |
+| [S069: Paranoid — 3D landing study — Dribbble](S069.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/26305705-Paranoid-Landing-page-3D-animation) |
+| [S070: Get ui — 3D landing concept — Dribbble](S070.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/25277379-Get-ui-concept-landing-page-web-design-3D-animation) |
+| [S071: Ovia AI Engine — 3D landing study — Dribbble](S071.md) | ALEX BENDER for FANCY | page-mapped | 1 | [Source](https://dribbble.com/shots/26820570-Ovia-Ai-Engine-Landing-page-web-design-3D-Animation) |
+| [S072: AI analytics — fintech SaaS landing — Dribbble](S072.md) | Kris Anfalova | page-mapped | 1 | [Source](https://dribbble.com/shots/27483360-AI-Analytics-Landing-Page-Fintech-SaaS-Website) |
+| [S073: Eight toggle visual treatments](S073.md) | fahimfaysal09 | caption-mapped | 1 | [Source](https://www.instagram.com/reel/DhLA8_IJqZn/) |
+| [S074: Password dots to OTP transition](S074.md) | renderloop.ui | caption-mapped | 2 | [Source](https://www.instagram.com/reel/DhKqVeTvPVs/) |
+| [S075: Scroll-driven product presentation](S075.md) | cindiezhu and cindie.zhu | partial | 1 | [Source](https://www.instagram.com/reel/DasLm6opzIO/) |
+| [S076: Logo setup-guide reel](S076.md) | itstundeanthony | partial | 0 | [Source](https://www.instagram.com/reel/DewoEZSI3Ww/) |
+| [S077: Navigation labels retained on scroll](S077.md) | tiltkit.ui | caption-mapped | 1 | [Source](https://www.instagram.com/reel/DhK9ZUqiUFx/) |
+| [S078: Elevated dark-mode surfaces](S078.md) | charles.unemployed | caption-mapped | 1 | [Source](https://www.instagram.com/reel/Dg5UGwhymZ4/) |
+| [S079: Eighteen app-polish tips](S079.md) | ryannaghib | partial | 2 | [Source](https://www.instagram.com/reel/Dg-zoSQPEqY/) |
+| [S080: Twenty UX laws for an agent](S080.md) | adam_ha_yes | partial | 0 | [Source](https://www.instagram.com/reel/DesB64aB4kM/) |
+| [S081: Refero Styles directory](S081.md) | Refero | page-mapped | 1 | [Source](https://styles.refero.design/) |
+| [S082: Creative web-page layout vocabulary](S082.md) | davidm_ai | frame-mapped | 12 | [Source](https://www.instagram.com/reel/DhB0EiAgmwQ/) |

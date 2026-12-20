@@ -1,10 +1,8 @@
 # Pending source extraction
 
-All 46 unique Instagram source URLs were opened and their public captions read. Several sampled frames were also inspected. Video-file downloads were canceled by the browser tooling, so no complete video/transcript review is claimed. Do not infer missing list items, algorithms or resource links from titles.
+The collection now records 55 unique Instagram sources, 15 Dribbble shots and 12 website/type references (82 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
 
-49 links were supplied: 30 first, then 18 containing 15 unique new sources, followed by one new component-documentation reel. The three repeated URLs map to S033, S039 and S040.
-
-Eleven additional website/type references are indexed in [Reference websites](WEBSITES.md), bringing the source total to 57. Website mappings use published page text; rendered styling and interactions await a dedicated review.
+Dribbble references are indexed in [Design references](DESIGNS.md); original media and animation still await visual review. Website/type resources are indexed in [Reference websites](WEBSITES.md). Do not infer an implementation stack from a title, still image or marketing copy.
 
 ## Sources requiring more extraction
 
@@ -32,6 +30,14 @@ Eleven additional website/type references are indexed in [Reference websites](WE
 - [S040: Apple-themed design skill](sources/S040.md) — Skill file, authorship and claimed Apple provenance are unverified.
 - [S043: Build for Good UX part 17](sources/S043.md) — The opening shows a Continue button, but its eventual UX lesson is not yet established.
 - [S044: Six AI-app design fixes](sources/S044.md) — The opening names six app fixes and starts a tab-bar example; exact recommendations remain uninspected.
+
+## New batch gaps
+
+- [S075: Scroll product presentation](sources/S075.md) — Full workflow and scroll/asset technique are unknown.
+- [S076: Logo setup guide](sources/S076.md) — Tool and claim remain unidentified; source retained without a guessed concept.
+- [S079: Eighteen app-polish tips](sources/S079.md) — Two observed ideas mapped; sixteen list items remain unextracted.
+- [S080: Twenty UX laws](sources/S080.md) — Laws are not yet established; source retained without invented mappings.
+- [S082: Layout vocabulary](sources/S082.md) — All twelve visible labels are mapped; thumbnails do not establish exact dynamic behavior or gated code.
 
 ## Website inspection gap
 

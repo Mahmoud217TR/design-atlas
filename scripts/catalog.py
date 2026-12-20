@@ -9,6 +9,7 @@ import sys
 from collections import Counter
 from datetime import date
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 KINDS = {"pattern", "principle", "reference", "framework", "checklist"}
@@ -71,7 +72,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 
 `mapped` = caption/source concept identified; `partial` = important evidence missing; `researched` = specific primary references checked; `tested` = implementation verified. No complete audiovisual review or working-code test is claimed for this initial intake. Some entire source lists remain unextracted.
 
-[Reference websites](WEBSITES.md) · [Agent intake rules](AGENTS.md) · [Source ledger](sources/README.md) · [Unfinished extraction](INBOX.md) · [Format and token decisions](docs/FORMAT.md) · [Entry template](templates/entry.md)
+[Design references](DESIGNS.md) · [Reference websites](WEBSITES.md) · [Agent intake rules](AGENTS.md) · [Source ledger](sources/README.md) · [Unfinished extraction](INBOX.md) · [Format and token decisions](docs/FORMAT.md) · [Entry template](templates/entry.md)
 
 ## Catalog
 
@@ -88,7 +89,14 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
         tags = ", ".join(t for t in e["tags"] if t not in {"resources", "website-reference"})
         values = [f"[{e['title']}](entries/{e['id']}.md)", f"[Visit]({source['url']})", tags, e["summary"], e["status"]]
         website_text += "| " + " | ".join(cell(v) for v in values) + " |\n"
-    return {ROOT / "README.md": intro + table(records), ROOT / "sources" / "README.md": source_text, ROOT / "WEBSITES.md": website_text}
+    designs = [e for e in records if "design-reference" in e["tags"]]
+    design_text = "# Design references\n\nIndividual design studies saved as references. Creator write-ups establish the cataloged theme; they do not prove working interactions, performance or an implementation stack. Follow the source notes for media-review limits.\n\nFilter locally with `python3 scripts/catalog.py search --tag design-reference --tag hero` or add `3d`, `animation`, `ai` or `fintech`. Animation and 3D tags can describe the creator's presentation rather than an inspected live implementation.\n\n| Reference note | Creator | Tags | Focus | Original |\n|---|---|---|---|---|\n"
+    for e in designs:
+        source = source_by_id[e["source_ids"][0]]
+        tags = ", ".join(t for t in e["tags"] if t not in {"resources", "design-reference", "dribbble"})
+        values = [f"[{e['title']}](entries/{e['id']}.md)", source["creator"], tags, e["summary"], f"[Shot]({source['url']})"]
+        design_text += "| " + " | ".join(cell(v) for v in values) + " |\n"
+    return {ROOT / "README.md": intro + table(records), ROOT / "sources" / "README.md": source_text, ROOT / "WEBSITES.md": website_text, ROOT / "DESIGNS.md": design_text}
 
 
 def build():
@@ -98,6 +106,25 @@ def build():
     print(f"Built catalog: {len(records)} concepts, {len(source_records)} sources")
 
 
+def canonical_source_key(url):
+    """Deduplicate source identity without lowercasing Instagram shortcodes."""
+    parsed = urlsplit(url)
+    host = (parsed.hostname or "").casefold().removeprefix("www.")
+    if host == "dribbble.com":
+        shot = re.match(r"^/shots/(\d+)(?:-|/|$)", parsed.path)
+        if shot:
+            return f"dribbble.com/shots/{shot.group(1)}"
+    if host == "instagram.com":
+        post = re.match(r"^/(?:reel|reels|p)/([^/]+)", parsed.path)
+        if post:
+            return f"instagram.com/post/{post.group(1)}"
+    query = [(k, v) for k, v in parse_qsl(parsed.query, keep_blank_values=True)
+             if not k.casefold().startswith("utm_") and k.casefold() not in {"fbclid", "igsh"}
+             and not (k.casefold() == "ref" and host == "workos.com" and parsed.path.rstrip("/") == "/authkit")]
+    suffix = "?" + urlencode(sorted(query)) if query else ""
+    return host + (parsed.path.rstrip("/") or "/") + suffix
+
+
 def check():
     problems = []
     records, source_records = entries(), sources()
@@ -105,8 +132,8 @@ def check():
     for key in ("id", "title"):
         seen = Counter(e[key].casefold() for e in records)
         problems += [f"Duplicate concept {key}: {value}" for value, n in seen.items() if n > 1]
-    urls = Counter(s["url"] for s in source_records)
-    problems += [f"Duplicate source URL: {url}" for url, n in urls.items() if n > 1]
+    urls = Counter(canonical_source_key(s["url"]) for s in source_records)
+    problems += [f"Duplicate source identity: {url}" for url, n in urls.items() if n > 1]
     if len(source_ids) != len(source_records):
         problems.append("Duplicate source IDs")
     for e in records:
