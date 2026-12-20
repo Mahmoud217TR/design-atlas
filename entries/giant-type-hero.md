@@ -6,7 +6,7 @@ summary: "Make oversized typography the main hero element."
 tags: ["hero", "typography", "composition"]
 aliases: []
 status: "mapped"
-source_ids: ["S082"]
+source_ids: ["S082", "S083"]
 updated: "2026-12-20"
 ---
 
@@ -23,3 +23,7 @@ This is an interpretation of a named thumbnail, not a recovered implementation. 
 ## Evidence
 
 [S082](../sources/S082.md). Read those records for inspection scope.
+
+## Image-over-type variant
+
+The [Winzy travel reference](winzy-egypt-hero.md) places oversized destination typography behind a foreground pyramid image. This gives a still composition a depth cue without establishing any animation or parallax. When adapting it, keep the full heading available as accessible text and preserve recognition at narrow widths; the foreground crop must not hide essential meaning. Observed in [S083](../sources/S083.md), slide 2.

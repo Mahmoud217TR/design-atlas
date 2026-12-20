@@ -1,8 +1,8 @@
 # Pending source extraction
 
-The collection now records 55 unique Instagram sources, 15 Dribbble shots and 12 website/type references (82 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
+The collection now records 56 unique Instagram sources, 15 Dribbble shots and 12 website/type references (83 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
 
-Dribbble references are indexed in [Design references](DESIGNS.md); original media and animation still await visual review. Website/type resources are indexed in [Reference websites](WEBSITES.md). Do not infer an implementation stack from a title, still image or marketing copy.
+Dribbble references and inspected carousel examples are indexed in [Design references](DESIGNS.md). The Dribbble media and animation still await visual review; S083 was inspected across all twelve still slides. Website/type resources are indexed in [Reference websites](WEBSITES.md). Do not infer an implementation stack from a title, still image or marketing copy.
 
 ## Sources requiring more extraction
 
@@ -38,6 +38,10 @@ Dribbble references are indexed in [Design references](DESIGNS.md); original med
 - [S079: Eighteen app-polish tips](sources/S079.md) — Two observed ideas mapped; sixteen list items remain unextracted.
 - [S080: Twenty UX laws](sources/S080.md) — Laws are not yet established; source retained without invented mappings.
 - [S082: Layout vocabulary](sources/S082.md) — All twelve visible labels are mapped; thumbnails do not establish exact dynamic behavior or gated code.
+
+## Carousel attribution and implementation gaps
+
+- [S083: Ten interface compositions](sources/S083.md) — All ten designs mapped from still images; original designers, live sites, responsive states and interactions remain unverified. Repeated brand labels are separated by section purpose.
 
 ## Website inspection gap
 

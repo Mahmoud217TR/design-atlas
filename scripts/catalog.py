@@ -90,11 +90,11 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
         values = [f"[{e['title']}](entries/{e['id']}.md)", f"[Visit]({source['url']})", tags, e["summary"], e["status"]]
         website_text += "| " + " | ".join(cell(v) for v in values) + " |\n"
     designs = [e for e in records if "design-reference" in e["tags"]]
-    design_text = "# Design references\n\nIndividual design studies saved as references. Creator write-ups establish the cataloged theme; they do not prove working interactions, performance or an implementation stack. Follow the source notes for media-review limits.\n\nFilter locally with `python3 scripts/catalog.py search --tag design-reference --tag hero` or add `3d`, `animation`, `ai` or `fintech`. Animation and 3D tags can describe the creator's presentation rather than an inspected live implementation.\n\n| Reference note | Creator | Tags | Focus | Original |\n|---|---|---|---|---|\n"
+    design_text = "# Design references\n\nIndividual design studies saved as references. Creator write-ups or inspected still images establish the cataloged theme; they do not prove working interactions, performance or an implementation stack. A curator is identified explicitly when original authorship is unknown. Follow the source notes for media-review limits.\n\nFilter locally with `python3 scripts/catalog.py search --tag design-reference --tag hero` or add `3d`, `animation`, `ai` or `fintech`. Animation and 3D tags can describe the creator's presentation rather than an inspected live implementation.\n\n| Reference note | Creator / curator | Tags | Focus | Original |\n|---|---|---|---|---|\n"
     for e in designs:
         source = source_by_id[e["source_ids"][0]]
         tags = ", ".join(t for t in e["tags"] if t not in {"resources", "design-reference", "dribbble"})
-        values = [f"[{e['title']}](entries/{e['id']}.md)", source["creator"], tags, e["summary"], f"[Shot]({source['url']})"]
+        values = [f"[{e['title']}](entries/{e['id']}.md)", source["creator"], tags, e["summary"], f"[Source]({source['url']})"]
         design_text += "| " + " | ".join(cell(v) for v in values) + " |\n"
     return {ROOT / "README.md": intro + table(records), ROOT / "sources" / "README.md": source_text, ROOT / "WEBSITES.md": website_text, ROOT / "DESIGNS.md": design_text}
 

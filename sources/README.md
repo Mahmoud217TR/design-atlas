@@ -86,3 +86,4 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S080: Twenty UX laws for an agent](S080.md) | adam_ha_yes | partial | 0 | [Source](https://www.instagram.com/reel/DesB64aB4kM/) |
 | [S081: Refero Styles directory](S081.md) | Refero | page-mapped | 1 | [Source](https://styles.refero.design/) |
 | [S082: Creative web-page layout vocabulary](S082.md) | davidm_ai | frame-mapped | 12 | [Source](https://www.instagram.com/reel/DhB0EiAgmwQ/) |
+| [S083: Ten interface compositions curated by Creative Vaani](S083.md) | creative_vaani (curator) | carousel-mapped | 11 | [Source](https://www.instagram.com/p/Dba5xP-jLqe/) |

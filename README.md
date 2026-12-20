@@ -12,7 +12,7 @@ python3 scripts/catalog.py search --kind reference --format json
 
 Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclude-tag`, `--kind`, `--status` and `--limit` narrow results further. `--query` matches all its words across titles, summaries, tags and aliases. No matching entries is a valid result, not a reason to invent a pattern.
 
-[179 concepts](#catalog), 82 unique sources. Kinds: checklist (2), framework (1), pattern (81), principle (34), reference (61). A reference is a research lead, not an installed skill or endorsement.
+[189 concepts](#catalog), 83 unique sources. Kinds: checklist (2), framework (1), pattern (81), principle (34), reference (71). A reference is a research lead, not an installed skill or endorsement.
 
 `mapped` = caption/source concept identified; `partial` = important evidence missing; `researched` = specific primary references checked; `tested` = implementation verified. No complete audiovisual review or working-code test is claimed for this initial intake. Some entire source lists remain unextracted.
 
@@ -37,6 +37,8 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Start-align long body text](entries/body-text-alignment.md) | principle | typography, alignment, readability | Give long passages a predictable reading edge. | mapped |
 | [Button-to-progress morph](entries/button-progress-morph.md) | pattern | animation, microinteraction | Transform an action button into its progress display. | mapped |
 | [Depth-focused carousel](entries/carousel-depth.md) | pattern | animation, microinteraction | Emphasize the centered item with layered depth. | mapped |
+| [Chainex — brand proof composition](entries/chainex-brand-proof-composition.md) | reference | resources, design-reference, instagram, social-proof, branding, layout, composition, dark-ui | Dark brand-proof section arranging outer logo tiles around one central brand mark. | mapped |
+| [Chainex — crypto interface hero](entries/chainex-crypto-hero.md) | reference | resources, design-reference, instagram, hero, fintech, dashboard, product-presentation, dark-ui | Dark product hero blending left-side positioning with chart and asset-list interface fragments. | mapped |
 | [Chamfered menu panel](entries/chamfered-menu-panel.md) | pattern | animation, navigation, menus | Use clipped corners on an opening menu surface. | partial |
 | [Checkbox-card corner cutout](entries/checkbox-corner-cutout.md) | pattern | css, geometry, forms, experimental | Shape a card corner around a selected check. | mapped |
 | [Drawn success confirmation](entries/checkmark-confirmation.md) | pattern | animation, microinteraction, confirmation, settings | Draw a completion mark after an action succeeds. | mapped |
@@ -166,9 +168,12 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Shaders](entries/shaders.md) | reference | resources, 3d | Named rendering technique family, not a UI library. | partial |
 | [Text wrapping around a shape](entries/shape-wrap-layout.md) | pattern | layout, typography, geometry | Flow text around a prominent visual shape. | mapped |
 | [Shared content alignment](entries/shared-content-edge.md) | principle | layout, spacing | Align related content to a common edge. | mapped |
+| [ShipX-labeled — scenic travel hero](entries/shipx-travel-hero.md) | reference | resources, design-reference, instagram, hero, travel, composition, dark-ui | Dark scenic hero with left-aligned copy, a tour preview and a circular image control. | mapped |
 | [Skeleton-to-content handoff](entries/skeleton-handoff.md) | pattern | animation, microinteraction, loading | Reveal loaded content through the loading shimmer. | mapped |
+| [Skyline — property hero](entries/skyline-property-hero.md) | reference | resources, design-reference, instagram, hero, real-estate, layout, composition, typography | Warm real-estate hero organized around a tall capsule-shaped property photograph. | mapped |
 | [Social preview image](entries/social-preview-image.md) | pattern | frontend, quality, sharing, metadata | Give shared links an intentional preview. | mapped |
 | [Consistent spacing scale](entries/spacing-scale.md) | principle | layout, spacing | Choose spacing from a shared small scale. | mapped |
+| [Sparkly — course discovery hero](entries/sparkly-course-hero.md) | reference | resources, design-reference, instagram, hero, education, composition, color | Purple education hero combining a centered learner portrait with two small proof cards. | mapped |
 | [Specific action labels](entries/specific-button-label.md) | principle | buttons, content, accessibility | Name the action and what it affects. | mapped |
 | [Spline](entries/spline.md) | reference | resources, 3d | Named 3D design tool in the observed resource list. | partial |
 | [Split-flap display](entries/split-flap-display.md) | pattern | animation, typography | Use a segmented flap metaphor for changing content. | partial |
@@ -190,6 +195,8 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Expandable notification stack](entries/toast-stack.md) | pattern | animation, microinteraction | Compress notifications into a stack that can expand. | mapped |
 | [Squashing toggle](entries/toggle-squash.md) | pattern | animation, microinteraction | Stretch a moving switch thumb, then restore its shape. | mapped |
 | [Comfortable hit areas](entries/touch-target-sizing.md) | principle | layout, spacing, accessibility, touch | Make controls easier to activate without enlarging icons. | mapped |
+| [Triloe — services composition](entries/triloe-services-composition.md) | reference | resources, design-reference, instagram, services, agency, layout, composition | Service introduction with a central image, offset metric cards and a compact service list. | mapped |
+| [Triloe — testimonial composition](entries/triloe-testimonial-composition.md) | reference | resources, design-reference, instagram, testimonials, social-proof, agency, layout | Testimonial section with an asymmetric heading row and a large rounded human photograph. | mapped |
 | [Two-level sidebar](entries/two-level-sidebar.md) | pattern | navigation, sidebar | Separate primary sections from secondary destinations. | mapped |
 | [Deliberate type scale](entries/type-scale.md) | principle | typography, hierarchy, layout | Use a small, purposeful vocabulary of text sizes. | mapped |
 | [UI UX Pro Max](entries/ui-ux-pro-max.md) | reference | resources | Named design skill in an on-screen resource list. | partial |
@@ -197,7 +204,10 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [userinterface.wiki](entries/userinterface-wiki.md) | reference | resources, animation, interaction-design | Motion and interface reading reference. | partial |
 | [Validation timing](entries/validation-timing.md) | pattern | frontend, quality, forms | Show errors at useful moments and re-check corrections. | mapped |
 | [Velocity-based drag tilt](entries/velocity-tilt.md) | pattern | animation, microinteraction | Tilt a dragged item according to movement speed. | mapped |
+| [Veluno — skincare campaign hero](entries/veluno-skincare-hero.md) | reference | resources, design-reference, instagram, hero, commerce, fashion, product-presentation, composition | Photo-led beauty hero with a centered product bottle and floating benefit annotations. | mapped |
+| [Veluno — luxury watch hero](entries/veluno-watch-hero.md) | reference | resources, design-reference, instagram, hero, commerce, product-presentation, layout | Split commerce hero pairing restrained product copy with a large rounded watch image. | mapped |
 | [Visible removable filters](entries/visible-filter-chips.md) | pattern | search, ux | Expose the filters currently shaping results. | mapped |
 | [Visible search context](entries/visible-search-context.md) | pattern | commerce, search, layout | Keep trip parameters visible beside results. | mapped |
 | [WebGL](entries/webgl.md) | reference | resources, 3d | Named browser graphics technology, not a UI library. | partial |
+| [Winzy — Egypt travel hero](entries/winzy-egypt-hero.md) | reference | resources, design-reference, instagram, hero, travel, typography, composition, dark-ui | Destination hero layering a pyramid photograph over oversized place typography. | mapped |
 | [WorkOS AuthKit](entries/workos-authkit.md) | reference | resources, website-reference, authentication, forms, product-demos | Authentication-product reference for sign-in screens and product presentation. | mapped |

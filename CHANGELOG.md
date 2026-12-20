@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-12-20 — Interface carousel intake
+
+- Inspected all twelve slides of S083: cover, ten design examples and closing prompt.
+- Added ten distinct design reference notes, separating hero, service, testimonial and brand-proof sections; enriched the existing giant-type hero with the observed foreground-image variant.
+- Recorded curator attribution, slide locators and the ShipX/Winzy label mismatch. Reused existing conceptual notes instead of duplicating layout patterns.
+- Generalized the design-reference index to include carousel studies; documented canonical carousel intake for future agents.
+- Catalog now contains 189 concept/reference entries across 83 unique sources.
+
 ## 2026-12-20 — Dribbble and reel intake
 
 - Committed the previously pending fifteen Dribbble references with creator attribution, themes and explicit media-review limits (S058–S072).
