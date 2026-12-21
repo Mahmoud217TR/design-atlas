@@ -1,6 +1,6 @@
 # Pending source extraction
 
-The collection now records 77 unique Instagram sources, 15 Dribbble shots and 12 website/type references (104 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
+The collection now records 78 unique Instagram sources, 15 Dribbble shots and 12 website/type references (105 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
 
 Dribbble references and inspected carousel examples are indexed in [Design references](DESIGNS.md). The Dribbble media and animation still await visual review; S083 was inspected across all twelve still slides. Website/type resources are indexed in [Reference websites](WEBSITES.md). Do not infer an implementation stack from a title, still image or marketing copy.
 
@@ -59,6 +59,10 @@ Dribbble references and inspected carousel examples are indexed in [Design refer
 - [S102](sources/S102.md): seventeen hero labels identified; three final labels, direct example URLs and full motion remain unextracted. Supported media download was canceled; browser-frame evidence is recorded explicitly.
 - [S103](sources/S103.md): complete twenty-item caption list mapped. Two combined effects need visual clarification; full timeline, project code and browser translations remain unverified.
 - [S104](sources/S104.md): all fifteen card treatments visible in a single poster, kept as surface variants rather than duplicate interactions.
+
+## Component resource follow-up
+
+- [S105](sources/S105.md): all four resource identities and six carousel slides mapped, including selected BoardUI slide. Primary descriptions checked; component-level code, licenses, access tiers and compatibility still need review before adoption.
 
 ## Website inspection gap
 

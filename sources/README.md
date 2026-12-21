@@ -108,3 +108,4 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S102: Animated hero research collection](S102.md) | crownzdesigns | partial | 1 | [Source](https://www.instagram.com/reel/DhESFFfhT0P/) |
 | [S103: Twenty motion typography treatments](S103.md) | mykyta.videoediting | caption-mapped | 16 | [Source](https://www.instagram.com/reel/DgdCjdMx8Fk/) |
 | [S104: Fifteen card surface treatments](S104.md) | uiux.subash | frame-mapped | 4 | [Source](https://www.instagram.com/p/DhC_rNftIgE/) |
+| [S105: Four UI component and agent-workflow resources](S105.md) | chouaib.ui (curator) | carousel-and-page-mapped | 4 | [Source](https://www.instagram.com/p/DgmsSK_CNEh/) |

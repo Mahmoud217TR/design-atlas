@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-21 — Component and agent-workflow references
+
+- Added S105 and four distinct references: Bencho, BoardUI, Transitions.dev and Beautiful UI. Existing catalog/source identities were checked; no overlaps required another pattern record.
+- Inspected all six carousel slides and primary text for the four resources. Preserved the owner-selected BoardUI slide and separated social descriptions from current product positioning.
+- Kept inventory counts, licensing, access tiers, live behavior and implementation compatibility outside the verified scope; documented follow-up in INBOX.md.
+- Catalog now contains 286 concept/reference entries across 105 unique sources.
+
 ## 2026-12-20 — Twenty-one-source interaction and resource intake
 
 - Added S084–S104 for twenty-one unique Instagram links; the later repeated sidebar link resolves to S100. Preserved four owner-selected carousel locators.

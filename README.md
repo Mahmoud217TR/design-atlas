@@ -12,7 +12,7 @@ python3 scripts/catalog.py search --kind reference --format json
 
 Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclude-tag`, `--kind`, `--status` and `--limit` narrow results further. `--query` matches all its words across titles, summaries, tags and aliases. No matching entries is a valid result, not a reason to invent a pattern.
 
-[282 concepts](#catalog), 104 unique sources. Kinds: checklist (2), framework (1), pattern (146), principle (41), reference (92). A reference is a research lead, not an installed skill or endorsement.
+[286 concepts](#catalog), 105 unique sources. Kinds: checklist (2), framework (1), pattern (146), principle (41), reference (96). A reference is a research lead, not an installed skill or endorsement.
 
 `mapped` = caption/source concept identified; `partial` = important evidence missing; `researched` = specific primary references checked; `tested` = implementation verified. No complete audiovisual review or working-code test is claimed for this initial intake. Some entire source lists remain unextracted.
 
@@ -40,8 +40,11 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Avatar fan-out](entries/avatar-fan-out.md) | pattern | animation, microinteraction | Spread overlapping avatars for inspection. | mapped |
 | [Base and accent color roles](entries/base-and-accent-palette.md) | principle | color, palette, branding | Use dominant, supporting and accent color roles. | mapped |
 | [Battery charge feedback](entries/battery-charge-feedback.md) | pattern | status, feedback, animation | Display a charge level together with charging state. | mapped |
+| [Beautiful UI](entries/beautiful-ui.md) | reference | resources, components, ai, workflow, chat | AI-interface reference for task status, approvals, chat and contextual workflows. | mapped |
 | [Before-and-after comparison](entries/before-after-comparison.md) | pattern | comparison, layout | Present two states so differences are easy to inspect. | mapped |
+| [Bencho](entries/bencho.md) | reference | resources, components, react, microinteraction, ai | Interactive React component reference with agent-oriented discovery. | mapped |
 | [Blur-to-clear text reveal](entries/blur-text-reveal.md) | pattern | animation, typography | Resolve soft text into a sharp readable state. | mapped |
+| [BoardUI](entries/board-ui.md) | reference | resources, components, react, design-systems, dashboard, charts, ai | React design-system reference for dashboards, charts and agent interfaces. | mapped |
 | [Start-align long body text](entries/body-text-alignment.md) | principle | typography, alignment, readability | Give long passages a predictable reading edge. | mapped |
 | [Button-to-progress morph](entries/button-progress-morph.md) | pattern | animation, microinteraction | Transform an action button into its progress display. | mapped |
 | [Carbon Design System](entries/carbon-design-system.md) | reference | resources, design-systems, components, tokens, documentation | Carbon Design System reference for foundations, tokens and component documentation. | mapped |
@@ -278,6 +281,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Tool execution chip](entries/tool-call-chip.md) | pattern | ai, workflow, status, feedback | Represent a tool invocation as a compact inspectable event. | mapped |
 | [Comfortable hit areas](entries/touch-target-sizing.md) | principle | layout, spacing, accessibility, touch | Make controls easier to activate without enlarging icons. | mapped |
 | [Animated text tracking](entries/tracking-text-animation.md) | pattern | animation, typography | Change letter spacing as a brief typographic accent. | mapped |
+| [Transitions.dev](entries/transitions-dev.md) | reference | resources, components, animation, transition, ai, design-tools | UI-motion library, component builder and agent-workflow reference. | mapped |
 | [Triloe — services composition](entries/triloe-services-composition.md) | reference | resources, design-reference, instagram, services, agency, layout, composition | Service introduction with a central image, offset metric cards and a compact service list. | mapped |
 | [Triloe — testimonial composition](entries/triloe-testimonial-composition.md) | reference | resources, design-reference, instagram, testimonials, social-proof, agency, layout | Testimonial section with an asymmetric heading row and a large rounded human photograph. | mapped |
 | [Two-level sidebar](entries/two-level-sidebar.md) | pattern | navigation, sidebar | Separate primary sections from secondary destinations. | mapped |
