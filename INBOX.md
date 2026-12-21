@@ -1,6 +1,6 @@
 # Pending source extraction
 
-The collection now records 78 unique Instagram sources, 15 Dribbble shots and 12 website/type references (105 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
+The collection now records 80 unique Instagram sources, 15 Dribbble shots and 12 website/type references (107 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
 
 Dribbble references and inspected carousel examples are indexed in [Design references](DESIGNS.md). The Dribbble media and animation still await visual review; S083 was inspected across all twelve still slides. Website/type resources are indexed in [Reference websites](WEBSITES.md). Do not infer an implementation stack from a title, still image or marketing copy.
 
@@ -63,6 +63,14 @@ Dribbble references and inspected carousel examples are indexed in [Design refer
 ## Component resource follow-up
 
 - [S105](sources/S105.md): all four resource identities and six carousel slides mapped, including selected BoardUI slide. Primary descriptions checked; component-level code, licenses, access tiers and compatibility still need review before adoption.
+
+## Voucher redesign follow-up
+
+- [S106](sources/S106.md): visible offer-copy, conditions, expiry and button-label changes mapped. The exact stage-2/stage-6 narration and complete audio remain uninspected; no live app or checkout behavior was tested.
+
+## Scroll-study follow-up
+
+- [S107](sources/S107.md): all ten labels recovered from progressing frames. Complete effect timelines and implementation details remain unverified. Card-zoom geometry and the focus-frame/triggered-demo mechanisms need closer inspection; no placeholder mechanism was invented for the latter two.
 
 ## Website inspection gap
 

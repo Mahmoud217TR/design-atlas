@@ -1,5 +1,18 @@
 # Changes
 
+## 2026-12-21 — Scroll-effect collection
+
+- Added S107 with all ten effect labels recovered from sampled progressing frames, with explicit motion/audio limits.
+- Added four distinct scroll-pattern notes and one collection reference. Enriched staggered reveal, orbital gallery and product-scroll research; added parallax provenance without duplicating its mechanism.
+- Retained the focus-frame slider and scroll-triggered demo as unresolved research leads; card zoom remains partial pending closer inspection.
+- Catalog now contains 292 concept/reference entries across 107 unique sources.
+
+## 2026-12-21 — Voucher wording and hierarchy
+
+- Added S106 from caption and sampled before/after video frames; retained explicit temporal/audio limits.
+- Added one distinct pattern for readable offer eligibility and expiry at the decision point. Enriched compact promotion and specific action labels rather than duplicating their wording principles.
+- Catalog now contains 287 concept/reference entries across 106 unique sources.
+
 ## 2026-12-21 — Component and agent-workflow references
 
 - Added S105 and four distinct references: Bencho, BoardUI, Transitions.dev and Beautiful UI. Existing catalog/source identities were checked; no overlaps required another pattern record.

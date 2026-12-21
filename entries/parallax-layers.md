@@ -6,8 +6,8 @@ summary: "Separate visual depth through relative layer movement."
 tags: ["animation", "scroll", "depth"]
 aliases: []
 status: "partial"
-source_ids: ["S082"]
-updated: "2026-12-20"
+source_ids: ["S082", "S107"]
+updated: "2026-12-21"
 ---
 
 # Parallax layers
@@ -23,3 +23,10 @@ This is an interpretation of a named thumbnail, not a recovered implementation. 
 ## Evidence
 
 [S082](../sources/S082.md). Read those records for inspection scope.
+
+
+## Scroll-effect reference variation
+
+The scroll list repeats the layered-parallax family. This adds source provenance without establishing layer speeds, directions or a new mechanism.
+
+Evidence: [S107](../sources/S107.md), caption and sampled frames. No specific library, timing curve or working implementation was verified.

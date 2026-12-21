@@ -3,11 +3,11 @@ id: "staggered-reveal"
 title: "Staggered reveal"
 kind: "pattern"
 summary: "Offset related item entrances to establish a readable sequence."
-tags: ["animation", "lists", "hierarchy"]
-aliases: []
+tags: ["animation", "lists", "hierarchy", "scroll", "typography"]
+aliases: ["line-by-line reveal"]
 status: "mapped"
-source_ids: ["S094", "S096", "S103"]
-updated: "2026-12-20"
+source_ids: ["S094", "S096", "S103", "S107"]
+updated: "2026-12-21"
 ---
 
 # Staggered reveal
@@ -32,3 +32,10 @@ The adaptation advice is a handoff for future work, not recovered source code. N
 The typography caption applies sequential timing to words. Preserve the semantic reading order and do not make a whole paragraph wait through a decorative word-by-word cascade.
 
 Evidence: [S103](../sources/S103.md). This does not verify a working implementation.
+
+
+## Scroll-effect reference variation
+
+The scroll collection adds a line-by-line text example. This is a sequencing variant: the label does not establish whether scrolling directly scrubs line progress or simply triggers an entrance. Preserve the final readable text and determine the trigger before implementing.
+
+Evidence: [S107](../sources/S107.md), caption and sampled frames. No specific library, timing curve or working implementation was verified.
