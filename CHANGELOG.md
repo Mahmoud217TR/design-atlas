@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-22 — Component, structure, polish and footer intake
+
+- Added six unique Instagram sources S115–S120, including the later footer reel; repeated Dg0AJ-iCKMu URL resolves to S117 once. Preserved four selected slide locators.
+- Added 20 concept/reference notes and updated 14 existing notes. Godly was merged into Recent after checking its primary Info page; component-library overlaps retain stable IDs.
+- Inspected all eleven resource slides in S117, four selected carousel slides, two scenic footer examples and the complete eight-label footer list. Explicitly retained uninspected timelines and primary-source gaps.
+- Catalog now contains 347 entries across 120 unique sources.
+
 ## 2026-12-22 — React component-resource roundup
 
 - Added S114, preserving the owner-selected 21st.dev slide 4 locator.

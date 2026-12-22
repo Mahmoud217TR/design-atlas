@@ -6,8 +6,8 @@ summary: "Reserve the shape of incoming results while loading."
 tags: ["search", "ux", "loading", "layout"]
 aliases: []
 status: "mapped"
-source_ids: ["S027"]
-updated: "2026-12-20"
+source_ids: ["S027", "S119"]
+updated: "2026-12-22"
 ---
 
 # Geometry-matched skeleton
@@ -27,3 +27,9 @@ Suggested application: adapt this concept to the actual task and content, then c
 ## Related
 
 [Reserve image space](image-space-reservation.md), [Skeleton-to-content handoff](skeleton-handoff.md).
+
+## December 22 intake
+
+The new source pairs a skeleton with reserved aspect ratio so loaded media does not move nearby content. This reinforces geometry reservation rather than requiring shimmer or a particular animation.
+
+Evidence: [S119](../sources/S119.md).

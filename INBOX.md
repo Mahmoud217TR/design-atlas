@@ -1,6 +1,6 @@
 # Pending source extraction
 
-The collection now records 87 unique Instagram sources, 15 Dribbble shots and 12 website/type references (114 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
+The collection now records 93 unique Instagram sources, 15 Dribbble shots and 12 website/type references (120 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
 
 Dribbble references and inspected carousel examples are indexed in [Design references](DESIGNS.md). The Dribbble media and animation still await visual review; S083 was inspected across all twelve still slides. Website/type resources are indexed in [Reference websites](WEBSITES.md). Do not infer an implementation stack from a title, still image or marketing copy.
 
@@ -88,3 +88,12 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 ## React-resource roundup
 
 - [S114](sources/S114.md): all nine caption identities mapped; selected slide 4 (21st.dev) visually inspected. Eight primary descriptions checked. unstill identity and remaining carousel visuals need follow-up; component-level licensing, version compatibility and runtime behavior remain untested.
+
+## Six-source component, structure and polish intake
+
+- [S115](sources/S115.md): nine named resources mapped, selected Smooth UI slide inspected; other slide visuals and component-level adoption checks remain.
+- [S116](sources/S116.md): eight caption section roles mapped with flexible ordering; full narration and outcome testing remain unreviewed.
+- [S117](sources/S117.md): all eleven resource/promotional slides inspected; duplicate URL collapsed once. Motion Primitives docs, licenses and runtime behavior need review.
+- [S118](sources/S118.md): seven names mapped; selected Godly merged into Recent after primary succession statement. Page Flows primary text and nonselected carousel visuals remain uninspected.
+- [S119](sources/S119.md): all seven caption topics mapped; selected long-name still inspected. Other slide timelines, device behavior and exact implementation remain untested.
+- [S120](sources/S120.md): all eight footer labels recovered, but only two scenic examples sampled. Original sites, full treatment timelines and source attribution require more inspection.

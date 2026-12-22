@@ -2,31 +2,24 @@
 id: "cult-ui"
 title: "Cult UI"
 kind: "reference"
-summary: "Cult UI component-library reference for later evaluation."
-tags: ["resources", "components", "animation", "shadcn"]
+summary: "shadcn registry of animated React components and niche interface treatments."
+tags: ["resources", "components", "animation", "shadcn", "react"]
 aliases: ["cult-ui.com"]
-status: "partial"
-source_ids: ["S091"]
-updated: "2026-12-20"
+status: "researched"
+source_ids: ["S091", "S115", "S117"]
+updated: "2026-12-22"
 ---
 
 # Cult UI
 
-## Source observation
+## Purpose and verified scope
 
-The social post describes animated components for shadcn/ui. Its supplied domain did not return readable primary page text during this check.
+Both lists identify Cult UI. Unlike the earlier unreadable homepage check, the [primary introduction](https://www.cult-ui.com/docs) was readable on 2026-12-22: it describes a shadcn registry of React/Tailwind source, including animated controls, prompt inputs and shader heroes. This resolves the earlier identity gap; exact licenses and individual component dependencies still need review.
 
-## Adaptation and constraints
+## Handoff and limits
 
-Inspect the current component documentation, exact dependencies, accessibility states and license before choosing it. Marketing statements and source-page descriptions are not a code audit. No installation was performed.
-
-The adaptation advice is a handoff for future work, not recovered source code. No working implementation has been tested.
+Research scope is published identity and purpose, checked 2026-12-22. Earlier social captions supplied the initial research lead. Check current access, selected component dependencies, license and actual behavior before adoption. No installation, runtime test or accessibility audit was performed.
 
 ## Evidence
 
-[S091](../sources/S091.md). Read the source records for inspection scope and unfinished extraction.
-
-
-## Project link
-
-[Cult UI](https://cult-ui.com/). Domain supplied by the social source; primary text unavailable on 2026-12-20. License verification and working component review remain pending.
+[S091](../sources/S091.md), [S115](../sources/S115.md), [S117](../sources/S117.md). Read each source for its inspection limits.

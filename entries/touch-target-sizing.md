@@ -6,8 +6,8 @@ summary: "Make controls easier to activate without enlarging icons."
 tags: ["layout", "spacing", "accessibility", "touch"]
 aliases: []
 status: "mapped"
-source_ids: ["S004", "S009", "S022", "S046"]
-updated: "2026-12-20"
+source_ids: ["S004", "S009", "S022", "S046", "S119"]
+updated: "2026-12-22"
 ---
 
 # Comfortable hit areas
@@ -35,3 +35,9 @@ The new example makes the labeled row the target, with a 48px minimum height in 
 ## Related
 
 [Target size and distance](fitts-targets.md).
+
+## December 22 intake
+
+The caption repeats a 44×44px hit area even for small icons. Keep that attributed design recommendation separate from any standards claim and retain nonoverlapping target regions. No new mechanism was added.
+
+Evidence: [S119](../sources/S119.md).

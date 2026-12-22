@@ -118,3 +118,9 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S112: Twelve UI styles comparison](S112.md) | ali.builds.things | partial | 2 | [Source](https://www.instagram.com/reel/Dfug2YmzPTh/) |
 | [S113: Fifteen design resources](S113.md) | kunaluxui | partial | 15 | [Source](https://www.instagram.com/reel/DgQW-W3ohT1/) |
 | [S114: Nine React component resources](S114.md) | craftwork.design | partial | 9 | [Source](https://www.instagram.com/p/DgdDvT-DSzm/) |
+| [S115: Nine component resources — anti-slop part 3](S115.md) | craftwork.design | partial | 9 | [Source](https://www.instagram.com/p/Dg71a12jQsU/) |
+| [S116: Flexible landing-page structure](S116.md) | aydadex | partial | 1 | [Source](https://www.instagram.com/reel/DhIq9d4tSA7/) |
+| [S117: UI resource carousel and MeltKit promotion](S117.md) | motresku.kosta | partial | 11 | [Source](https://www.instagram.com/p/Dg0AJ-iCKMu/) |
+| [S118: Seven inspiration and design-tool bookmarks](S118.md) | uiux.build | partial | 7 | [Source](https://www.instagram.com/p/DhN7OQGo0-o/) |
+| [S119: Seven details for real-user interface polish](S119.md) | ux.amish | partial | 8 | [Source](https://www.instagram.com/p/DhFmMu_llyd/) |
+| [S120: Eight high-craft footer treatments](S120.md) | charles.unemployed | partial | 2 | [Source](https://www.instagram.com/reel/DhI2iydxwXg/) |

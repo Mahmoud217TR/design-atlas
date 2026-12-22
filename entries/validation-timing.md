@@ -6,8 +6,8 @@ summary: "Show errors at useful moments and re-check corrections."
 tags: ["frontend", "quality", "forms"]
 aliases: []
 status: "mapped"
-source_ids: ["S022", "S032"]
-updated: "2026-12-20"
+source_ids: ["S022", "S032", "S119"]
+updated: "2026-12-22"
 ---
 
 # Validation timing
@@ -27,3 +27,9 @@ Suggested application: adapt this concept to the actual task and content, then c
 ## Related
 
 [Early password progress feedback](password-progress.md), [Recoverable request errors](recoverable-errors.md).
+
+## December 22 intake
+
+The seven-detail caption repeats validation on blur rather than interrupting every keystroke. This adds provenance; the existing per-field exception for live password guidance and rechecking an already-shown error still applies. These are UX choices, not a reliable test of whether AI wrote a website.
+
+Evidence: [S119](../sources/S119.md).

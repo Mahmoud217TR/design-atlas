@@ -6,7 +6,7 @@ summary: "Curated design assets and animated React/Tailwind components."
 tags: ["resources", "components", "react", "animation", "design-resources"]
 aliases: ["Craftwork"]
 status: "researched"
-source_ids: ["S114"]
+source_ids: ["S114", "S115"]
 updated: "2026-12-22"
 ---
 
@@ -25,3 +25,9 @@ Use this as a resource candidate, then inspect the chosen component, current sta
 ## Evidence
 
 [S114](../sources/S114.md). Caption claims and primary-page findings are distinguished above.
+
+## December 22 intake
+
+The caption explicitly links [Craftwork Components](https://craftwork.design/components). This is the component section of the existing Craftwork resource, so no separate library record was created. Primary component-level adoption review remains pending.
+
+Evidence: [S115](../sources/S115.md).

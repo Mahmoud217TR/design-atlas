@@ -2,28 +2,24 @@
 id: "aceternity-ui"
 title: "Aceternity UI"
 kind: "reference"
-summary: "Named UI resource in the observed resource list."
-tags: ["resources", "components"]
-aliases: []
-status: "partial"
-source_ids: ["S038"]
-updated: "2026-12-20"
+summary: "React, Tailwind and Motion components and sections for landing pages."
+tags: ["resources", "components", "react", "animation"]
+aliases: ["ui.aceternity.com"]
+status: "researched"
+source_ids: ["S038", "S115", "S117"]
+updated: "2026-12-22"
 ---
 
 # Aceternity UI
 
-## What it does
+## Purpose and verified scope
 
-Identity was visible in a source caption or on-screen list. Before using it, resolve the official project, intended use, supported stack, license and current documentation. No installation or evaluation has been performed.
+The new caption and slide 8 supply [ui.aceternity.com](https://ui.aceternity.com/). Primary homepage text identifies React, Tailwind CSS and Motion components, blocks and landing-page resources. Free components and paid offerings differ. Inventory and production-readiness claims were not independently verified.
 
-## Apply it
+## Handoff and limits
 
-Use as a research lead when the task needs this resource category; resolve its official identity before recommending it. This record catalogs a reference rather than teaching an interaction.
+Research scope is published identity and purpose, checked 2026-12-22. Earlier social captions supplied the initial research lead. Check current access, selected component dependencies, license and actual behavior before adoption. No installation, runtime test or accessibility audit was performed.
 
-## Constraints
+## Evidence
 
-Source popularity, star counts and marketing claims were not verified. Similar names can identify unrelated projects; do not invent a repository URL.
-
-## Evidence and next research
-
-[S038](../sources/S038.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+[S038](../sources/S038.md), [S115](../sources/S115.md), [S117](../sources/S117.md). Read each source for its inspection limits.

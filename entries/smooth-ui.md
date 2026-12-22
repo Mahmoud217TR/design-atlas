@@ -5,9 +5,9 @@ kind: "reference"
 summary: "SmoothUI component-library reference for later evaluation."
 tags: ["resources", "components", "react", "animation", "shadcn"]
 aliases: ["smoothui.dev"]
-status: "mapped"
-source_ids: ["S091"]
-updated: "2026-12-20"
+status: "researched"
+source_ids: ["S091", "S115", "S117"]
+updated: "2026-12-22"
 ---
 
 # SmoothUI
@@ -30,3 +30,9 @@ The adaptation advice is a handoff for future work, not recovered source code. N
 ## Project link
 
 [SmoothUI](https://smoothui.dev/). Primary page text checked on 2026-12-20. License verification and working component review remain pending.
+
+## December 22 intake
+
+Selected S115 slide 7 and S117 slide 10 both show smoothui.dev. The [primary homepage](https://smoothui.dev/) again identifies animated React components for shadcn/ui, with Motion and Tailwind source. The social wording about physics does not supply exact spring parameters. No new interaction mechanism was established.
+
+Evidence: [S115](../sources/S115.md), [S117](../sources/S117.md).
