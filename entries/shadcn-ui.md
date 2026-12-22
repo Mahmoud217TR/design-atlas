@@ -2,11 +2,11 @@
 id: "shadcn-ui"
 title: "shadcn/ui"
 kind: "reference"
-summary: "Named component resource in the observed list."
-tags: ["resources", "components"]
+summary: "Customizable component source and a registry-based code distribution platform."
+tags: ["resources", "components", "react", "design-systems"]
 aliases: []
-status: "partial"
-source_ids: ["S038", "S110"]
+status: "researched"
+source_ids: ["S038", "S110", "S114"]
 updated: "2026-12-22"
 ---
 
@@ -14,23 +14,16 @@ updated: "2026-12-22"
 
 ## What it does
 
-Identity was visible in a source caption or on-screen list. Before using it, resolve the official project, intended use, supported stack, license and current documentation. No installation or evaluation has been performed.
+The [primary introduction](https://ui.shadcn.com/docs), checked 2026-12-22, describes customizable component source and a code distribution platform, with composition and registries as core ideas. Component code can be adapted within the project rather than only wrapped as a black-box dependency.
 
 ## Apply it
 
-Use as a research lead when the task needs this resource category; resolve its official identity before recommending it. This record catalogs a reference rather than teaching an interaction.
+Consider it as a component foundation. [Kibo UI](kibo-ui.md), [ReUI](reui.md) and [Animate UI](animate-ui.md) describe integrations or extensions; check their selected versions and primitives before combining them. A shared ecosystem does not prove drop-in compatibility.
 
-## Constraints
+## Research scope and constraints
 
-Source popularity, star counts and marketing claims were not verified. Similar names can identify unrelated projects; do not invent a repository URL.
+Primary introduction and source captions were read. Individual component code, licensing, accessibility behavior and project compatibility still need review before adoption. No installation or runtime test was performed.
 
-## Evidence and next research
+## Evidence
 
-[S038](../sources/S038.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
-
-
-## Further source context
-
-The caption names this resource as a starting point for components or motion. No additional implementation detail was established; provenance only.
-
-Evidence: [S110](../sources/S110.md). Caption or sampled-frame evidence does not establish a working implementation.
+[S038](../sources/S038.md), [S110](../sources/S110.md), [S114](../sources/S114.md). Earlier captions establish provenance; S114 adds primary-page identity research.

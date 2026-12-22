@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-22 — React component-resource roundup
+
+- Added S114, preserving the owner-selected 21st.dev slide 4 locator.
+- Added eight distinct resource references and enriched existing shadcn/ui; no duplicate interaction notes.
+- Checked eight primary descriptions, keeping unstill and uninspected carousel slides as explicit gaps. Catalog now contains 327 entries across 114 sources.
+
 ## 2026-12-22 — Six-source design intake
 
 - Added six unique sources S108–S113; one repeated URL deduplicated.

@@ -117,3 +117,4 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S111: Eight motion vocabulary terms](S111.md) | ux.amish | caption-and-frame-mapped | 10 | [Source](https://www.instagram.com/p/Dgqj0JIllbl/) |
 | [S112: Twelve UI styles comparison](S112.md) | ali.builds.things | partial | 2 | [Source](https://www.instagram.com/reel/Dfug2YmzPTh/) |
 | [S113: Fifteen design resources](S113.md) | kunaluxui | partial | 15 | [Source](https://www.instagram.com/reel/DgQW-W3ohT1/) |
+| [S114: Nine React component resources](S114.md) | craftwork.design | partial | 9 | [Source](https://www.instagram.com/p/DgdDvT-DSzm/) |
