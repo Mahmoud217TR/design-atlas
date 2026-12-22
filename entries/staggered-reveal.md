@@ -6,8 +6,8 @@ summary: "Offset related item entrances to establish a readable sequence."
 tags: ["animation", "lists", "hierarchy", "scroll", "typography"]
 aliases: ["line-by-line reveal"]
 status: "mapped"
-source_ids: ["S094", "S096", "S103", "S107"]
-updated: "2026-12-21"
+source_ids: ["S094", "S096", "S103", "S107", "S111"]
+updated: "2026-12-22"
 ---
 
 # Staggered reveal
@@ -39,3 +39,10 @@ Evidence: [S103](../sources/S103.md). This does not verify a working implementat
 The scroll collection adds a line-by-line text example. This is a sequencing variant: the label does not establish whether scrolling directly scrubs line progress or simply triggers an entrance. Preserve the final readable text and determine the trigger before implementing.
 
 Evidence: [S107](../sources/S107.md), caption and sampled frames. No specific library, timing curve or working implementation was verified.
+
+
+## Further source context
+
+The motion-vocabulary caption repeats this concept. Its example delays and durations are suggested starting values, not verified universal thresholds. Exact carousel prompts and all motion states were not inspected.
+
+Evidence: [S111](../sources/S111.md). Caption or sampled-frame evidence does not establish a working implementation.

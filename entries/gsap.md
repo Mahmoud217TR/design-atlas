@@ -6,8 +6,8 @@ summary: "Named animation tool in the observed resource list."
 tags: ["resources", "animation"]
 aliases: []
 status: "partial"
-source_ids: ["S038"]
-updated: "2026-12-20"
+source_ids: ["S038", "S110"]
+updated: "2026-12-22"
 ---
 
 # GSAP
@@ -27,3 +27,10 @@ Source popularity, star counts and marketing claims were not verified. Similar n
 ## Evidence and next research
 
 [S038](../sources/S038.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+
+## Further source context
+
+The caption names this resource as a starting point for components or motion. No additional implementation detail was established; provenance only.
+
+Evidence: [S110](../sources/S110.md). Caption or sampled-frame evidence does not establish a working implementation.

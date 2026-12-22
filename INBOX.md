@@ -1,6 +1,6 @@
 # Pending source extraction
 
-The collection now records 80 unique Instagram sources, 15 Dribbble shots and 12 website/type references (107 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
+The collection now records 86 unique Instagram sources, 15 Dribbble shots and 12 website/type references (113 sources total). Public captions or page text were read; selected reel frames were inspected. No complete audiovisual review or working-code test is claimed. Three repeated earlier Instagram URLs were collapsed into their existing source records.
 
 Dribbble references and inspected carousel examples are indexed in [Design references](DESIGNS.md). The Dribbble media and animation still await visual review; S083 was inspected across all twelve still slides. Website/type resources are indexed in [Reference websites](WEBSITES.md). Do not infer an implementation stack from a title, still image or marketing copy.
 
@@ -79,3 +79,8 @@ Dribbble references and inspected carousel examples are indexed in [Design refer
 ## Repository
 
 The owner created [Mahmoud217TR/design-atlas](https://github.com/Mahmoud217TR/design-atlas). Maintain the latest GitHub checkout for future intake. The earlier saved ZIP is an initial snapshot; it predates S046 and subsequent repository changes.
+
+
+## December 22 batch
+
+S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md) has sixteen unidentified repositories; [S111](sources/S111.md) retains uninspected carousel slides; [S112](sources/S112.md) needs the complete style sequence; [S113](sources/S113.md) needs canonical identities and licensing checks. The duplicate styles reel resolves to S112 once.

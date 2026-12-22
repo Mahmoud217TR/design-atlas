@@ -6,8 +6,8 @@ summary: "Shift the page to make room for navigation."
 tags: ["navigation", "sidebar"]
 aliases: []
 status: "mapped"
-source_ids: ["S008", "S096", "S100"]
-updated: "2026-12-20"
+source_ids: ["S008", "S096", "S100", "S109"]
+updated: "2026-12-22"
 ---
 
 # Push navigation drawer
@@ -30,3 +30,10 @@ Suggested application: adapt this concept to the actual task and content, then c
 The menu poster describes the foreground page shrinking slightly and moving right to reveal navigation behind it. This is a push-back visual variant; ordinary push navigation does not require scaling. The later sidebar list repeats the push family.
 
 Evidence: [S096](../sources/S096.md), [S100](../sources/S100.md). These observations do not verify code, timing or production behavior.
+
+
+## Further source context
+
+The full-screen menu caption repeats this family. Its suggested use cases are design prompts, not universal suitability rules. Define dismissal, focus return and a reduced-motion state.
+
+Evidence: [S109](../sources/S109.md). Caption or sampled-frame evidence does not establish a working implementation.

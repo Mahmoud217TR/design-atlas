@@ -111,3 +111,9 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S105: Four UI component and agent-workflow resources](S105.md) | chouaib.ui (curator) | carousel-and-page-mapped | 4 | [Source](https://www.instagram.com/p/DgmsSK_CNEh/) |
 | [S106: Voucher-card wording and hierarchy redesign](S106.md) | luiginunesbiz | frame-mapped | 3 | [Source](https://www.instagram.com/reel/DhL1bC5B7Db/) |
 | [S107: Ten scroll-effect reference studies](S107.md) | crownzdesigns (curator) | frame-mapped | 9 | [Source](https://www.instagram.com/reel/Df9Vl3SBicj/) |
+| [S108: Pagination treatment overview](S108.md) | davidm_ai | caption-and-frame-mapped | 3 | [Source](https://www.instagram.com/reel/DhOftrZAqpJ/) |
+| [S109: Eight full-screen menu families](S109.md) | ale.uiux | caption-and-frame-mapped | 8 | [Source](https://www.instagram.com/reel/DhGdHwlJOSw/) |
+| [S110: Nineteen design-repository promotion](S110.md) | artem.novitckii | partial | 3 | [Source](https://www.instagram.com/reel/DhNirg5qY40/) |
+| [S111: Eight motion vocabulary terms](S111.md) | ux.amish | caption-and-frame-mapped | 10 | [Source](https://www.instagram.com/p/Dgqj0JIllbl/) |
+| [S112: Twelve UI styles comparison](S112.md) | ali.builds.things | partial | 2 | [Source](https://www.instagram.com/reel/Dfug2YmzPTh/) |
+| [S113: Fifteen design resources](S113.md) | kunaluxui | partial | 15 | [Source](https://www.instagram.com/reel/DgQW-W3ohT1/) |

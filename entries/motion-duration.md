@@ -6,8 +6,8 @@ summary: "Keep duration appropriate to distance and frequency."
 tags: ["ux", "interaction-design", "animation"]
 aliases: []
 status: "mapped"
-source_ids: ["S009", "S094"]
-updated: "2026-12-20"
+source_ids: ["S009", "S094", "S111"]
+updated: "2026-12-22"
 ---
 
 # Contextual motion duration
@@ -26,3 +26,10 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 
 
 Additional overlapping source evidence: [S094](../sources/S094.md). No distinct behavior was established beyond the existing scope.
+
+
+## Further source context
+
+The motion-vocabulary caption repeats this concept. Its example delays and durations are suggested starting values, not verified universal thresholds. Exact carousel prompts and all motion states were not inspected.
+
+Evidence: [S111](../sources/S111.md). Caption or sampled-frame evidence does not establish a working implementation.

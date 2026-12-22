@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-22 — Six-source design intake
+
+- Added six unique sources S108–S113; one repeated URL deduplicated.
+- Added 27 concept/reference notes and updated 14 existing notes, preserving partial evidence and unresolved resource identities.
+- Catalog now contains 319 entries across 113 sources.
+
 ## 2026-12-21 — Scroll-effect collection
 
 - Added S107 with all ten effect labels recovered from sampled progressing frames, with explicit motion/audio limits.

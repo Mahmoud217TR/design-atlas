@@ -6,8 +6,8 @@ summary: "Use a line to clarify related steps or a nested navigation path."
 tags: ["navigation", "hierarchy", "workflow", "layout"]
 aliases: ["connectedness", "smooth guide"]
 status: "mapped"
-source_ids: ["S098", "S099"]
-updated: "2026-12-20"
+source_ids: ["S098", "S099", "S108"]
+updated: "2026-12-22"
 ---
 
 # Connected path guide
@@ -25,3 +25,10 @@ The adaptation advice is a handoff for future work, not recovered source code. N
 ## Evidence
 
 [S098](../sources/S098.md), [S099](../sources/S099.md). Read the source records for inspection scope and unfinished extraction.
+
+
+## Further source context
+
+The overview includes a connected step treatment. Clarify whether it is sequential workflow progress or ordinary page navigation before assigning completion states.
+
+Evidence: [S108](../sources/S108.md). Caption or sampled-frame evidence does not establish a working implementation.

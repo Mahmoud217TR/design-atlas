@@ -6,8 +6,8 @@ summary: "Keep current location clear with a selected-item treatment and optiona
 tags: ["animation", "microinteraction", "navigation", "tabs", "sidebar", "visual-style"]
 aliases: ["gliding active indicator", "liquid tabs", "sliding pill", "floating notch", "edge bar"]
 status: "mapped"
-source_ids: ["S001", "S002", "S085", "S089", "S092", "S095", "S099"]
-updated: "2026-12-20"
+source_ids: ["S001", "S002", "S085", "S089", "S092", "S095", "S099", "S108"]
+updated: "2026-12-22"
 ---
 
 # Active navigation indicator
@@ -30,3 +30,10 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 The general overview adds a liquid-styled tab indicator. Felt examples name a moving pill, bulged surface, raised notch, filled icon, expanded label and floating bubbles; glass examples add glow, raised selection and a detached side control. A sampled Ariakit edge-bar frame uses a slim marker beside the selected row. These are presentation variants of location/selection feedback. Keep selected state distinguishable from temporary hover or focus; not every variant must glide or use the same deformation.
 
 Evidence: [S085](../sources/S085.md), [S089](../sources/S089.md), [S092](../sources/S092.md), [S095](../sources/S095.md), [S099](../sources/S099.md). These observations do not verify code, timing or production behavior.
+
+
+## Further source context
+
+Pagination pills, tracks and selected segments are further current-location treatments. Selection remains understandable without decorative movement.
+
+Evidence: [S108](../sources/S108.md). Caption or sampled-frame evidence does not establish a working implementation.
