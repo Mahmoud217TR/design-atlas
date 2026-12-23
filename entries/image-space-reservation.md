@@ -6,8 +6,8 @@ summary: "Keep image loading from shifting surrounding layout."
 tags: ["frontend", "quality", "layout", "performance"]
 aliases: []
 status: "mapped"
-source_ids: ["S022", "S119"]
-updated: "2026-12-22"
+source_ids: ["S022", "S119", "S121"]
+updated: "2026-12-23"
 ---
 
 # Reserve image space
@@ -29,3 +29,9 @@ Suggested application: adapt this concept to the actual task and content, then c
 The caption repeats reserving a fixed aspect ratio before image load and pairing it with a skeleton. Select dimensions from actual content rather than imposing one ratio everywhere. This is provenance for the existing layout-stability mechanism.
 
 Evidence: [S119](../sources/S119.md).
+
+## December 23 source
+
+Reinforces allocating the final geometry throughout loading, including non-image content. Pair with geometry-matched skeletons where needed.
+
+Evidence: [S121](../sources/S121.md).

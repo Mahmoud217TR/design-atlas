@@ -6,8 +6,8 @@ summary: "Review repeated defaults for purpose and credibility."
 tags: ["critique", "ai-design", "branding"]
 aliases: ["AI slop", "AI website detection", "vibe-coded design"]
 status: "mapped"
-source_ids: ["S012", "S021", "S034"]
-updated: "2026-12-20"
+source_ids: ["S012", "S021", "S034", "S123"]
+updated: "2026-12-23"
 ---
 
 # Audit generic design conventions
@@ -31,3 +31,9 @@ A visual checklist cannot prove AI authorship. Several sources have additional u
 ## Related
 
 [Primary action hierarchy](primary-action-hierarchy.md), [Coherent brand language](coherent-brand-language.md), [Product-specific imagery](product-specific-imagery.md).
+
+## December 23 source
+
+Sampled reel frames revise a generic gradient travel landing page into a photographic brand-specific hero, simplify ornamental cards and effects, and prefer specific facts over generic visual noise. These are contextual design choices, not a way to identify AI or guarantee a particular sales price.
+
+Evidence: [S123](../sources/S123.md).

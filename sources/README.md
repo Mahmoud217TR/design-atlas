@@ -124,3 +124,6 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S118: Seven inspiration and design-tool bookmarks](S118.md) | uiux.build | partial | 7 | [Source](https://www.instagram.com/p/DhN7OQGo0-o/) |
 | [S119: Seven details for real-user interface polish](S119.md) | ux.amish | partial | 8 | [Source](https://www.instagram.com/p/DhFmMu_llyd/) |
 | [S120: Eight high-craft footer treatments](S120.md) | charles.unemployed | partial | 2 | [Source](https://www.instagram.com/reel/DhI2iydxwXg/) |
+| [S121: Ten responsive loading techniques](S121.md) | theecommguy | caption-mapped | 10 | [Source](https://www.instagram.com/reel/DhROXkSNxSZ/) |
+| [S122: Tactile UI collection — The Kitchen](S122.md) | aiwithloai | partial | 5 | [Source](https://www.instagram.com/reel/DfHXCedOZha/) |
+| [S123: Travel hero refinement checklist](S123.md) | murphmaxxing | partial | 9 | [Source](https://www.instagram.com/reel/DhON9fPBEno/) |

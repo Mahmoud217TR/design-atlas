@@ -6,8 +6,8 @@ summary: "Show a real use case instead of an arbitrary mockup."
 tags: ["branding", "homepage", "critique"]
 aliases: []
 status: "mapped"
-source_ids: ["S029"]
-updated: "2026-12-20"
+source_ids: ["S029", "S123"]
+updated: "2026-12-23"
 ---
 
 # Product-specific imagery
@@ -23,3 +23,9 @@ Suggested application: adapt this concept to the actual task and content, then c
 ## Evidence and next research
 
 [S029](../sources/S029.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+## December 23 source
+
+The travel hero replaces a generic background with a scenic photograph and makes the scene part of the brand composition. Use licensed, relevant images rather than decorative stock by default.
+
+Evidence: [S123](../sources/S123.md).

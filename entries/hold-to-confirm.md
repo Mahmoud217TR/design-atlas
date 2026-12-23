@@ -6,8 +6,8 @@ summary: "Require a sustained press with reversible progress."
 tags: ["animation", "microinteraction", "confirmation", "destructive-actions"]
 aliases: []
 status: "mapped"
-source_ids: ["S001", "S093"]
-updated: "2026-12-20"
+source_ids: ["S001", "S093", "S122"]
+updated: "2026-12-23"
 ---
 
 # Hold to confirm
@@ -34,3 +34,9 @@ Provide a keyboard-operable alternative and clear cancellation. A hold gesture d
 The inbox overview applies a sustained press to draft deletion. Keep progress cancelable before completion and provide an equivalent accessible confirmation route.
 
 Evidence: [S093](../sources/S093.md). These observations do not verify code, timing or production behavior.
+
+## December 23 source
+
+The [primary confirmation study](https://www.dqnamo.com/lab/hold-to-confirm) describes adding a timed undo following the completed hold. The sustained gesture and undo remain distinct safeguards.
+
+Evidence: [S122](../sources/S122.md).

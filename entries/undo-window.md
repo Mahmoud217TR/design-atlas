@@ -6,8 +6,8 @@ summary: "Complete a reversible action while offering a clear recovery route."
 tags: ["recovery", "feedback", "destructive-actions"]
 aliases: ["undo countdown", "undo instead of confirm"]
 status: "mapped"
-source_ids: ["S085", "S090", "S093"]
-updated: "2026-12-20"
+source_ids: ["S085", "S090", "S093", "S122"]
+updated: "2026-12-23"
 ---
 
 # Recoverable action with undo
@@ -29,3 +29,9 @@ The adaptation advice is a handoff for future work, not recovered source code. N
 ## Related
 
 [Readable toast lifetime](readable-toast-lifetime.md), [Separate destructive actions](separate-destructive-actions.md).
+
+## December 23 source
+
+The dqnamo hold-confirmation example links deliberate deletion to a time-limited recovery period. Preserve an accessible alternative for both actions.
+
+Evidence: [S122](../sources/S122.md).

@@ -6,8 +6,8 @@ summary: "Name the action and what it affects."
 tags: ["buttons", "content", "accessibility"]
 aliases: ["verb object", "button microcopy", "CTA wording"]
 status: "mapped"
-source_ids: ["S045", "S046", "S090", "S106"]
-updated: "2026-12-21"
+source_ids: ["S045", "S046", "S090", "S106", "S123"]
+updated: "2026-12-23"
 ---
 
 # Specific action labels
@@ -41,3 +41,9 @@ Additional overlapping source evidence: [S090](../sources/S090.md). No distinct 
 In [S106](../sources/S106.md), a generic buying label becomes an order action that mentions the offer. The final card also uses a deferral label in place of a generic close label. Both make sense only when they predict the actual result: distinguish continuing into an order flow from placing an order, and keep deferral from implying that dismissal forfeits a benefit unless that is true.
 
 The primary and secondary labels were visible; neither button was exercised. No navigation, purchase or discount-application behavior was verified.
+
+## December 23 source
+
+The sampled list recommends changing generic action labels; use a clear description of what the visitor will do next.
+
+Evidence: [S123](../sources/S123.md).

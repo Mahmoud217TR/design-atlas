@@ -97,3 +97,9 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 - [S118](sources/S118.md): seven names mapped; selected Godly merged into Recent after primary succession statement. Page Flows primary text and nonselected carousel visuals remain uninspected.
 - [S119](sources/S119.md): all seven caption topics mapped; selected long-name still inspected. Other slide timelines, device behavior and exact implementation remain untested.
 - [S120](sources/S120.md): all eight footer labels recovered, but only two scenic examples sampled. Original sites, full treatment timelines and source attribution require more inspection.
+
+## December 23 reel intake
+
+- [S121](sources/S121.md): all ten topics mapped from caption; complete visuals and performance tests outstanding.
+- [S122](sources/S122.md): identity and three primary examples verified; license, compatibility and full reel outstanding.
+- [S123](sources/S123.md): sampled travel hero and readable suggestions mapped; complete list, audio and guide outstanding.
