@@ -6,8 +6,8 @@ summary: "Unfold successive menu rows while making room in the surrounding layou
 tags: ["animation", "menus", "navigation", "layout"]
 aliases: []
 status: "mapped"
-source_ids: ["S096"]
-updated: "2026-12-20"
+source_ids: ["S096", "S130"]
+updated: "2026-12-24"
 ---
 
 # Folding menu rows
@@ -25,3 +25,9 @@ The adaptation advice is a handoff for future work, not recovered source code. N
 ## Evidence
 
 [S096](../sources/S096.md). Read the source records for inspection scope and unfinished extraction.
+
+## December 24 source variation
+
+Graphic Hunters is described as rows unfolding during scrolling to introduce services. The same expanding/folding row idea can be adapted outside menus; keep content in normal document order and do not infer a folding renderer or exact transform.
+
+Evidence: [S130](../sources/S130.md). No new runtime verification is claimed.

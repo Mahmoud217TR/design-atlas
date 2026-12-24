@@ -127,3 +127,15 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S121: Ten responsive loading techniques](S121.md) | theecommguy | caption-mapped | 10 | [Source](https://www.instagram.com/reel/DhROXkSNxSZ/) |
 | [S122: Tactile UI collection — The Kitchen](S122.md) | aiwithloai | partial | 5 | [Source](https://www.instagram.com/reel/DfHXCedOZha/) |
 | [S123: Travel hero refinement checklist](S123.md) | murphmaxxing | partial | 9 | [Source](https://www.instagram.com/reel/DhON9fPBEno/) |
+| [S124: Seven design resource destinations](S124.md) | moresaraev | mapped | 4 | [Source](https://www.instagram.com/reel/DhSavKZIutW/) |
+| [S125: Screenshot-to-code demonstration](S125.md) | itstundeanthony | partial | 1 | [Source](https://www.instagram.com/reel/Dcd3eY1iOMA/) |
+| [S126: Design Markdown for coding agents](S126.md) | yasino_akkad | partial | 1 | [Source](https://www.instagram.com/reel/DhQmSScIiMi/) |
+| [S127: Reference repositories for advanced effects](S127.md) | cindiezhu | partial | 1 | [Source](https://www.instagram.com/reel/DdrK2xeJY15/) |
+| [S128: Recompose 3D heroes for phones](S128.md) | textura.eu | mapped | 2 | [Source](https://www.instagram.com/reel/DfK9uklOWJ_/) |
+| [S129: Nine UI resource recommendations](S129.md) | lepadatu.dev | partial | 10 | [Source](https://www.instagram.com/reel/DhOGnU6hkj-/) |
+| [S130: Ten animated service and project sections](S130.md) | kopp | mapped | 6 | [Source](https://www.instagram.com/reel/DgdsqAfKSs0/) |
+| [S131: Website builder resource promotion](S131.md) | alyshadaily | partial | 0 | [Source](https://www.instagram.com/reel/DbqYVjazc5Q/) |
+| [S132: Web-design skill promotion](S132.md) | seymourofdevin | partial | 0 | [Source](https://www.instagram.com/reel/DbD5zDoBGXM/) |
+| [S133: Six animated footers](S133.md) | thedzianis | partial | 2 | [Source](https://www.instagram.com/reel/DhTE5GmAC4B/) |
+| [S134: WebGPU effect examples](S134.md) | lucaswebq | partial | 1 | [Source](https://www.instagram.com/reel/DgvGvSEg2Pp/) |
+| [S135: Cinematic hero using looping video](S135.md) | janustiu | mapped | 2 | [Source](https://www.instagram.com/reel/Da0GgfHuCRr/) |

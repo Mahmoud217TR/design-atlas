@@ -6,8 +6,8 @@ summary: "Preview color and typography choices on a sample website."
 tags: ["resources", "design-tools", "color", "typography"]
 aliases: []
 status: "researched"
-source_ids: ["S118"]
-updated: "2026-12-22"
+source_ids: ["S118", "S124"]
+updated: "2026-12-24"
 ---
 
 # Realtime Colors
@@ -23,3 +23,9 @@ Use this as a research candidate. Check the selected item’s current documentat
 ## Evidence
 
 [S118](../sources/S118.md). Primary text checks are dated 2026-12-22 where stated.
+
+## December 24 source variation
+
+The caption recommends previewing palette and fonts on a website before committing. The previously checked primary tool already covers this.
+
+Evidence: [S124](../sources/S124.md). No new runtime verification is claimed.

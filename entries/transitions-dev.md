@@ -6,8 +6,8 @@ summary: "UI-motion library, component builder and agent-workflow reference."
 tags: ["resources", "components", "animation", "transition", "ai", "design-tools"]
 aliases: ["transitions.dev"]
 status: "mapped"
-source_ids: ["S105"]
-updated: "2026-12-21"
+source_ids: ["S105", "S129"]
+updated: "2026-12-24"
 ---
 
 # Transitions.dev
@@ -30,3 +30,9 @@ Identity and the narrow primary-page descriptions above were checked on 2026-12-
 ## Related concepts
 
 [Origin aware popover](origin-aware-popover.md), [Pill menu morph](pill-menu-morph.md), [Staggered reveal](staggered-reveal.md).
+
+## December 24 source variation
+
+Caption repeats its role for menu, modal and toast motion. Existing primary description already supports this; no stable inventory counts adopted.
+
+Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.

@@ -6,8 +6,8 @@ summary: "React design-system reference for dashboards, charts and agent interfa
 tags: ["resources", "components", "react", "design-systems", "dashboard", "charts", "ai"]
 aliases: ["boardui.com", "Board UI"]
 status: "mapped"
-source_ids: ["S105"]
-updated: "2026-12-21"
+source_ids: ["S105", "S129"]
+updated: "2026-12-24"
 ---
 
 # BoardUI
@@ -30,3 +30,9 @@ Identity and the narrow primary-page descriptions above were checked on 2026-12-
 ## Related concepts
 
 [Component documentation](component-documentation.md), [Semantic design tokens](semantic-design-tokens.md), [Responsive data tables](responsive-data-tables.md).
+
+## December 24 source variation
+
+Caption recommends it as a dashboard resource and mentions free and Pro access. Existing BoardUI entry already records the React dashboard focus, so no duplicate entry or hard-coded counts.
+
+Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.

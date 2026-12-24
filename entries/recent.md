@@ -6,8 +6,8 @@ summary: "Curated design inspiration feed that takes the place of Godly."
 tags: ["resources", "inspiration", "web-design"]
 aliases: ["Recent", "Godly", "godly.website", "recent.design"]
 status: "researched"
-source_ids: ["S113", "S118"]
-updated: "2026-12-22"
+source_ids: ["S113", "S118", "S124"]
+updated: "2026-12-24"
 ---
 
 # Recent
@@ -23,3 +23,9 @@ Research scope is published identity and purpose, checked 2026-12-22. Earlier so
 ## Evidence
 
 [S113](../sources/S113.md), [S118](../sources/S118.md). Read each source for its inspection limits.
+
+## December 24 source variation
+
+The curator calls the inspiration gallery Godly. Keep the existing Recent alias and verified succession evidence; this is not another resource.
+
+Evidence: [S124](../sources/S124.md). No new runtime verification is claimed.

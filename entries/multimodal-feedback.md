@@ -6,8 +6,8 @@ summary: "Match optional sound to an on-screen event."
 tags: ["forms", "password", "feedback"]
 aliases: []
 status: "mapped"
-source_ids: ["S032"]
-updated: "2026-12-20"
+source_ids: ["S032", "S129"]
+updated: "2026-12-24"
 ---
 
 # Redundant visual and audio feedback
@@ -23,3 +23,9 @@ Suggested application: adapt this concept to the actual task and content, then c
 ## Evidence and next research
 
 [S032](../sources/S032.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+## December 24 source variation
+
+Kobra resource claims sound cues paired with presses; keep meaning in the visible state, and make audio optional. This source is a catalog description, not a listened-to or tested audio example.
+
+Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.

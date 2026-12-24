@@ -103,3 +103,18 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 - [S121](sources/S121.md): all ten topics mapped from caption; complete visuals and performance tests outstanding.
 - [S122](sources/S122.md): identity and three primary examples verified; license, compatibility and full reel outstanding.
 - [S123](sources/S123.md): sampled travel hero and readable suggestions mapped; complete list, audio and guide outstanding.
+
+
+## December 24 twelve-reel intake
+
+- [S124](sources/S124.md): all seven named destinations consolidated into four resources; no live examples tested.
+- [S125](sources/S125.md): screenshot-to-code identified; creator verdict and demo results unreviewed.
+- [S126](sources/S126.md): Awesome DESIGN.md identified and primary repo checked; narration and demonstration incomplete.
+- [S127](sources/S127.md): adaptation workflow mapped; four repo names and guide remain unidentified.
+- [S128](sources/S128.md): mobile scene recomposition mapped; actual device performance not tested.
+- [S129](sources/S129.md): all nine names recorded, eight recognized; exact Liquid Glass UI project unresolved, component-level rights and actual behavior require checks.
+- [S130](sources/S130.md): ten caption examples grouped by behavior; direct sites and timelines unreviewed.
+- [S131](sources/S131.md) and [S132](sources/S132.md): opening/sample frames and caption inspected; specific tools/skills unverified; no invented concepts.
+- [S133](sources/S133.md): six footer labels and Keld Studio visual identified; exact mechanisms and remaining site identities unresolved.
+- [S134](sources/S134.md): vgpu identity matched to gallery; remaining timeline unreviewed.
+- [S135](sources/S135.md): video-hero approach and MotionSites catalog mapped; full tutorial and actual performance untested.

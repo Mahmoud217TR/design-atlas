@@ -6,8 +6,8 @@ summary: "Interactive React component reference with agent-oriented discovery."
 tags: ["resources", "components", "react", "microinteraction", "ai"]
 aliases: ["bencho.dev"]
 status: "mapped"
-source_ids: ["S105"]
-updated: "2026-12-21"
+source_ids: ["S105", "S129"]
+updated: "2026-12-24"
 ---
 
 # Bencho
@@ -30,3 +30,9 @@ Identity and the narrow primary-page descriptions above were checked on 2026-12-
 ## Related concepts
 
 [Voice capture control](voice-capture-control.md), [Active indicator glide](active-indicator-glide.md), [Hold to confirm](hold-to-confirm.md).
+
+## December 24 source variation
+
+Caption calls out tuning example blocks with controls before copying. Existing primary checked interaction examples remain the reference. Verify selected example and license rather than extrapolating promotional free counts.
+
+Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.
