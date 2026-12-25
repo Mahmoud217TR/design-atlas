@@ -6,8 +6,8 @@ summary: "Combine large readable type and a foreground subject to create a depth
 tags: ["hero", "typography", "composition", "images"]
 aliases: []
 status: "mapped"
-source_ids: ["S123"]
-updated: "2026-12-23"
+source_ids: ["S123", "S136"]
+updated: "2026-12-25"
 ---
 
 # Layered photographic wordmark
@@ -23,3 +23,7 @@ Keep the wordmark recognizable; ensure the main heading remains accessible and r
 ## Evidence
 
 [S123](../sources/S123.md). No runtime implementation was tested.
+
+## Floating-product variant
+
+[S136](../sources/S136.md) samples a sneaker hero where a single floating product sits over very large stacked outline/solid type, partially covering it. The outline treatment keeps the wordmark present without competing with the product; ensure the covered letters are not essential to comprehension and that the full name remains accessible text.

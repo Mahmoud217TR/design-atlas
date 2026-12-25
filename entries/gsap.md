@@ -6,7 +6,7 @@ summary: "Named animation tool in the observed resource list."
 tags: ["resources", "animation"]
 aliases: []
 status: "partial"
-source_ids: ["S038", "S110"]
+source_ids: ["S038", "S110", "S139"]
 updated: "2026-12-22"
 ---
 
@@ -34,3 +34,5 @@ Source popularity, star counts and marketing claims were not verified. Similar n
 The caption names this resource as a starting point for components or motion. No additional implementation detail was established; provenance only.
 
 Evidence: [S110](../sources/S110.md). Caption or sampled-frame evidence does not establish a working implementation.
+
+Also named in the caption list of [S139](../sources/S139.md); provenance only. For a Vue/Blade-first alternative see [Anime.js](anime-js.md).

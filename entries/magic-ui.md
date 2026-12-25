@@ -6,7 +6,7 @@ summary: "Animated React components and effects intended to complement shadcn/ui
 tags: ["resources", "components", "react", "animation", "shadcn"]
 aliases: ["magicui.design"]
 status: "researched"
-source_ids: ["S038", "S115", "S117"]
+source_ids: ["S038", "S115", "S117", "S139"]
 updated: "2026-12-25"
 ---
 
@@ -33,3 +33,5 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S038](../sources/S038.md), [S115](../sources/S115.md), [S117](../sources/S117.md). Read each source for its inspection limits.
+
+Also named in the caption list of [S139](../sources/S139.md); provenance only.

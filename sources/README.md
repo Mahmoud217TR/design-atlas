@@ -139,3 +139,9 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S133: Six animated footers](S133.md) | thedzianis | partial | 2 | [Source](https://www.instagram.com/reel/DhTE5GmAC4B/) |
 | [S134: WebGPU effect examples](S134.md) | lucaswebq | partial | 1 | [Source](https://www.instagram.com/reel/DgvGvSEg2Pp/) |
 | [S135: Cinematic hero using looping video](S135.md) | janustiu | mapped | 2 | [Source](https://www.instagram.com/reel/Da0GgfHuCRr/) |
+| [S136: Hero-section examples: product cutouts, floating product, centered headline](S136.md) | marcelodesignxh | partial | 3 | [Source](https://www.instagram.com/reel/DeM4Xlhhkgu/) |
+| [S137: Five website-building resources, frame-confirmed](S137.md) | bendoescareer | frame-mapped | 5 | [Source](https://www.instagram.com/reel/DgKmsp3xCkv/) |
+| [S138: Building a 3D website from a template via an MCP tool in Claude](S138.md) | seanaiux | partial | 1 | [Source](https://www.instagram.com/reel/DhVYFSgR9XL/) |
+| [S139: Five code libraries for one-shot websites](S139.md) | bendoescareer | caption-mapped | 5 | [Source](https://www.instagram.com/reel/DhSHSuHOnbD/) |
+| [S140: Two captured website resources; advertised third not captured](S140.md) | kevin.snippet | partial | 2 | [Source](https://www.instagram.com/reel/DcoKnHuzThn/) |
+| [S141: Six motion-inspiration sites](S141.md) | itsmariahbrunner | partial | 6 | [Source](https://www.instagram.com/reel/De4EwvahdMl/) |

@@ -6,7 +6,7 @@ summary: "Motion-first site and section prompt gallery including video backgroun
 tags: ["resources", "ai", "animation", "hero", "design-tools", "inspiration"]
 aliases: ["motionsites.ai"]
 status: "researched"
-source_ids: ["S135"]
+source_ids: ["S135", "S141"]
 updated: "2026-12-24"
 ---
 
@@ -28,3 +28,5 @@ Study relevant compositions and determine whether video or real interaction is n
 ## Evidence
 
 [S135](../sources/S135.md). No complete audiovisual review or runtime test was performed.
+
+Also named in the caption list of [S141](../sources/S141.md); provenance only. For the finished-template layer see [uberdesigner](uberdesigner.md).

@@ -6,7 +6,7 @@ summary: "Named motion library; exact package needs checking."
 tags: ["resources", "animation"]
 aliases: []
 status: "partial"
-source_ids: ["S038", "S113"]
+source_ids: ["S038", "S113", "S139"]
 updated: "2026-12-22"
 ---
 
@@ -34,3 +34,5 @@ Source popularity, star counts and marketing claims were not verified. Similar n
 The resource roundup repeats the Motion name. Exact package, version and canonical project identity remain to be checked.
 
 Evidence: [S113](../sources/S113.md). Caption or sampled-frame evidence does not establish a working implementation.
+
+Also named in the caption list of [S139](../sources/S139.md); provenance only, exact package still unchecked.

@@ -118,3 +118,13 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 - [S133](sources/S133.md): six footer labels and Keld Studio visual identified; exact mechanisms and remaining site identities unresolved.
 - [S134](sources/S134.md): vgpu identity matched to gallery; remaining timeline unreviewed.
 - [S135](sources/S135.md): video-hero approach and MotionSites catalog mapped; full tutorial and actual performance untested.
+
+## December 25 six-reel intake
+
+- [S136](sources/S136.md): three hero compositions mapped (diagonal cutouts new; floating-product and centered-headline as variants of existing entries). Further heroes may exist past the sign-up wall; the third hero's sub-copy/CTA were obscured.
+- [S137](sources/S137.md): all five resources frame-confirmed; three new references and one enriched entry (KokonutUI, previously S091) researched from primary sources. No code installed or tested.
+- [S138](sources/S138.md): uberdesigner identity verified via primary site, not displayed in the reel; reel-side domain/install steps unknown. Monthly fair-use limit conflicts between homepage and terms; Syria payment feasibility unverified.
+- [S139](sources/S139.md): five caption names, all existing entries — provenance only; demonstrations and exact package identities uninspected.
+- [S140](sources/S140.md): OriginKit and daisyUI captured and researched; the advertised third website was never captured and remains unknown. OriginKit exact Pro/Ultimate prices and current beta status unverified.
+- [S141](sources/S141.md): six caption names; domains not displayed. Prompt Motion is a probable identification (prompt-motion.com), not reel-verified. Savee Syria payment/eligibility unverified if ever paid.
+- Cross-cutting: Apache ECharts RTL mirroring unproven (Arabic locale exists; prototype before standardising); daisyUI per-component RTL/accessibility spot-check still needed in a real Blade+Vue page.
