@@ -6,8 +6,8 @@ summary: "Design-asset and component collection across UI kits, textures and sha
 tags: ["resources", "design-tools", "3d", "shaders", "components", "inspiration"]
 aliases: ["horizonx.so"]
 status: "researched"
-source_ids: ["S129"]
-updated: "2026-12-24"
+source_ids: ["S129", "S160"]
+updated: "2026-12-25"
 ---
 
 # HorizonX
@@ -28,3 +28,9 @@ Use the site as an asset discovery reference. Check the chosen artifact, actual 
 ## Evidence
 
 [S129](../sources/S129.md). No complete audiovisual review or runtime test was performed.
+
+## December 25 provenance (S160)
+
+Caption lists this among seven "UI motion libraries" (OrbUI, beUI, Bencho, Transitions.dev, HorizonX, Motion Brew, Tactile UI). Paid design assets/kits/shaders, not a component library — the reel's "UI motion libraries" framing overstates its category. Provenance only; links were comment-gated ("MOTION") and not requested.
+
+Evidence: [S160](../sources/S160.md).

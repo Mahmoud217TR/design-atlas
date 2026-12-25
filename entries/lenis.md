@@ -6,8 +6,8 @@ summary: "Named scrolling tool in the observed resource list."
 tags: ["resources", "scroll"]
 aliases: []
 status: "partial"
-source_ids: ["S038", "S148"]
-updated: "2026-12-20"
+source_ids: ["S038", "S148", "S159"]
+updated: "2026-12-25"
 ---
 
 # Lenis
@@ -27,3 +27,9 @@ Source popularity, star counts and marketing claims were not verified. Similar n
 ## Evidence and next research
 
 [S038](../sources/S038.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+## December 25 provenance (S159)
+
+Frame inspection shows Lenis presented for velocity-based smooth scrolling, with a Lando Norris OFF+BRAND example card. Owners were not shown on screen; no licence or implementation detail established. Smooth-scroll caution stands: respect reduced motion and native scroll expectations, especially on touch.
+
+Evidence: [S159](../sources/S159.md).

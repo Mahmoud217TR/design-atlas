@@ -6,7 +6,7 @@ summary: "Animated React and React Native components with MIT core and optional 
 tags: ["resources", "components", "animation", "react", "build"]
 aliases: ["beUI"]
 status: "researched"
-source_ids: ["S113", "S129"]
+source_ids: ["S113", "S129", "S160"]
 updated: "2026-12-25"
 ---
 
@@ -41,3 +41,9 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 Reel identifies animated React components. [Official About](https://beui.dev/about) says React/Next.js, Tailwind v4 and Framer Motion on web, Reanimated/Uniwind on native; it distinguishes MIT free components from paid Pro blocks/templates. Current counts differ from the reel. Not a Vue drop-in.
 
 Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.
+
+## December 25 provenance (S160)
+
+Caption lists this among seven "UI motion libraries" (OrbUI, beUI, Bencho, Transitions.dev, HorizonX, Motion Brew, Tactile UI). Everyday React/RN product controls with translatable labels; contrast [OrbUI](orbui.md) (AI/voice presence), [Motion Brew](motion-brew.md) (product cards) and [Tactile UI](tactile-ui.md) (hardware-skeuomorphic, Vue-capable). Provenance only; links were comment-gated ("MOTION") and not requested.
+
+Evidence: [S160](../sources/S160.md).

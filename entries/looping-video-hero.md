@@ -6,8 +6,8 @@ summary: "Use a short pre-rendered visual loop instead of an unnecessary interac
 tags: ["hero", "animation", "video", "performance"]
 aliases: ["cinematic video hero", "video background"]
 status: "mapped"
-source_ids: ["S135"]
-updated: "2026-12-24"
+source_ids: ["S135", "S157"]
+updated: "2026-12-25"
 ---
 
 # Looping video hero background
@@ -25,3 +25,9 @@ The adaptation is a proposal, not source code or a claim that the original effec
 ## Evidence
 
 [S135](../sources/S135.md). No complete audiovisual review or runtime test was performed.
+
+## Abstract video hero variant (S157)
+
+Caption names an "abstract video hero" at orchid.ai — the same pre-rendered-loop mechanism with abstract rather than product footage. Caption-level only; the live site was not inspected. Abstract loops suit AI/brand heroes where no product visual exists, but carry the same weight/autoplay/reduced-motion constraints as the parent pattern.
+
+Evidence: [S157](../sources/S157.md).

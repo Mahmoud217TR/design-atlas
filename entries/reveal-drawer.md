@@ -6,8 +6,8 @@ summary: "Expose navigation from beneath the page."
 tags: ["navigation", "sidebar"]
 aliases: []
 status: "mapped"
-source_ids: ["S008", "S100"]
-updated: "2026-12-20"
+source_ids: ["S008", "S100", "S164"]
+updated: "2026-12-25"
 ---
 
 # Reveal navigation drawer
@@ -26,3 +26,9 @@ Suggested application: adapt this concept to the actual task and content, then c
 
 
 Additional overlapping source evidence: [S100](../sources/S100.md). No distinct behavior was established beyond the existing scope.
+
+## Push-down variant (S164)
+
+Caption item 10 ("push-down drawer", a creator favorite): the whole website moves down and shows the links underneath — this reveal mechanism on the vertical axis. Caption-level only. Distinct from [Page-drop navigation](page-drop-navigation.md), where multiple page surfaces are the menu. Watch sticky headers and scroll position restoration when the page translates.
+
+Evidence: [S164](../sources/S164.md).

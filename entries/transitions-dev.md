@@ -6,8 +6,8 @@ summary: "UI-motion library, component builder and agent-workflow reference."
 tags: ["resources", "components", "animation", "transition", "ai", "design-tools"]
 aliases: ["transitions.dev"]
 status: "mapped"
-source_ids: ["S105", "S129"]
-updated: "2026-12-24"
+source_ids: ["S105", "S129", "S160"]
+updated: "2026-12-25"
 ---
 
 # Transitions.dev
@@ -36,3 +36,9 @@ Identity and the narrow primary-page descriptions above were checked on 2026-12-
 Caption repeats its role for menu, modal and toast motion. Existing primary description already supports this; no stable inventory counts adopted.
 
 Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.
+
+## December 25 provenance (S160)
+
+Caption lists this among seven "UI motion libraries" (OrbUI, beUI, Bencho, Transitions.dev, HorizonX, Motion Brew, Tactile UI). Menu/modal/toast motion plus agent tooling; the reel groups it with component libraries, but its centre is transition patterns, not product controls. Provenance only; links were comment-gated ("MOTION") and not requested.
+
+Evidence: [S160](../sources/S160.md).

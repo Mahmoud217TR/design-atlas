@@ -144,3 +144,16 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 - [S152](sources/S152.md): five skills resolved incl. two renames; Visualize has no Arabic TTS; Claude Shorts Linux untested and Arabic captions undocumented.
 - [S153](sources/S153.md): Magic Cursor Mac-only per docs vs Windows shown in reel; output terms and Laravel/Vue support unverified.
 - [S154](sources/S154.md): CORSO identity frame-mapped; full applications and guidelines uninspected.
+
+## December 25 batch-3 intake
+
+- [S155](sources/S155.md): five GetLayers prompt sites frame-mapped as design references; prompt contents/line counts gated and unverified, per-template asset/font licences unitemised, Syria Stripe payment unverified.
+- [S156](sources/S156.md): caption-level 3D/WebGL list; Spline Community per-piece licences and WebGPU Showcase pieces unverified.
+- [S157](sources/S157.md): seven hero patterns caption-level with live domains; no live-site inspection claimed, MCP guide gated.
+- [S158](sources/S158.md): items 1–3 frame-mapped; items 4–5 (Griflan Labs perspective grid, swinging cards) titles unverified — no guessed entries; Lando Norris thumbnail hero unseen in sampled frames.
+- [S159](sources/S159.md): GSAP/Vanta/Lenis provenance only; repo owners not shown on screen.
+- [S160](sources/S160.md): OrbUI/Motion Brew/Tactile UI researched; all single-maker Oct–Dec 2026 launches with drifting counts, none claims RTL; Tactile UI personal-only free tier is a client-work licence trap.
+- [S161](sources/S161.md): nine AI chat kits researched; Craftwork 65+ count unverified, HextaUI Solo price conflict ($49/$79), OpenUI token claim maintainer-benchmarked; no kit documents Arabic/RTL — spike Arabic before adopting prebuilt surfaces (CopilotKit/NLUX).
+- [S162](sources/S162.md): seven testimonial patterns caption-level; live examples gated.
+- [S163](sources/S163.md): Arabic Refero Styles provenance; coding tool illegible, 2,000+ is a creator/vendor claim.
+- [S164](sources/S164.md): ten navigation patterns caption-level (four new, six variants); live examples gated.

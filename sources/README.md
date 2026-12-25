@@ -158,3 +158,13 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S152: Five Claude skills](S152.md) | nocode.joshua | caption-mapped | 5 | [Source](https://www.instagram.com/reel/Dg7kVGohINU/) |
 | [S153: Magic Cursor brand-design episode](S153.md) | thisguyvibecodes | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhWfqb_hMKN/) |
 | [S154: CORSO brand identity case film](S154.md) | rupture.branding | frame-mapped | 1 | [Source](https://www.instagram.com/reel/Dfpu521PAj-/) |
+| [S155: Viral Website Prompts Part 31 — five GetLayers prompt sites](S155.md) | textura.eu | frame-mapped | 6 | [Source](https://www.instagram.com/p/DhL0TjbjnuI/) |
+| [S156: 3D & WebGL references — Spline Community, WebGPU Showcase, R3F, GetLayers](S156.md) | textura.eu | caption-mapped | 4 | [Source](https://www.instagram.com/p/DhI8JHWD2Ur/) |
+| [S157: Seven hero sections with live domains](S157.md) | kopp | caption-mapped | 6 | [Source](https://www.instagram.com/p/DhTvN_ZluH_/) |
+| [S158: Five website animations](S158.md) | kevin.snippet | frame-mapped | 3 | [Source](https://www.instagram.com/reel/Dg2msKPR1Ed/) |
+| [S159: Three GitHub repos — GSAP, Vanta.js, Lenis](S159.md) | ayushidecodes.ai | frame-mapped | 3 | [Source](https://www.instagram.com/reel/Dg-OFQPIRVm/) |
+| [S160: Seven UI motion libraries](S160.md) | ux.robin | caption-mapped | 7 | [Source](https://www.instagram.com/p/DhNE-vSiBlr/) |
+| [S161: Nine AI chat UI kits](S161.md) | craftwork.design | caption-mapped | 9 | [Source](https://www.instagram.com/p/DhBFyK_iJmq/) |
+| [S162: Seven testimonial sections](S162.md) | kopp | caption-mapped | 7 | [Source](https://www.instagram.com/reel/DhEPs_5RFgJ/) |
+| [S163: Arabic Refero Styles walkthrough](S163.md) | ahmed.aaddel | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DdWkJtrCLu1/) |
+| [S164: Ten navigation patterns](S164.md) | kopp | caption-mapped | 8 | [Source](https://www.instagram.com/reel/DgbTe9aIbU8/) |

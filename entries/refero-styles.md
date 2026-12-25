@@ -6,7 +6,7 @@ summary: "Measured, role-annotated design systems extracted from shipped product
 tags: ["resources", "website-reference", "design-systems", "design-tools", "documentation"]
 aliases: ["styles.refero.design", "DESIGN.md library"]
 status: "researched"
-source_ids: ["S081", "S147"]
+source_ids: ["S081", "S147", "S163"]
 updated: "2026-12-25"
 ---
 
@@ -37,3 +37,11 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Related
 
 [Component specification and handoff](component-documentation.md), [Coherent brand language](coherent-brand-language.md), [Refero](refero.md).
+
+## December 25 Arabic-reel provenance (S163)
+
+An Arabic reel (@ahmed.aaddel, overlay "سر تصميم 2000 موقع عالمي مجانا" — the secret of designing 2,000 world-class sites free) walks styles.refero.design: "High-quality DESIGN.md examples for AI agents", "Browse 2,000+ AI-readable design systems" (creator/vendor claim, recorded as such), style filters (Brutalist UI, Retro Digital, Monospace UI, Organic Modern, Experimental Type, Monochrome, Muted Luxury, Vibrant Brand), and an Apple detail page (Apple Blue #0071e3, SF Pro, DESIGN.md / Tailwind v4 / CSS Variables / Design Tokens, Copy .md). It then feeds a DESIGN.md to a coding tool (name illegible in frames) with the Arabic prompt "اعملي موقع بنفس التصميم ده" (make me a site with this same design). Frame-mapped, audio not transcribed; no other tool named.
+
+This is exactly the brand-clone usage the guardrail above warns against: extract roles and relationships, re-skin with own tokens and licensed/free fonts, never ship the named brand's identity, logos or copy. The Arabic prompt workflow itself is notable — DESIGN.md as a language-agnostic design brief — but Arabic type/RTL still must be re-derived, not inherited from an LTR extraction.
+
+Evidence: [S163](../sources/S163.md).

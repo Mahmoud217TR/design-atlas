@@ -6,7 +6,7 @@ summary: "Interactive React component reference with agent-oriented discovery."
 tags: ["resources", "components", "react", "microinteraction", "ai"]
 aliases: ["bencho.dev"]
 status: "researched"
-source_ids: ["S105", "S129"]
+source_ids: ["S105", "S129", "S160"]
 updated: "2026-12-25"
 ---
 
@@ -46,3 +46,9 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 Caption calls out tuning example blocks with controls before copying. Existing primary checked interaction examples remain the reference. Verify selected example and license rather than extrapolating promotional free counts.
 
 Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.
+
+## December 25 provenance (S160)
+
+Caption lists this among seven "UI motion libraries" (OrbUI, beUI, Bencho, Transitions.dev, HorizonX, Motion Brew, Tactile UI). Gesture-first showcase moments plus UI sounds; contrast [Motion Brew](motion-brew.md) finished product cards and [OrbUI](orbui.md) agent-state pieces. Provenance only; links were comment-gated ("MOTION") and not requested.
+
+Evidence: [S160](../sources/S160.md).

@@ -6,7 +6,7 @@ summary: "Plug-and-play animated 3D canvas backgrounds for any HTML element, via
 tags: ["resources", "animation", "3d", "hero", "frontend", "vue"]
 aliases: ["vantajs.com", "tengbao/vanta"]
 status: "researched"
-source_ids: ["S148"]
+source_ids: ["S148", "S159"]
 updated: "2026-12-25"
 ---
 
@@ -29,3 +29,9 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S148](../sources/S148.md). No installation or runtime test was performed.
+
+## December 25 provenance (S159)
+
+Frame inspection shows the Vanta.js effect picker (Waves/Birds) presented as one of three recommended GitHub repos. Consistent with the researched scope above; the unmaintained/pin-versions caveat stands. Provenance only.
+
+Evidence: [S159](../sources/S159.md).
