@@ -7,7 +7,7 @@ tags: ["resources", "components", "react", "animation", "shadcn"]
 aliases: ["magicui.design"]
 status: "researched"
 source_ids: ["S038", "S115", "S117"]
-updated: "2026-12-22"
+updated: "2026-12-25"
 ---
 
 # Magic UI
@@ -19,6 +19,16 @@ The caption and slide 7 identify [magicui.design](https://magicui.design/). Prim
 ## Handoff and limits
 
 Research scope is published identity and purpose, checked 2026-12-22. Earlier social captions supplied the initial research lead. Check current access, selected component dependencies, license and actual behavior before adoption. No installation, runtime test or accessibility audit was performed.
+
+## Benefit analysis
+
+Checked 2026-12-25 against primary sources. Judged on what it adds and its benefit, not a feature inventory.
+
+- **What it adds:** The default reference point in this category — the broadest, most battle-tested set of landing-page effects among its peers, so other libraries are largely measured against it. Little that is conceptually unique; its edge is scale, polish, and adoption.
+- **Benefit:** Strongest fit for React/Next.js marketing work, including a dark-and-gold site once restyled — owning the source makes that feasible. No direct use in Laravel+Vue beyond design reference or manual porting; usable as-is only if a Laravel project uses Inertia+React. MIT and free; optional paid Pro tier unnecessary. Maintenance healthy: ~24,500 GitHub stars, 1,503 commits at check. No RTL support claim found in docs checked — Arabic text-splitting/marquee effects need per-component auditing, since letter-level animation can break Arabic script joining.
+- **Costs/risks:** Popularity is also the risk: unmodified pieces read as template. Effects can be heavy; each copied component is code Marlo maintains, with manual updates.
+- **Verdict:** reach for it — React marketing/landing contexts; reference-only for Vue.
+- **Evidence:** https://magicui.design/docs · https://github.com/magicuidesign/magicui
 
 ## Evidence
 

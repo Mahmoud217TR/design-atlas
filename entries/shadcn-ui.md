@@ -7,7 +7,7 @@ tags: ["resources", "components", "react", "design-systems"]
 aliases: []
 status: "researched"
 source_ids: ["S038", "S110", "S114"]
-updated: "2026-12-22"
+updated: "2026-12-25"
 ---
 
 # shadcn/ui
@@ -23,6 +23,16 @@ Consider it as a component foundation. [Kibo UI](kibo-ui.md), [ReUI](reui.md) an
 ## Research scope and constraints
 
 Primary introduction and source captions were read. Individual component code, licensing, accessibility behavior and project compatibility still need review before adoption. No installation or runtime test was performed.
+
+## Benefit analysis
+
+Checked 2026-12-25 against primary sources. Judged on what it adds and its benefit, not a feature inventory.
+
+- **What it adds:** The ownership model itself. Traditional libraries force a choice between their styling/API and forking; shadcn removes the ceiling by making the component your file from day one, while the registry/CLI keeps distribution one command. That model — not any single component — is the durable idea, and it spawned an ecosystem (registries, ports, agent tooling).
+- **Benefit:** Directly usable through **shadcn-vue** (unovue's MIT port, built on Reka UI, supports Vite/Nuxt/Astro/Laravel): accessible business-platform components he can restyle to a dark + gold identity without fighting a theme API, and adapt for RTL in his own code. Saves building dialogs, menus, selects, sidebars from scratch — the unglamorous components every platform needs. Free, MIT. Official docs now include an RTL configuration guide (React side; Vue port parity unverified).
+- **Costs/risks:** Copied code is his to maintain — upstream fixes don't arrive via update; he must re-copy and diff. Default look is recognizable; using it unstyled-as-shipped produces exactly the repetitive template feel he dislikes. The Vue port trails the React original and depends on a smaller maintainer team.
+- **Verdict:** reach for it — via shadcn-vue, as the component foundation for Vue work, with deliberate restyling. The React original itself is reference only.
+- **Evidence:** https://ui.shadcn.com/docs/new · https://github.com/unovue/shadcn-vue · https://shadcn-vue.com/llms.txt
 
 ## Evidence
 

@@ -7,7 +7,7 @@ tags: ["resources", "components", "react", "animation", "accessibility"]
 aliases: ["Animate UI"]
 status: "researched"
 source_ids: ["S114", "S117"]
-updated: "2026-12-22"
+updated: "2026-12-25"
 ---
 
 # Animate UI
@@ -21,6 +21,16 @@ Primary reference: [Animate UI](https://animate-ui.com/docs). Checked 2026-12-22
 ## Handoff
 
 Use this as a resource candidate, then inspect the chosen component, current stack requirements, license and access tier before adoption. No installation, runtime behavior, accessibility audit or compatibility test was performed. Keep one coherent component foundation when combining sources.
+
+## Benefit analysis
+
+Checked 2026-12-25 against primary sources. Judged on what it adds and its benefit, not a feature inventory.
+
+- **What it adds:** Motion at the primitive layer. Instead of animating each component by hand or adopting a showpiece-effects library, the underlying dialog/menu/tabs/accordion primitives gain consistent, interruptible, reduced-motion-aware animation. That layering — behavior and motion below, styling above — is the differentiator; no obvious Vue alternative does exactly this.
+- **Benefit:** The only one of the five besides shadcn that fits his stack directly: Vue + Reka UI + shadcn-vue is precisely his component path, and it upgrades every platform UI he builds with polished micro-interactions for near-zero per-component work. Reduced-motion and keyboard behavior are handled by design, which suits business platforms. Free for commercial/client work.
+- **Costs/risks:** Commons Clause forbids bundling the components into a kit/template for sale — fine for client work, a constraint if he ever sells a starter. Adds Motion as a dependency and animation weight; taste still required so platforms don't feel over-animated. Smaller project than shadcn — maintenance continuity is a real, if modest, risk; the import-swap design limits lock-in because reverting is an import change.
+- **Verdict:** reach for it — pair with shadcn-vue when a Vue platform UI needs to feel finished; verify RTL behavior on menus/popovers in the first real use (unverified here).
+- **Evidence:** https://animate-ui.com/docs/vue · https://animate-ui.com/docs/changelog · https://github.com/imskyleen/animate-ui
 
 ## Evidence
 

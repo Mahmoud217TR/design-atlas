@@ -5,9 +5,9 @@ kind: "reference"
 summary: "React design-system reference for dashboards, charts and agent interfaces."
 tags: ["resources", "components", "react", "design-systems", "dashboard", "charts", "ai"]
 aliases: ["boardui.com", "Board UI"]
-status: "mapped"
+status: "researched"
 source_ids: ["S105", "S129"]
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 # BoardUI
@@ -26,6 +26,16 @@ Identity and the narrow primary-page descriptions above were checked on 2026-12-
 
 - [Project page](https://www.boardui.com/). Read as primary page text; live component behavior was not exercised.
 - [S105](../sources/S105.md), [carousel slide 3](https://www.instagram.com/p/DgmsSK_CNEh/?img_index=3). The social creator is a curator, not established as the author of the resource.
+
+## Benefit analysis
+
+Checked 2026-12-25 against primary sources. Judged on what it adds and its benefit, not a feature inventory.
+
+- **What it adds:** Two real differentiators over shadcn/ui or coss ui: (1) agent-UI parts (composer, thinking states, task lists, research trails, usage limits) in the same system as dashboard furniture, on React Aria rather than Radix; (2) first-class documented RTL — a `DirectionProvider` syncing CSS direction, React Aria keyboard navigation, calendars, and portals, with live Arabic/Hebrew examples.
+- **Benefit:** Strongest Arabic/RTL story in this batch, mapping directly onto multilingual business-platform work — if that work is React. For Laravel+Vue, patterns to port only. Free MIT tier substantial enough to evaluate at zero cost; token-based dark mode suits dark+gold. MCP/agent rules suit AI-assisted workflow.
+- **Costs/risks:** Very young (repo Sep 2026, ~1.7k stars); public repo generated from private source, takes no PRs. Pro expensive for his budget ($179/yr updates, $249 lifetime, $449 team) and the most distinctive pieces sit behind it. Copy-in source means manual-merge upgrades, painful after RTL customisations.
+- **Verdict:** reach for it — React dashboards/agent UIs, especially Arabic/RTL, starting free; noise for Vue/Laravel builds.
+- **Evidence:** https://www.boardui.com/ · https://www.boardui.com/rtl · https://www.boardui.com/blog/react-design-system-for-agentic-products · https://github.com/BoardUI/boardui
 
 ## Related concepts
 

@@ -5,9 +5,9 @@ kind: "reference"
 summary: "Interactive React component reference with agent-oriented discovery."
 tags: ["resources", "components", "react", "microinteraction", "ai"]
 aliases: ["bencho.dev"]
-status: "mapped"
+status: "researched"
 source_ids: ["S105", "S129"]
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 # Bencho
@@ -26,6 +26,16 @@ Identity and the narrow primary-page descriptions above were checked on 2026-12-
 
 - [Project page](https://bencho.dev/). Read as primary page text; live component behavior was not exercised.
 - [S105](../sources/S105.md), [carousel slide 2](https://www.instagram.com/p/DgmsSK_CNEh/?img_index=2). The social creator is a curator, not established as the author of the resource.
+
+## Benefit analysis
+
+Checked 2026-12-25 against primary sources. Judged on what it adds and its benefit, not a feature inventory.
+
+- **What it adds:** Taste, not coverage. Versus shadcn/Magic UI/Motion Primitives, the differentiator is finished, gesture-first moments (slide-to-confirm, liquid toggle, magnifying dock) and the sound set, which almost no component library ships. Not a form/dashboard system and does not try to be.
+- **Benefit:** One distinctive moment on a React marketing page or portfolio piece — the anti-template itch — and the MIT free set costs nothing. The sounds are framework-free, so that part ports to Vue/Laravel; blocks do not. Dark mode follows `.dark`/`data-theme`, so dark+gold is a token remap. No RTL/Arabic support found in primary docs — unverified; assume gesture/drag blocks need manual RTL testing.
+- **Costs/risks:** Young (repo created Oct 2026, ~265 stars, single maintainer), counts drift between pages, pricing internally inconsistent (€99/yr on pricing page vs €79/yr or €129 once on terms/licence pages — verify at checkout). Pro licence bars redistributing blocks as a kit. Accessibility/reduced-motion handling not documented in sources checked — unverified.
+- **Verdict:** know it exists — React showcase moments and UI sounds (any stack); not a foundation for Vue/Laravel platforms.
+- **Evidence:** https://bencho.dev/ · https://github.com/cabralorenzo/bencho · https://bencho.dev/pricing · https://bencho.dev/licence
 
 ## Related concepts
 

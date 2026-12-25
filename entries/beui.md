@@ -7,7 +7,7 @@ tags: ["resources", "components", "animation", "react", "build"]
 aliases: ["beUI"]
 status: "researched"
 source_ids: ["S113", "S129"]
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 # beUI
@@ -21,6 +21,16 @@ The caption names beUI in its build group. Only the Modulify opening frame was i
 Resolve the canonical project and inspect current purpose, access, licensing and supported stack before recommending it. This record identifies a research lead rather than an installed skill.
 
 Advice is a proposed handoff, not recovered source code. No implementation was tested.
+
+## Benefit analysis
+
+Checked 2026-12-25 against primary sources. Judged on what it adds and its benefit, not a feature inventory.
+
+- **What it adds:** Two things peers lack: a React Native counterpart, and explicit internationalisation affordances — components take translatable `labels` — alongside reduced-motion/keyboard/screen-reader support and an accessibility test suite. Centre of gravity is everyday product controls with finished-feeling motion, plus AI-agent and chart pieces.
+- **Benefit:** Translatable labels are a genuine, if partial, plus for multilingual work; no explicit RTL claim found, so Arabic layout needs per-component verification. MIT, free; Pro optional ($129/year or $179 lifetime web) and not needed to evaluate. ~2,287 stars, 1,361 commits — active, but a single named maintainer, and its pages give inconsistent component counts, so headline numbers are unverified. No Vue use beyond reference/porting.
+- **Costs/risks:** Single-maintainer bus factor; catalogue churn; overlap with Animata invites inconsistent patterns if both adopted. Casino/sound categories signal breadth over focus for business platforms.
+- **Verdict:** know it exists — React product UI, and first to check if React Native work appears; Animata covers the web-dashboard need with a studio behind it.
+- **Evidence:** https://beui.dev/about · https://github.com/starc007/ui-components · https://pro.beui.dev/pricing
 
 ## Evidence
 
