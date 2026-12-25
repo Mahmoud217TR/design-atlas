@@ -6,7 +6,7 @@ summary: "Named animation tool in the observed resource list."
 tags: ["resources", "animation"]
 aliases: []
 status: "partial"
-source_ids: ["S038", "S110", "S139"]
+source_ids: ["S038", "S110", "S139", "S148"]
 updated: "2026-12-22"
 ---
 

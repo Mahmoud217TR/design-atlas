@@ -2,28 +2,38 @@
 id: "refero-styles"
 title: "Refero Styles"
 kind: "reference"
-summary: "Browse website styles and AI-readable DESIGN.md references."
+summary: "Measured, role-annotated design systems extracted from shipped product sites, exportable as DESIGN.md."
 tags: ["resources", "website-reference", "design-systems", "design-tools", "documentation"]
 aliases: ["styles.refero.design", "DESIGN.md library"]
-status: "mapped"
-source_ids: ["S081"]
-updated: "2026-12-20"
+status: "researched"
+source_ids: ["S081", "S147"]
+updated: "2026-12-25"
 ---
 
 # Refero Styles
 
-## Scope
+## Purpose and verified scope
 
-The public page offers website-style references with colors, typography, spacing, components and DESIGN.md exports. It is a design-system research directory rather than an interaction technique.
+Named in frames in [S147](../sources/S147.md). Primary site, docs and terms checked 2026-12-25: a beta directory of AI-readable design systems extracted from real product pages — color roles, typography with free fallback fonts, spacing, surfaces, component treatments, do/don't guidelines — with DESIGN.md export for coding agents and a paid MCP. Browsing is free; exact Pro price was not readable in primary text (secondary reports about $17/mo; unverified), Syria payment unverified. Vendor counts (2,000+ styles) are its own.
 
-## Apply or research next
+## Terms and trademark guardrail
 
-Use a relevant style as a research starting point and inspect its source, export conditions and asset rights before adoption. No exported system, bulk collection, subscription or integration was downloaded or tested.
+Exports are references for your own design work. Copying a guide grants no rights to third-party images, logos, fonts or code; learning from a style is licensed, wearing it is not. Extract roles and relationships — canvas/card hierarchy, accent discipline, radius system, type-scale ratio — then re-skin with own brand tokens and licensed or free fonts, keep attribution in research notes, and never ship logos, screenshots or copy. Measurements are interpreted extractions, not official brand guidelines, and can go stale.
+
+## Benefit analysis
+
+Checked 2026-12-25 against primary sources. Judged on what it adds and its benefit, not a feature inventory.
+
+- **What it adds:** Measured evidence of how shipped products compose color, type and spacing — the input layer DESIGN.md workflows usually lack. Direction skills ([Impeccable](impeccable.md), [Frontend Design](frontend-design.md)) teach how to choose; Refero gives real systems to choose from.
+- **Benefit:** Free browsing is a strong taste-calibration library for QIT/portfolio direction and client moodboards; tokens translate to Tailwind/Vue/Blade trivially. Paid MCP only pays off if agent design research becomes weekly.
+- **Costs/risks:** Brand-clone temptation is the core hazard (see guardrail). Beta, interpreted values — verify against the live site before building. Mostly LTR desktop marketing pages; type scales and tracking do not transfer to Arabic script, so use for layout/color roles and re-derive Arabic type separately.
+- **Verdict:** reach for it on the free tier as research input (roles, not brands); know it exists for paid Pro/MCP until volume, price and payment are verified.
+- **Evidence:** https://styles.refero.design · https://doc.refero.design/legal/terms-of-use
 
 ## Evidence
 
-[S081](../sources/S081.md). Read those records for inspection scope.
+[S081](../sources/S081.md), [S147](../sources/S147.md). No subscription, export or integration was tested.
 
 ## Related
 
-[Component specification and handoff](component-documentation.md), [Coherent brand language](coherent-brand-language.md).
+[Component specification and handoff](component-documentation.md), [Coherent brand language](coherent-brand-language.md), [Refero](refero.md).

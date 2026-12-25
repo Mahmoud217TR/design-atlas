@@ -6,7 +6,7 @@ summary: "Customizable animated React components and backgrounds with source var
 tags: ["resources", "react", "components", "animation"]
 aliases: []
 status: "researched"
-source_ids: ["S038", "S117", "S137", "S141"]
+source_ids: ["S038", "S117", "S137", "S141", "S148"]
 updated: "2026-12-22"
 ---
 

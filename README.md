@@ -12,7 +12,7 @@ python3 scripts/catalog.py search --kind reference --format json
 
 Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclude-tag`, `--kind`, `--status` and `--limit` narrow results further. `--query` matches all its words across titles, summaries, tags and aliases. No matching entries is a valid result, not a reason to invent a pattern.
 
-[389 concepts](#catalog), 141 unique sources. Kinds: checklist (2), framework (2), pattern (177), principle (49), reference (159). A reference is a research lead, not an installed skill or endorsement.
+[406 concepts](#catalog), 154 unique sources. Kinds: checklist (2), framework (2), pattern (178), principle (49), reference (175). A reference is a research lead, not an installed skill or endorsement.
 
 `mapped` = caption/source concept identified; `partial` = important evidence missing; `researched` = specific primary references checked; `tested` = implementation verified. No complete audiovisual review or working-code test is claimed for this initial intake. Some entire source lists remain unextracted.
 
@@ -38,13 +38,16 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Animata](entries/animata.md) | reference | resources, components, react, animation | Animata component-library reference for later evaluation. | researched |
 | [Animate UI](entries/animate-ui.md) | reference | resources, components, react, animation, accessibility | Motion-powered primitives for animated React interface components. | researched |
 | [Anime.js](entries/anime-js.md) | reference | resources, animation, frontend, vue, scroll | Lightweight framework-agnostic animation engine with modular imports and a visual editor. | researched |
+| [Antialgorithm](entries/antialgorithm.md) | reference | resources, ai, workflow, inspiration | Agent skill that names the most average first idea, then departs from it for a project-specific reason. | researched |
 | [Anticipation](entries/anticipation.md) | principle | ux, interaction-design, animation | Prepare the eye for an upcoming movement. | mapped |
 | [Anticipatory pagination](entries/anticipatory-pagination.md) | pattern | pagination, loading, performance, search | Fetch the next page before the user reaches the visible end of results. | mapped |
 | [Apache ECharts](entries/apache-echarts.md) | reference | resources, charts, dashboard, data-display, frontend, vue | Framework-agnostic JavaScript chart engine with 20+ chart types and dataset transforms. | researched |
 | [Apple-themed design skill](entries/apple-design-skill.md) | reference | resources | Promoted design skill with unverified provenance. | partial |
 | [Arc UI (uiarc.dev)](entries/arc-ui.md) | reference | resources, react, components, animation, ai, design-systems | React component registry and blocks with agent-facing docs and MCP. | researched |
 | [Ariakit](entries/ariakit.md) | reference | resources, accessibility, components | Source account for menu and CSS demonstrations. | researched |
+| [Astryx](entries/astryx.md) | reference | resources, react, components, design-systems, ai | Meta's beta React design system with an agent-oriented CLI and versioned tokens, themes and templates. | researched |
 | [Atlassian Design System](entries/atlassian-design-system.md) | reference | resources, design-systems, components, tokens, documentation | Atlassian Design System reference for foundations, tokens and component documentation. | mapped |
+| [Atropos JS](entries/atropos-js.md) | reference | resources, animation, components, pointer, vue | Lightweight 3D parallax tilt library with layered depth, vanilla/React/Web Component builds. | researched |
 | [Attachment status in a composer](entries/attachment-state.md) | pattern | ai, input, files, feedback | Keep selected files and their processing state visible before sending. | mapped |
 | [Avatar fan-out](entries/avatar-fan-out.md) | pattern | animation, microinteraction | Spread overlapping avatars for inspection. | mapped |
 | [Awesome DESIGN.md](entries/awesome-design-md.md) | reference | resources, ai, design-systems, branding, design-tools | Collection of brand-inspired Markdown design-system descriptions for coding agents. | researched |
@@ -74,6 +77,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Drawn success confirmation](entries/checkmark-confirmation.md) | pattern | animation, microinteraction, confirmation, settings | Draw a completion mark after an action succeeds. | mapped |
 | [Circular menu reveal](entries/circular-menu-reveal.md) | pattern | animation, navigation, menus | Reveal navigation through an expanding circle. | mapped |
 | [Citation preview](entries/citation-preview.md) | pattern | ai, content, provenance, popover | Let readers inspect the source behind a cited passage. | mapped |
+| [Claude Shorts](entries/claude-shorts.md) | reference | resources, ai, animation, 3d | Skill pack rendering code-directed vertical cartoon shorts locally with Three.js and Remotion. | researched |
 | [Unambiguous toggle state](entries/clear-toggle-state.md) | pattern | settings, ux, content, accessibility, switch, visual-style | Make the current setting understandable at a glance. | mapped |
 | [Code copy feedback](entries/code-copy-feedback.md) | pattern | code, clipboard, feedback, microinteraction | Confirm a code-copy action only after the clipboard operation succeeds. | mapped |
 | [Coherent brand language](entries/coherent-brand-language.md) | principle | branding, homepage, critique | Give product decisions a consistent visual vocabulary. | mapped |
@@ -89,9 +93,11 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Consistent card padding](entries/consistent-card-padding.md) | principle | layout, spacing | Use deliberate, consistent interior card spacing. | mapped |
 | [Consistent result cards](entries/consistent-result-cards.md) | pattern | commerce, search, layout | Keep comparison fields in the same locations. | mapped |
 | [constant performance](entries/constant-performance.md) | reference | resources, website-reference, agency, portfolio, branding | Agency-site reference for services, case work and contact structure. | mapped |
+| [Constraint Systems](entries/constraint-systems.md) | reference | resources, design-tools, inspiration, typography | Experimental browser creative tools whose constraints force non-template image and text looks. | researched |
 | [Content-first loading](entries/content-first-loading.md) | principle | loading, performance, content, ux | Let useful text arrive without waiting for decorative assets. | mapped |
 | [Contextual permission request](entries/contextual-permission-request.md) | pattern | settings, ux | Ask for access when its purpose becomes relevant. | mapped |
 | [Continuous route transition](entries/continuous-route-transition.md) | pattern | navigation, loading, animation | Keep a coherent visible surface during navigation rather than flashing an empty frame. | mapped |
+| [CORSO brand identity](entries/corso-brand-reference.md) | reference | resources, design-reference, branding, visual-style | Luxury identity case: leaf-formed C seal, burgundy packaging, embossed topographic lines, signal-red accents. | mapped |
 | [coss ui](entries/coss-ui.md) | reference | resources, components, react, forms | Cal.com-associated React controls built with Base UI and Tailwind CSS. | researched |
 | [Craftwork](entries/craftwork.md) | reference | resources, components, react, animation, design-resources | Curated design assets and animated React/Tailwind components. | researched |
 | [Critical content outside ad-like treatment](entries/critical-content-not-adlike.md) | principle | content, attention, ux | Keep essential notices distinguishable from ignorable promotion. | mapped |
@@ -141,6 +147,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Forgiving input handling](entries/forgiving-input.md) | principle | ux, interaction-design | Accept reasonable input variations and normalize clearly. | mapped |
 | [Framer](entries/framer.md) | reference | resources, website-reference, design-tools, homepage, product-demos | Website-builder reference for design-tool demonstrations and examples. | mapped |
 | [Frequency-sensitive animation](entries/frequency-sensitive-motion.md) | principle | ux, interaction-design, animation | Reduce animation overhead for frequently repeated actions. | mapped |
+| [Frontend Design plugin](entries/frontend-design.md) | reference | resources, ai, design-tools, workflow | Anthropic's official Claude skill for committing to an aesthetic direction before building UI. | researched |
 | [Future Clinic — 3D landing study](entries/future-clinic-design.md) | reference | resources, design-reference, dribbble, healthcare, landing-page, 3d, animation | Clinic landing reference presented as a 3D animation study. | mapped |
 | [Futuristic Samurai — website concept](entries/futuristic-samurai-design.md) | reference | resources, design-reference, dribbble, hero, typography, futuristic, dark-ui | Website concept combining cyberpunk and samurai visual themes. | mapped |
 | [Fuzzy character footer study](entries/fuzzy-footer-reference.md) | reference | resources, design-reference, instagram, footer, branding, characters | A restrained footer link area sits above a large wordmark with several bright furry character shapes overlapping it. | mapped |
@@ -153,6 +160,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Glass logo-reveal study](entries/glass-logo-reveal-reference.md) | reference | resources, design-reference, instagram, branding, animation, glass | A blue mark is partly covered by rounded translucent regions with bright glass-like edges. | mapped |
 | [Gooey menu expansion](entries/gooey-menu.md) | pattern | animation, menus, navigation | Separate a compact menu trigger into connected blob-like action items. | mapped |
 | [GSAP](entries/gsap.md) | reference | resources, animation | Named animation tool in the observed resource list. | partial |
+| [Hairline](entries/hairline.md) | reference | resources, animation, components, ai, vue, pointer | Pointer-reactive isometric line figures as a zero-dependency library plus figure-generating agent skills. | researched |
 | [Hallmark](entries/hallmark.md) | reference | resources | Named design resource; canonical project unresolved. | partial |
 | [Supplementary haptic feedback](entries/haptic-feedback.md) | pattern | mobile, feedback, accessibility | Pair a meaningful UI event with an optional tactile response. | mapped |
 | [Choice complexity](entries/hick-choices.md) | principle | ux, interaction-design | Reduce unnecessary decision complexity. | mapped |
@@ -169,7 +177,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Reserve image space](entries/image-space-reservation.md) | pattern | frontend, quality, layout, performance | Keep image loading from shifting surrounding layout. | mapped |
 | [Contrast scrim beneath image text](entries/image-text-scrim.md) | pattern | images, typography, color, accessibility | Separate text from variable photo detail with a local shading layer. | mapped |
 | [Image variation choice](entries/image-variation-choice.md) | pattern | ai, images, comparison, selection | Present alternatives while preserving the original generation context. | mapped |
-| [Impeccable](entries/impeccable.md) | reference | resources | Named design skill in an on-screen resource list. | partial |
+| [Impeccable](entries/impeccable.md) | reference | resources, ai, design-tools, critique, quality | Design skill for coding agents with a shared command vocabulary and a deterministic anti-slop detector. | researched |
 | [Incremental results](entries/incremental-results.md) | pattern | loading, search, streaming, feedback | Display validated partial results as they become available. | mapped |
 | [Resolve theme before first paint](entries/initial-theme-resolution.md) | pattern | frontend, quality, theme | Avoid briefly rendering the wrong theme. | mapped |
 | [Inline ghost suggestion](entries/inline-suggestion.md) | pattern | ai, input, content, suggestions | Preview a suggested continuation while keeping acceptance explicit. | mapped |
@@ -200,6 +208,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Long-press contextual menu](entries/long-press-menu.md) | pattern | touch, menus, gestures | Reveal actions attached to a specific item after a sustained press. | mapped |
 | [Looping video hero background](entries/looping-video-hero.md) | pattern | hero, animation, video, performance | Use a short pre-rendered visual loop instead of an unnecessary interactive 3D renderer. | mapped |
 | [Lottie](entries/lottie.md) | reference | resources, animation | Named animation format/ecosystem in the resource list. | partial |
+| [Magic Cursor](entries/magic-cursor.md) | reference | resources, ai, design-tools, workflow | Proprietary infinite-canvas app where agents edit a running site in place on localhost. | researched |
 | [Magic UI](entries/magic-ui.md) | reference | resources, components, react, animation, shadcn | Animated React components and effects intended to complement shadcn/ui. | researched |
 | [Magnetic button](entries/magnetic-button.md) | pattern | animation, microinteraction | Pull a button and label toward the pointer. | mapped |
 | [Marquee rows](entries/marquee-rows.md) | pattern | animation, layout, marquee | Present repeating content in moving rows. | partial |
@@ -284,11 +293,12 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Read-aloud control](entries/read-aloud-control.md) | pattern | ai, voice, content, accessibility | Play response audio with clear playback control. | mapped |
 | [Readable toast lifetime](entries/readable-toast-lifetime.md) | pattern | frontend, quality, notifications, accessibility | Keep transient messages available while being read. | mapped |
 | [Realtime Colors](entries/realtime-colors.md) | reference | resources, design-tools, color, typography | Preview color and typography choices on a sample website. | researched |
+| [Rebrand Gallery](entries/rebrand-gallery.md) | reference | resources, inspiration, branding | Curated library of rebrands and brand identities: reveal films, identity grids and in-use shots. | researched |
 | [Receipt printing feedback](entries/receipt-print-feedback.md) | pattern | payments, feedback, animation, components | Transition confirmed payment into a readable receipt through a physical printing metaphor. | researched |
 | [Recent](entries/recent.md) | reference | resources, inspiration, web-design | Curated design inspiration feed that takes the place of Godly. | researched |
 | [Recoverable request errors](entries/recoverable-errors.md) | pattern | frontend, quality, errors | Explain failed work and offer a next step. | mapped |
 | [Reduced-motion alternative](entries/reduced-motion-alternative.md) | principle | animation, interaction-design, accessibility | Preserve interaction meaning while reducing nonessential movement. | mapped |
-| [Refero Styles](entries/refero-styles.md) | reference | resources, website-reference, design-systems, design-tools, documentation | Browse website styles and AI-readable DESIGN.md references. | mapped |
+| [Refero Styles](entries/refero-styles.md) | reference | resources, website-reference, design-systems, design-tools, documentation | Measured, role-annotated design systems extracted from shipped product sites, exportable as DESIGN.md. | researched |
 | [Refero](entries/refero.md) | reference | resources, inspiration, ux, design-tools | Design research library of real product screens, user flows and visual styles. | researched |
 | [Repeat-purchase shortcut](entries/repeat-purchase-shortcut.md) | pattern | search, ux, commerce | Make known purchases easy to repeat. | mapped |
 | [Resend](entries/resend.md) | reference | resources, website-reference, homepage, developer-tools, product-demos | Developer-product reference for technical messaging and demonstrations. | mapped |
@@ -313,6 +323,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Scroll-linked horizontal text](entries/scroll-horizontal-text.md) | pattern | animation, scroll, typography | Move a text composition horizontally as part of a scrolling section. | mapped |
 | [Scroll-driven product exploration](entries/scroll-product-exploration.md) | pattern | animation, scroll, 3d, product-presentation, hero | Reveal product views as the page scroll progresses. | partial |
 | [Scroll-driven service-row expansion](entries/scroll-service-row-expansion.md) | pattern | animation, scroll, layout, services | Expand service rows along one axis as the visitor enters the section. | mapped |
+| [Scroll Shaders](entries/scroll-shaders.md) | reference | resources, animation, 3d, hero, vue | Paid seamless-loop WebGL shader backgrounds and UI components as React, vanilla HTML, MP4 or stills. | researched |
 | [Scrolltide](entries/scrolltide.md) | reference | resources, animation, 3d, design-tools, react, inspiration | Catalog of cinematic templates, animated components, shader backgrounds and UI screens. | researched |
 | [Search drop navigation](entries/search-menu-drop.md) | pattern | animation, navigation, menus | Open a search panel from the header area. | partial |
 | [Search history and suggestions](entries/search-suggestions.md) | pattern | search, ux | Offer useful paths before a complete query. | mapped |
@@ -325,6 +336,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Separate destructive actions](entries/separate-destructive-actions.md) | pattern | settings, ux | Keep destructive controls away from routine settings. | mapped |
 | [Service-row hover and focus preview](entries/service-row-hover-preview.md) | pattern | animation, layout, services, pointer, interaction-design | Use an active service row to expose secondary imagery, description or a CTA. | mapped |
 | [shadcn/ui](entries/shadcn-ui.md) | reference | resources, components, react, design-systems | Customizable component source and a registry-based code distribution platform. | researched |
+| [ShaderGradient](entries/shadergradient.md) | reference | resources, animation, 3d, hero, vue | Editor-designed animated 3D gradients exported as React or Vue component props. | researched |
 | [Shaders](entries/shaders.md) | reference | resources, 3d | Named rendering technique family, not a UI library. | partial |
 | [Shake-triggered undo](entries/shake-to-undo.md) | pattern | mobile, gestures, recovery | Offer an undo action through a device-shake gesture. | mapped |
 | [Text wrapping around a shape](entries/shape-wrap-layout.md) | pattern | layout, typography, geometry | Flow text around a prominent visual shape. | mapped |
@@ -344,6 +356,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Spline](entries/spline.md) | reference | resources, 3d | Named 3D design tool in the observed resource list. | partial |
 | [Split-flap display](entries/split-flap-display.md) | pattern | animation, typography | Use a segmented flap metaphor for changing content. | partial |
 | [Spring motion](entries/spring-motion.md) | principle | animation, interaction-design | Use a settling response appropriate to interactive movement. | mapped |
+| [Sprite Stacking (ply2d)](entries/sprite-stacking.md) | reference | resources, animation, ai, frontend | Fake-3D rotatable pixel objects from stacked PNG layers, with a zero-WebGL canvas renderer. | researched |
 | [Squash and stretch](entries/squash-stretch.md) | principle | ux, interaction-design, animation | Express impact or movement with brief deformation. | mapped |
 | [Staggered reveal](entries/staggered-reveal.md) | pattern | animation, lists, hierarchy, scroll, typography | Offset related item entrances to establish a readable sequence. | mapped |
 | [Stage the visual focus](entries/staging-focus.md) | principle | ux, interaction-design, animation | Direct attention to one important event. | mapped |
@@ -379,6 +392,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Triloe — testimonial composition](entries/triloe-testimonial-composition.md) | reference | resources, design-reference, instagram, testimonials, social-proof, agency, layout | Testimonial section with an asymmetric heading row and a large rounded human photograph. | mapped |
 | [Truthful availability indicators](entries/truthful-availability.md) | pattern | commerce, conversion, content, ux | Make actual remaining capacity or time visible when relevant to the booking decision. | mapped |
 | [Twelve UI styles comparison](entries/twelve-ui-styles-reference.md) | reference | resources, visual-style, components | A comparative skin study using a repeated component set. | partial |
+| [Two-layer contact and ambient shadow](entries/two-layer-shadow.md) | pattern | ux, composition, dark-ui, quality | Ground a card with a tight contact shadow plus a wide soft ambient layer in low-opacity black, not one even halo. | mapped |
 | [Two-level sidebar](entries/two-level-sidebar.md) | pattern | navigation, sidebar | Separate primary sections from secondary destinations. | mapped |
 | [Deliberate type scale](entries/type-scale.md) | principle | typography, hierarchy, layout | Use a small, purposeful vocabulary of text sizes. | mapped |
 | [Typescale tool](entries/typescale-tool.md) | reference | resources, design-tools, typography | Typography-scale editor and CSS handoff resource. | mapped |
@@ -394,6 +408,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Untitled UI](entries/untitled-ui.md) | reference | resources, components, react, design-systems, figma | React and Figma resources for coordinated design and implementation. | researched |
 | [userinterface.wiki](entries/userinterface-wiki.md) | reference | resources, animation, interaction-design | Motion and interface reading reference. | partial |
 | [Validation timing](entries/validation-timing.md) | pattern | frontend, quality, forms | Show errors at useful moments and re-check corrections. | mapped |
+| [Vanta.js](entries/vanta-js.md) | reference | resources, animation, 3d, hero, frontend, vue | Plug-and-play animated 3D canvas backgrounds for any HTML element, via three.js or p5.js. | researched |
 | [Velocity slider study](entries/velocity-slider-study.md) | reference | resources, animation, sliders, pointer | A named slider variation whose speed-dependent behavior needs inspection. | partial |
 | [Velocity-based drag tilt](entries/velocity-tilt.md) | pattern | animation, microinteraction | Tilt a dragged item according to movement speed. | mapped |
 | [Veluno — skincare campaign hero](entries/veluno-skincare-hero.md) | reference | resources, design-reference, instagram, hero, commerce, fashion, product-presentation, composition | Photo-led beauty hero with a centered product bottle and floating benefit annotations. | mapped |
@@ -402,11 +417,13 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Visible removable filters](entries/visible-filter-chips.md) | pattern | search, ux | Expose the filters currently shaping results. | mapped |
 | [Visible keyboard focus](entries/visible-keyboard-focus.md) | principle | accessibility, keyboard, focus | Keep the keyboard’s current interaction target visually identifiable. | mapped |
 | [Visible search context](entries/visible-search-context.md) | pattern | commerce, search, layout | Keep trip parameters visible beside results. | mapped |
+| [Visualize](entries/visualize.md) | reference | resources, ai, 3d, documentation | Agent skill producing standalone offline interactive 3D/2D explainers with guided steps and optional narration. | researched |
 | [Voice capture control](entries/voice-capture-control.md) | pattern | voice, input, feedback, animation, ai | Make listening, recording and dictation states understandable. | mapped |
 | [Warp carousel study](entries/warp-carousel-reference.md) | reference | resources, design-reference, instagram, carousel, animation, distortion | A central rectangular card is flanked by side cards visibly bent or distorted away from it. | mapped |
 | [Watermelon UI](entries/watermelon-ui.md) | reference | resources, components, react, animation, dashboard, landing-page | Free copy-paste React components, blocks, dashboards and templates via a shadcn-compatible registry. | researched |
 | [Wave-like type motion](entries/wave-type-motion.md) | pattern | animation, typography | Offset text fragments into a flowing wave. | mapped |
 | [WebGL](entries/webgl.md) | reference | resources, 3d | Named browser graphics technology, not a UI library. | partial |
+| [Wensity UI](entries/wensity-ui.md) | reference | resources, react, components, design-tools, ai | React/Next copy-source component library with primitives, blocks, templates and paid agent design skills. | researched |
 | [Winzy — Egypt travel hero](entries/winzy-egypt-hero.md) | reference | resources, design-reference, instagram, hero, travel, typography, composition, dark-ui | Destination hero layering a pyramid photograph over oversized place typography. | mapped |
 | [Wonderlist](entries/wonderlist.md) | reference | resources, build | Named build resource for later identity and suitability review. | partial |
 | [WorkOS AuthKit](entries/workos-authkit.md) | reference | resources, website-reference, authentication, forms, product-demos | Authentication-product reference for sign-in screens and product presentation. | mapped |

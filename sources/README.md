@@ -145,3 +145,16 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S139: Five code libraries for one-shot websites](S139.md) | bendoescareer | caption-mapped | 5 | [Source](https://www.instagram.com/reel/DhSHSuHOnbD/) |
 | [S140: Two captured website resources; advertised third not captured](S140.md) | kevin.snippet | partial | 2 | [Source](https://www.instagram.com/reel/DcoKnHuzThn/) |
 | [S141: Six motion-inspiration sites](S141.md) | itsmariahbrunner | partial | 6 | [Source](https://www.instagram.com/reel/De4EwvahdMl/) |
+| [S142: Three no-code design websites](S142.md) | ellydoesdesign | frame-mapped | 3 | [Source](https://www.instagram.com/reel/DbHEhTsSGAd/) |
+| [S143: Claude skills in three kinds](S143.md) | joanna.stoffregen | partial | 4 | [Source](https://www.instagram.com/reel/Dg76QKvNzCl/) |
+| [S144: Free AI websites (Arabic)](S144.md) | saeedalkarmi | partial | 1 | [Source](https://www.instagram.com/reel/DhNutDfR5kX/) |
+| [S145: Cleaning dirty shadows with Wensity UI](S145.md) | wensitylabs | frame-mapped | 2 | [Source](https://www.instagram.com/reel/DhWEPJATuQ6/) |
+| [S146: Spline scene in a Claude-built hero (Arabic)](S146.md) | uiux.elsaey | caption-mapped | 1 | [Source](https://www.instagram.com/reel/DhU3P6zsv5W/) |
+| [S147: Three sites vibe coders gatekeep, part 2](S147.md) | genesis.io | frame-mapped | 3 | [Source](https://www.instagram.com/reel/Dg-gmGVh77N/) |
+| [S148: Free GitHub animation repositories](S148.md) | fifbuilds | caption-mapped | 4 | [Source](https://www.instagram.com/reel/Da3O00jpo3R/) |
+| [S149: Five Claude plugins for websites](S149.md) | sana.techflowa | caption-mapped | 5 | [Source](https://www.instagram.com/reel/DhU83BsKJqM/) |
+| [S150: Gated Claude Code design skill](S150.md) | thenickcornelius | partial | 0 | [Source](https://www.instagram.com/reel/Der9ZYXot-j/) |
+| [S151: TMV Design Lab launch promotion](S151.md) | tmvdesignstudio | partial | 0 | [Source](https://www.instagram.com/reel/DfQqbIkNxSg/) |
+| [S152: Five Claude skills](S152.md) | nocode.joshua | caption-mapped | 5 | [Source](https://www.instagram.com/reel/Dg7kVGohINU/) |
+| [S153: Magic Cursor brand-design episode](S153.md) | thisguyvibecodes | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhWfqb_hMKN/) |
+| [S154: CORSO brand identity case film](S154.md) | rupture.branding | frame-mapped | 1 | [Source](https://www.instagram.com/reel/Dfpu521PAj-/) |

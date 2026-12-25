@@ -128,3 +128,19 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 - [S140](sources/S140.md): OriginKit and daisyUI captured and researched; the advertised third website was never captured and remains unknown. OriginKit exact Pro/Ultimate prices and current beta status unverified.
 - [S141](sources/S141.md): six caption names; domains not displayed. Prompt Motion is a probable identification (prompt-motion.com), not reel-verified. Savee Syria payment/eligibility unverified if ever paid.
 - Cross-cutting: Apache ECharts RTL mirroring unproven (Arabic locale exists; prototype before standardising); daisyUI per-component RTL/accessibility spot-check still needed in a real Blade+Vue page.
+
+## December 25 batch-2 intake
+
+- [S142](sources/S142.md): three sites frame-mapped; narration and gated links uninspected. Rebrand Gallery exact Pro price and Syria payment unverified; Constraint Systems per-tool code licenses/output rights unclear.
+- [S143](sources/S143.md): Impeccable identity resolved and upgraded; second animator skill unnamed (spoken only) and gated nine-skill list unknown — do not guess. Impeccable detector rule-count drift and Arabic/RTL coverage unverified; Atropos reduced-motion handling is manual.
+- [S144](sources/S144.md): only MotionSites legible; further free-AI sites unresolved.
+- [S145](sources/S145.md): shadow technique frame-mapped with reconstructed CSS; reel-to-surfaces-skill match is inference; Wensity Syria payment unverified.
+- [S146](sources/S146.md): Spline+Claude workflow from caption; scene, site and prompts gated; embed performance unverified.
+- [S147](sources/S147.md): Refero Styles upgraded with terms/trademark guardrails; Pro price unverified in primary text. Scroll Shaders count discrepancy (117 vs 164) and Syria payment unverified; performance claims untested.
+- [S148](sources/S148.md): four repositories caption-mapped; Vanta compatibility with current three.js unverified.
+- [S149](sources/S149.md): Astryx RTL unverified; Frontend Design license not stated in primary README; Hairline pre-1.0.
+- [S150](sources/S150.md): gated design skill identity unresolved; no concept created.
+- [S151](sources/S151.md): TMV Design Lab promo; curriculum/tools unknown, no waitlist joined.
+- [S152](sources/S152.md): five skills resolved incl. two renames; Visualize has no Arabic TTS; Claude Shorts Linux untested and Arabic captions undocumented.
+- [S153](sources/S153.md): Magic Cursor Mac-only per docs vs Windows shown in reel; output terms and Laravel/Vue support unverified.
+- [S154](sources/S154.md): CORSO identity frame-mapped; full applications and guidelines uninspected.

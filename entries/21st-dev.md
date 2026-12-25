@@ -6,7 +6,7 @@ summary: "Community component discovery for React interfaces and AI-assisted bui
 tags: ["resources", "components", "react", "animation", "ai", "discovery"]
 aliases: ["21st.dev"]
 status: "researched"
-source_ids: ["S114"]
+source_ids: ["S114", "S149"]
 updated: "2026-12-25"
 ---
 

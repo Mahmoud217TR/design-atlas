@@ -6,7 +6,7 @@ summary: "Motion-first site and section prompt gallery including video backgroun
 tags: ["resources", "ai", "animation", "hero", "design-tools", "inspiration"]
 aliases: ["motionsites.ai"]
 status: "researched"
-source_ids: ["S135", "S141"]
+source_ids: ["S135", "S141", "S143", "S144"]
 updated: "2026-12-24"
 ---
 

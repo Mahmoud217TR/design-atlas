@@ -6,8 +6,8 @@ summary: "Named 3D design tool in the observed resource list."
 tags: ["resources", "3d"]
 aliases: []
 status: "partial"
-source_ids: ["S038"]
-updated: "2026-12-20"
+source_ids: ["S038", "S146"]
+updated: "2026-12-25"
 ---
 
 # Spline
@@ -24,6 +24,10 @@ Use as a research lead when the task needs this resource category; resolve its o
 
 Source popularity, star counts and marketing claims were not verified. Similar names can identify unrelated projects; do not invent a repository URL.
 
+## Agent workflow (S146)
+
+An Arabic reel shows a ready Spline scene pasted as code into a Claude chat that builds it into a hero, then colors, motion and placement adjusted conversationally. Useful as an integration pattern for premium-feeling heroes; scene weight, mobile behavior and licensing were not verified, and the specific scene/prompts were comment-gated.
+
 ## Evidence and next research
 
-[S038](../sources/S038.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+[S038](../sources/S038.md), [S146](../sources/S146.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.

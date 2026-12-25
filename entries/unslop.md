@@ -6,7 +6,7 @@ summary: "Named repository for AI-interface design review."
 tags: ["resources", "critique", "ai-design"]
 aliases: ["heydamir/unslop"]
 status: "mapped"
-source_ids: ["S110"]
+source_ids: ["S110", "S149"]
 updated: "2026-12-22"
 ---
 

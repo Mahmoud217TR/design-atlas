@@ -6,7 +6,7 @@ summary: "Curated design inspiration feed that takes the place of Godly."
 tags: ["resources", "inspiration", "web-design"]
 aliases: ["Recent", "Godly", "godly.website", "recent.design"]
 status: "researched"
-source_ids: ["S113", "S118", "S124"]
+source_ids: ["S113", "S118", "S124", "S142"]
 updated: "2026-12-24"
 ---
 

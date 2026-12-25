@@ -6,7 +6,7 @@ summary: "Named scrolling tool in the observed resource list."
 tags: ["resources", "scroll"]
 aliases: []
 status: "partial"
-source_ids: ["S038"]
+source_ids: ["S038", "S148"]
 updated: "2026-12-20"
 ---
 
