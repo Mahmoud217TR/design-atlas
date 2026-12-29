@@ -6,8 +6,8 @@ summary: "Roll digit columns to a new numeric value."
 tags: ["animation", "microinteraction", "css", "numbers"]
 aliases: ["odometer", "rolling counter", "animated digits"]
 status: "mapped"
-source_ids: ["S003", "S026", "S103", "S111"]
-updated: "2026-12-22"
+source_ids: ["S003", "S026", "S103", "S111", "S165"]
+updated: "2026-12-29"
 ---
 
 # Rolling number display
@@ -45,3 +45,7 @@ Evidence: [S103](../sources/S103.md). This does not verify a working implementat
 The motion-vocabulary caption repeats this concept. Its example delays and durations are suggested starting values, not verified universal thresholds. Exact carousel prompts and all motion states were not inspected.
 
 Evidence: [S111](../sources/S111.md). Caption or sampled-frame evidence does not establish a working implementation.
+
+## Further source context
+
+[S165](../sources/S165.md) frame-shows an odometer-style number rolling as a slider changes — value tied to a continuous control, so digit columns must track interruption/reversal cleanly. Arabic-Indic digits (٠١٢٣) need their own column glyphs and tabular widths; do not assume Latin digit metrics.

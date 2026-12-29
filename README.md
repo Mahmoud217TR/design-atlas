@@ -12,7 +12,7 @@ python3 scripts/catalog.py search --kind reference --format json
 
 Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclude-tag`, `--kind`, `--status` and `--limit` narrow results further. `--query` matches all its words across titles, summaries, tags and aliases. No matching entries is a valid result, not a reason to invent a pattern.
 
-[441 concepts](#catalog), 164 unique sources. Kinds: checklist (2), framework (2), pattern (196), principle (49), reference (192). A reference is a research lead, not an installed skill or endorsement.
+[447 concepts](#catalog), 166 unique sources. Kinds: checklist (2), framework (2), pattern (202), principle (49), reference (192). A reference is a research lead, not an installed skill or endorsement.
 
 `mapped` = caption/source concept identified; `partial` = important evidence missing; `researched` = specific primary references checked; `tested` = implementation verified. No complete audiovisual review or working-code test is claimed for this initial intake. Some entire source lists remain unextracted.
 
@@ -46,6 +46,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Anticipatory pagination](entries/anticipatory-pagination.md) | pattern | pagination, loading, performance, search | Fetch the next page before the user reaches the visible end of results. | mapped |
 | [Apache ECharts](entries/apache-echarts.md) | reference | resources, charts, dashboard, data-display, frontend, vue | Framework-agnostic JavaScript chart engine with 20+ chart types and dataset transforms. | researched |
 | [Apple-themed design skill](entries/apple-design-skill.md) | reference | resources | Promoted design skill with unverified provenance. | partial |
+| [Arc-path add-to-cart flight](entries/arc-path-add-to-cart.md) | pattern | animation, microinteraction, commerce, feedback | The product thumbnail flies along an arc from the add button to the cart, landing as the badge increments. | mapped |
 | [Arc UI (uiarc.dev)](entries/arc-ui.md) | reference | resources, react, components, animation, ai, design-systems | React component registry and blocks with agent-facing docs and MCP. | researched |
 | [Ariakit](entries/ariakit.md) | reference | resources, accessibility, components | Source account for menu and CSS demonstrations. | researched |
 | [assistant-ui](entries/assistant-ui.md) | reference | resources, components, react, ai, chat | Headless React chat primitives with a runtime owning streaming, branching, retries, attachments and tool approvals. | researched |
@@ -129,6 +130,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [dqnamo Lab (formerly The Kitchen)](entries/dqnamo-lab.md) | reference | resources, components, react, animation, visual-style | Reference collection of tactile and physical-metaphor interface experiments. | researched |
 | [Lifted drag and reorder](entries/drag-lift-reorder.md) | pattern | animation, microinteraction, drag, lists | Lift a dragged card while siblings make space. | mapped |
 | [Ease motion deliberately](entries/easing.md) | principle | ux, interaction-design, animation | Shape acceleration and deceleration to fit the task. | mapped |
+| [Edge-glow loading indicator](entries/edge-glow-loading.md) | pattern | animation, microinteraction, loading, feedback | A glow travels the screen or card edge while work is in progress. | mapped |
 | [Eldora UI](entries/eldora-ui.md) | reference | resources, components, animation, react | Eldora UI component-library reference for later evaluation. | researched |
 | [Emil Kowalski resources](entries/emil-kowalski-resources.md) | reference | resources, animation, interaction-design | Referenced interface and motion material. | partial |
 | [EvilCharts](entries/evilcharts.md) | reference | resources, react, charts, dashboard, animation, components | Animated visualizations for React/shadcn built on Recharts or Apache ECharts. | researched |
@@ -164,6 +166,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Futuristic Samurai — website concept](entries/futuristic-samurai-design.md) | reference | resources, design-reference, dribbble, hero, typography, futuristic, dark-ui | Website concept combining cyberpunk and samurai visual themes. | mapped |
 | [Fuzzy character footer study](entries/fuzzy-footer-reference.md) | reference | resources, design-reference, instagram, footer, branding, characters | A restrained footer link area sits above a large wordmark with several bright furry character shapes overlapping it. | mapped |
 | [Audit generic design conventions](entries/generic-design-audit.md) | checklist | critique, ai-design, branding | Review repeated defaults for purpose and credibility. | mapped |
+| [Genie-effect dismiss](entries/genie-dismiss.md) | pattern | animation, microinteraction, menus, feedback | A card warps and is sucked toward its dismissal point as it closes. | mapped |
 | [Geometry-matched skeleton](entries/geometry-matched-skeleton.md) | pattern | search, ux, loading, layout | Reserve the shape of incoming results while loading. | mapped |
 | [Get ui — 3D landing concept](entries/get-ui-design.md) | reference | resources, design-reference, dribbble, landing-page, 3d, animation | UI landing concept saved for later composition and motion review. | mapped |
 | [GetLayers](entries/getlayers.md) | reference | resources, 3d, animation, ai, design-tools | Cinematic templates, sections, 3D scenes, backgrounds and gradients as rebuild prompts; source/Figma/MCP on paid tiers; free layers commercially licensed. | researched |
@@ -184,6 +187,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Huashu Design](entries/huashu-design.md) | reference | resources | Named design resource; canonical project unresolved. | partial |
 | [Transient HUD feedback](entries/hud-feedback.md) | pattern | mobile, feedback, overlay | Show a compact temporary status overlay for an immediate adjustment. | mapped |
 | [Persistent icon rail](entries/icon-rail.md) | pattern | navigation, sidebar | Keep compact top-level navigation visible. | mapped |
+| [Icon swap toggle](entries/icon-swap-toggle.md) | pattern | animation, microinteraction, navigation, menus | A control icon morphs/swaps into its opposite-state icon, e.g. hamburger to close. | mapped |
 | [Iconly](entries/iconly.md) | reference | resources, assets | Named assets resource for later identity and suitability review. | partial |
 | [The Illusion of Life](entries/illusion-of-life.md) | reference | resources | Animation-principle book credited by the source. | partial |
 | [Illustrated brand footer](entries/illustrated-footer.md) | pattern | footer, branding, illustration, composition | Pair usable footer navigation with a brand-specific scenic illustration. | mapped |
@@ -207,6 +211,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Kobra](entries/kobra.md) | reference | resources, react, components, animation, microinteraction, feedback | React component resource pairing interaction motion with optional sound cues. | researched |
 | [KokonutUI](entries/kokonut-ui.md) | reference | resources, components, react, animation, ai, chat | Open-source copy-in React components centred on AI chat and agent interfaces. | researched |
 | [Label-preserving navigation collapse](entries/label-preserving-navigation-collapse.md) | pattern | navigation, tabs, scroll, animation, content | Keep destination names when compacting a navigation bar. | mapped |
+| [Label text morph on state change](entries/label-text-morph.md) | pattern | animation, microinteraction, feedback, confirmation | A control label morphs into its completed-state wording with a checkmark, in place. | mapped |
 | [Audience-led landing-page sequence](entries/landing-page-sequence.md) | framework | content, landing-page, conversion, hierarchy | Order explanation, proof and calls to action around the visitor’s decision. | mapped |
 | [Large-type navigation](entries/large-type-navigation.md) | pattern | animation, navigation, menus | The caption recommends oversized navigation links for portfolio or agency contexts; the sampled frame makes the links the dominant content. | mapped |
 | [Laws of UX](entries/laws-of-ux.md) | reference | resources, ux | Referenced collection of UX principles. | partial |
@@ -302,6 +307,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Primary action hierarchy](entries/primary-action-hierarchy.md) | principle | branding, homepage, critique | Make the next important action easy to identify. | mapped |
 | [Privacy-aware character response](entries/privacy-aware-character.md) | pattern | forms, password, feedback, animation | Have a decorative character look away on reveal. | mapped |
 | [Product-specific imagery](entries/product-specific-imagery.md) | principle | branding, homepage, critique | Show a real use case instead of an arbitrary mockup. | mapped |
+| [Progress ring to checkbox morph](entries/progress-ring-to-checkbox.md) | pattern | animation, microinteraction, loading, confirmation, feedback | A progress ring completes, then morphs into a checkbox that draws its checkmark. | mapped |
 | [Progressive image placeholder](entries/progressive-image-placeholder.md) | pattern | images, loading, performance | Display a low-detail image preview until the full asset arrives. | mapped |
 | [Edit an earlier prompt](entries/prompt-edit.md) | pattern | ai, chat, editing, recovery | Let users revise a submitted prompt with understandable effects on subsequent output. | mapped |
 | [Reviewable prompt improvement](entries/prompt-enhancement.md) | pattern | ai, input, editing, suggestions | Offer a proposed prompt rewrite for the user to review. | mapped |
@@ -437,7 +443,7 @@ Repeated `--tag` values require all tags. `--any-tag` adds an OR group; `--exclu
 | [Underwater type-repel hero](entries/underwater-type-repel.md) | pattern | animation, hero, typography, 3d | Oversized type warps and repels around a product image with watery distortion. | mapped |
 | [Recoverable action with undo](entries/undo-window.md) | pattern | recovery, feedback, destructive-actions | Complete a reversible action while offering a clear recovery route. | mapped |
 | [Unorouter — brand-motion experiment](entries/unorouter-design.md) | reference | resources, design-reference, dribbble, branding, hero, animation | Hero and brand-animation exploration around an unused logo. | mapped |
-| [Unslop](entries/unslop.md) | reference | resources, critique, ai-design | Named repository for AI-interface design review. | mapped |
+| [Unslop](entries/unslop.md) | reference | resources, critique, ai-design | Named repository for AI-interface design review, plus a frame-mapped 20-rule unslop checklist. | mapped |
 | [unstill](entries/unstill.md) | reference | resources, components, react, animation | Motion component resource named for browser-based customization. | partial |
 | [Untitled UI](entries/untitled-ui.md) | reference | resources, components, react, design-systems, figma | React and Figma resources for coordinated design and implementation. | researched |
 | [userinterface.wiki](entries/userinterface-wiki.md) | reference | resources, animation, interaction-design | Motion and interface reading reference. | partial |

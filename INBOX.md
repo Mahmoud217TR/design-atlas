@@ -157,3 +157,8 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 - [S162](sources/S162.md): seven testimonial patterns caption-level; live examples gated.
 - [S163](sources/S163.md): Arabic Refero Styles provenance; coding tool illegible, 2,000+ is a creator/vendor claim.
 - [S164](sources/S164.md): ten navigation patterns caption-level (four new, six variants); live examples gated.
+
+## December 29 batch-4 intake
+
+- [S165](sources/S165.md): ten transitions frame-mapped (six new entries, four variants/provenance); stagger demo exact example unverified, narration not transcribed, durations/curves not extracted.
+- [S166](sources/S166.md): 20-rule unslop checklist frame-mapped onto the unslop entry; creator's skill comment-gated (not requested), no repo shown, identity with heydamir/unslop unverified; item 14 final letter cropped.

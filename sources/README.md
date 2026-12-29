@@ -168,3 +168,5 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S162: Seven testimonial sections](S162.md) | kopp | caption-mapped | 7 | [Source](https://www.instagram.com/reel/DhEPs_5RFgJ/) |
 | [S163: Arabic Refero Styles walkthrough](S163.md) | ahmed.aaddel | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DdWkJtrCLu1/) |
 | [S164: Ten navigation patterns](S164.md) | kopp | caption-mapped | 8 | [Source](https://www.instagram.com/reel/DgbTe9aIbU8/) |
+| [S165: 10 high-craft transitions](S165.md) | charles.unemployed | frame-mapped | 11 | [Source](https://www.instagram.com/reel/Dhga_iNRW4_/) |
+| [S166: 20 ways to unslop AI designs](S166.md) | charles.unemployed | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DfcnAJFhAa1/) |

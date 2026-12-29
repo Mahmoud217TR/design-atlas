@@ -6,8 +6,8 @@ summary: "Unfold a search icon into an editable field."
 tags: ["animation", "microinteraction", "search"]
 aliases: []
 status: "mapped"
-source_ids: ["S001"]
-updated: "2026-12-20"
+source_ids: ["S001", "S165"]
+updated: "2026-12-29"
 ---
 
 # Expanding search field
@@ -27,3 +27,7 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Related
 
 [Search drop navigation](search-menu-drop.md), [Search history and suggestions](search-suggestions.md), [Visible removable filters](visible-filter-chips.md).
+
+## Further source context
+
+[S165](../sources/S165.md) frame-shows the magnifier icon itself expanding into the full search bar (icon-to-search-bar variant). RTL: expansion origin mirrors to inline-start; keep the icon anchored at the reading-start edge and move focus into the field once editable.

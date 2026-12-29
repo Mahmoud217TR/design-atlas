@@ -6,8 +6,8 @@ summary: "Offset related item entrances to establish a readable sequence."
 tags: ["animation", "lists", "hierarchy", "scroll", "typography"]
 aliases: ["line-by-line reveal"]
 status: "mapped"
-source_ids: ["S094", "S096", "S103", "S107", "S111"]
-updated: "2026-12-22"
+source_ids: ["S094", "S096", "S103", "S107", "S111", "S165"]
+updated: "2026-12-29"
 ---
 
 # Staggered reveal
@@ -46,3 +46,7 @@ Evidence: [S107](../sources/S107.md), caption and sampled frames. No specific li
 The motion-vocabulary caption repeats this concept. Its example delays and durations are suggested starting values, not verified universal thresholds. Exact carousel prompts and all motion states were not inspected.
 
 Evidence: [S111](../sources/S111.md). Caption or sampled-frame evidence does not establish a working implementation.
+
+## Further source context
+
+[S165](../sources/S165.md) names stagger among ten high-craft transitions; its demo (red "+" apparently expanding menu items) was not verified frame-by-frame, so this is provenance only.

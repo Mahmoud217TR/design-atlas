@@ -6,8 +6,8 @@ summary: "Express impact or movement with brief deformation."
 tags: ["ux", "interaction-design", "animation"]
 aliases: []
 status: "mapped"
-source_ids: ["S009", "S094"]
-updated: "2026-12-20"
+source_ids: ["S009", "S094", "S165"]
+updated: "2026-12-29"
 ---
 
 # Squash and stretch
@@ -26,3 +26,7 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 
 
 Additional overlapping source evidence: [S094](../sources/S094.md). No distinct behavior was established beyond the existing scope.
+
+## Further source context
+
+[S165](../sources/S165.md) applies squash-and-stretch to a toggle knob (see [Squashing toggle](toggle-squash.md)); principle unchanged.
