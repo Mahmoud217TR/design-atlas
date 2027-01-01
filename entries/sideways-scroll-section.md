@@ -6,7 +6,7 @@ summary: "Vertical scrolling drives a horizontal pan across a wide section."
 tags: ["animation", "scroll", "layout"]
 aliases: ["sideways scroll", "horizontal scroll section", "scrolljack horizontal"]
 status: "mapped"
-source_ids: ["S169"]
+source_ids: ["S169", "S176"]
 updated: "2027-01-01"
 ---
 
@@ -31,3 +31,7 @@ RTL: horizontal travel direction and start edge mirror — derive sign from dir 
 ## Evidence
 
 [S169](../sources/S169.md). Caption/frame-mapped name and behaviour; no implementation tested.
+
+## S176 variant
+
+Named "Horizontal Slide" in [S176](../sources/S176.md); same behaviour, provenance only.

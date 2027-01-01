@@ -6,7 +6,7 @@ summary: "MIT agent skill generating design systems from searchable style/palett
 tags: ["resources", "ai", "design-tools", "design-systems", "workflow"]
 aliases: ["ui-ux-pro-max", "nextlevelbuilder/ui-ux-pro-max-skill"]
 status: "researched"
-source_ids: ["S028", "S170"]
+source_ids: ["S028", "S170", "S186"]
 updated: "2027-01-01"
 ---
 
@@ -29,3 +29,7 @@ Notably, the README documents explicit RTL support: every style/product row carr
 ## Evidence
 
 [S028](../sources/S028.md), [S170](../sources/S170.md). Guide/start prompt comment-gated ("slop"), not requested.
+
+## S186 provenance
+
+Named in the seven-skill unslop stack in [S186](../sources/S186.md); caption counts are creator claims, not re-verified here; duplicate listing, provenance only. Full guide comment-gated ("UNSLOP"), not requested.

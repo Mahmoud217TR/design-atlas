@@ -6,8 +6,8 @@ summary: "Distort the transition between sections with a fluid visual handoff."
 tags: ["animation", "transition", "distortion"]
 aliases: []
 status: "mapped"
-source_ids: ["S097"]
-updated: "2026-12-20"
+source_ids: ["S097", "S178"]
+updated: "2027-01-01"
 ---
 
 # Liquid section transition
@@ -25,3 +25,7 @@ The adaptation advice is a handoff for future work, not recovered source code. N
 ## Evidence
 
 [S097](../sources/S097.md). Read the source records for inspection scope and unfinished extraction.
+
+## S178 variant
+
+"Gradient Melt" in [S178](../sources/S178.md) maps to this melt family; provenance only.

@@ -176,3 +176,21 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 - [S173](sources/S173.md): nine GetLayers section effects caption-mapped; links comment-gated ("SITES"), free/premium tier per effect unverified.
 - [S174](sources/S174.md): checklist items 19–20 clipped/unverified, not guessed.
 - [S175](sources/S175.md): 17 rules mapped onto unslop; coloured-shadows rule conflicts with two-layer-shadow black-shadow rule — attributed disagreement recorded. Resources comment-gated ("DESIGN"), not requested.
+
+## January 1 batch-7 intake
+
+- [S176](sources/S176.md)/[S178](sources/S178.md): named scroll effects/page transitions frame-mapped (3 + 3 new patterns, rest variants/provenance); full lists comment-gated ("SCROLL"/"TRANSITIONS"), not requested; implementations untested.
+- [S177](sources/S177.md): 10 motion fixes caption-mapped to a checklist; combined prompt comment-gated ("POLISH"), not requested.
+- [S179](sources/S179.md): 5 animation skills caption-mapped; Motion AI Kit and vercel agent-skills researched (free-tier/scoped reaches); nothing installed.
+- [S180](sources/S180.md): 18 libraries frame-mapped, obscure 13 researched (libraries.dev + affectUI free-tier reach; badtz-ui/sortui noise; rest know; beautifului/uiarc duplicates). 23rd has no licence file — inspiration only. Links comment-gated ("LINKS"), not requested. Paid tiers Syria-gated; RTL mostly unverified.
+- [S181](sources/S181.md): 10 rules frame-mapped onto unslop; rule 6 label cropped, completion unverified; scoring skill comment-gated ("UX"), unnamed, not requested.
+- [S182](sources/S182.md): Buzzy/Astra/Seedance labels verified real at primary sources; SKATERLINE one-shot demo unverified, setup comment-gated ("BUZZY"), not requested; Syria payment unverified.
+- [S183](sources/S183.md): 5 motion libraries caption-mapped (SmoothUI verdict added); 6th comment-gated ("UI"), unnamed, not requested.
+- [S184](sources/S184.md): mobile lane researched, all know-now; unnamed UI kit unresolved; Sleek Syria payment + Arabic quality unverified; 90-link list comment-gated ("SKILLS"), not requested.
+- [S185](sources/S185.md): 9 web app patterns frame-mapped to checklist; kanban/bulk-actions/tooltip/inline-edit gaps noted, no placeholder entries.
+- [S186](sources/S186.md): unslop stack caption-mapped; Hallmark partial→researched reach scoped; awesome-design-md license correction recorded; Impeccable caption one rule stale (62 vs 63); guide comment-gated ("UNSLOP"), not requested.
+- [S187](sources/S187.md): 7 footer patterns caption-level with domains, live sites not inspected; guide comment-gated ("MCP"), not requested.
+- [S188](sources/S188.md): 42 micro-interactions frame-mapped; cropped labels flagged unverified, not completed as fact.
+- [S189](sources/S189.md): 16 loaders frame-mapped; two labels cropped/unverified.
+- [S190](sources/S190.md): 24/36 number-effect labels legible, rest illegible; 8 libraries comment-gated ("NUMBER"), not shown, not requested.
+- [S191](sources/S191.md): 5 UX laws frame-mapped to principle entries with wrong/right examples; heuristics, not measured standards.

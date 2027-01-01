@@ -6,7 +6,7 @@ summary: "The next page slides in from the side over or beside the current one."
 tags: ["animation", "transition", "navigation"]
 aliases: ["page slide", "slide page transition"]
 status: "mapped"
-source_ids: ["S168"]
+source_ids: ["S168", "S178"]
 updated: "2027-01-01"
 ---
 
@@ -31,3 +31,7 @@ RTL: forward is leftward in Arabic — derive direction from dir, not hardcoded 
 ## Evidence
 
 [S168](../sources/S168.md). Caption/frame-mapped name and behaviour; no implementation tested.
+
+## S178 variants
+
+"Panel Slide" and "Image Slide" in [S178](../sources/S178.md) are slide-family variants; in RTL the incoming panel enters from the left (forward = leftward). Provenance only.

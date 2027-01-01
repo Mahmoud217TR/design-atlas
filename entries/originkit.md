@@ -6,8 +6,8 @@ summary: "Animated React/Framer component catalogue with tune-before-copy editor
 tags: ["resources", "components", "react", "animation", "ai", "design-tools"]
 aliases: ["originkit.dev"]
 status: "researched"
-source_ids: ["S140"]
-updated: "2026-12-25"
+source_ids: ["S140", "S180"]
+updated: "2027-01-01"
 ---
 
 # OriginKit
@@ -29,3 +29,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S140](../sources/S140.md). No account created, nothing copied or installed.
+
+## S180 provenance
+
+Named among 18 anti-slop libraries in [S180](../sources/S180.md); duplicate listing, provenance only. Caption "most open source" is a creator claim; links comment-gated ("LINKS"), not requested.

@@ -6,8 +6,8 @@ summary: "Referenced collection of UX principles."
 tags: ["resources", "ux"]
 aliases: []
 status: "partial"
-source_ids: ["S009"]
-updated: "2026-12-20"
+source_ids: ["S009", "S191"]
+updated: "2027-01-01"
 ---
 
 # Laws of UX
@@ -27,3 +27,7 @@ Source popularity, star counts and marketing claims were not verified. Similar n
 ## Evidence and next research
 
 [S009](../sources/S009.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+## S191 five laws
+
+Goal-Gradient, Doherty Threshold, Common Region, Postel's Law and Serial Position from [S191](../sources/S191.md) now have principle entries: [Goal-Gradient Effect](goal-gradient-effect.md), [Doherty Threshold](doherty-threshold.md), [Law of Common Region](common-region.md), [Postel's Law](postels-law.md), [Serial Position Effect](serial-position-effect.md). This collection entry remains partial for the wider list identity.

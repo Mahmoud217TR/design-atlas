@@ -6,8 +6,8 @@ summary: "Design skill for coding agents with a shared command vocabulary and a 
 tags: ["resources", "ai", "design-tools", "critique", "quality"]
 aliases: ["impeccable-design", "pbakaus/impeccable"]
 status: "researched"
-source_ids: ["S028", "S143"]
-updated: "2026-12-25"
+source_ids: ["S028", "S143", "S186"]
+updated: "2027-01-01"
 ---
 
 # Impeccable
@@ -29,3 +29,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S028](../sources/S028.md), [S143](../sources/S143.md). No installation or runtime test was performed.
+
+## S186 provenance
+
+Named in the unslop stack ([S186](../sources/S186.md)) as "24 commands, 62 slop checks, no API key" — caption is one rule stale against the 63 marketed above; verdict reach unchanged.

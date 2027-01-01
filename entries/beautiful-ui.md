@@ -6,8 +6,8 @@ summary: "AI-interface reference for task status, approvals, chat and contextual
 tags: ["resources", "components", "ai", "workflow", "chat"]
 aliases: ["beautifului.dev"]
 status: "mapped"
-source_ids: ["S105"]
-updated: "2026-12-21"
+source_ids: ["S105", "S180"]
+updated: "2027-01-01"
 ---
 
 # Beautiful UI
@@ -30,3 +30,7 @@ Identity and the narrow primary-page descriptions above were checked on 2026-12-
 ## Related concepts
 
 [Agent step status](agent-step-status.md), [Tool call chip](tool-call-chip.md), [Prompt suggestions](prompt-suggestions.md), [Selection ask](selection-ask.md).
+
+## S180 provenance and update
+
+Named BEAUTIFULUI in [S180](../sources/S180.md); duplicate, provenance only. Update checked 2027-01-01: site live and expanded (~21+ React agent-interface primitives), MIT per site licence page, free, no paid tier on this domain. **Name collision:** beautiful-ui.dev (hyphenated, different maker, paid Pro licence) is a different product — do not merge. Verdict know it exists; pattern source for agent-facing UI, re-implement in Vue. Compare [affectUI](affectui.md).

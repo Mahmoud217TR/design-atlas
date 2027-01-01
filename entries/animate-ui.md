@@ -6,8 +6,8 @@ summary: "Motion-powered primitives for animated React interface components."
 tags: ["resources", "components", "react", "animation", "accessibility"]
 aliases: ["Animate UI"]
 status: "researched"
-source_ids: ["S114", "S117"]
-updated: "2026-12-25"
+source_ids: ["S114", "S117", "S183"]
+updated: "2027-01-01"
 ---
 
 # Animate UI
@@ -41,3 +41,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 Slide 6 names animate-ui.com and describes animated primitive imports for Radix, Base UI and React Aria. This matches the current primary-documentation direction already recorded from S114; retained as provenance without creating another resource.
 
 Evidence: [S117](../sources/S117.md).
+
+## S183 provenance
+
+Named among six motion UI libraries in [S183](../sources/S183.md) (caption counts, e.g. component totals, are creator claims, not re-verified); duplicate listing, provenance only. The 6th library is comment-gated ("UI") and unnamed.

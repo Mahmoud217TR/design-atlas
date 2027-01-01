@@ -6,8 +6,8 @@ summary: "shadcn registry of animated React components and niche interface treat
 tags: ["resources", "components", "animation", "shadcn", "react"]
 aliases: ["cult-ui.com"]
 status: "researched"
-source_ids: ["S091", "S115", "S117"]
-updated: "2026-12-25"
+source_ids: ["S091", "S115", "S117", "S183"]
+updated: "2027-01-01"
 ---
 
 # Cult UI
@@ -33,3 +33,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S091](../sources/S091.md), [S115](../sources/S115.md), [S117](../sources/S117.md). Read each source for its inspection limits.
+
+## S183 provenance
+
+Named among six motion UI libraries in [S183](../sources/S183.md) (caption counts, e.g. component totals, are creator claims, not re-verified); duplicate listing, provenance only. The 6th library is comment-gated ("UI") and unnamed.

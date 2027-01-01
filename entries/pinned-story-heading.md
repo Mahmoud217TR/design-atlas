@@ -6,8 +6,8 @@ summary: "Keep a section heading in view while its related narrative progresses.
 tags: ["animation", "scroll", "typography", "storytelling"]
 aliases: ["pinned heading", "sticky narrative heading"]
 status: "mapped"
-source_ids: ["S107"]
-updated: "2026-12-21"
+source_ids: ["S107", "S176"]
+updated: "2027-01-01"
 ---
 
 # Pinned story heading
@@ -29,3 +29,7 @@ The adaptation guidance is a proposed handoff, not recovered source code. No wor
 ## Related
 
 [Sticky anchor offset](sticky-anchor-offset.md), [Scroll product exploration](scroll-product-exploration.md).
+
+## S176 variant
+
+"Pinned Slides" in [S176](../sources/S176.md) is the pinned-stage family this entry covers; provenance only.

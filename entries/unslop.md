@@ -6,7 +6,7 @@ summary: "Named repository for AI-interface design review, plus a frame-mapped 2
 tags: ["resources", "critique", "ai-design"]
 aliases: ["heydamir/unslop"]
 status: "mapped"
-source_ids: ["S110", "S149", "S166", "S170", "S175"]
+source_ids: ["S110", "S149", "S166", "S170", "S175", "S181", "S186"]
 updated: "2027-01-01"
 ---
 
@@ -80,3 +80,22 @@ Frame-mapped from @aimn.dev, "Hey Claude, don't let it look vibe coded" ([S175](
 17. Hang the quotes — hanging punctuation: opening quotes hang outside the text block so the text edge stays straight. Addition; Arabic punctuation/quotation marks differ — apply only where the script's convention supports it.
 
 Net additions over S166: title/preview, one grey ramp, one-line buttons, slashed zeros, keep the outline, no side scroll, no jumping page, hanging quotes. Same caveat as S166: review heuristics, not universal law or AI-authorship detection.
+
+## 10 small UX rules (S181)
+
+Frame-mapped from @aimn.dev ([S181](../sources/S181.md)); his scoring skill is comment-gated ("UX"), unnamed, not requested. Sibling checklist to the S166 twenty and S175 seventeen:
+
+1. Let success breathe — hold the success state long enough to read.
+2. Grow, don't swap — expand the element instead of replacing it; see [Growing card page](growing-card-page.md).
+3. Blur between icons — cross-blur icon changes; see [Icon swap toggle](icon-swap-toggle.md).
+4. Stretch at the end — slight overshoot/stretch on settle; see [Squash-stretch](squash-stretch.md).
+5. Wipe it in — reveal with a wipe rather than a pop.
+6. One star per scre… — label cropped in frame, completion unverified; evident reading is one focal element per screen, recorded as unverified.
+7. Boring is good — default controls stay conventional.
+8. Big and close — related targets large and near; see [Fitts targets](fitts-targets.md).
+9. Fewer options — cut choices; see [Hick choices](hick-choices.md).
+10. Under 400ms — feedback inside the Doherty threshold; see [Doherty threshold](doherty-threshold.md).
+
+## S186 provenance
+
+Named in the seven-skill unslop stack in [S186](../sources/S186.md); caption counts are creator claims, not re-verified here; duplicate listing, provenance only. Full guide comment-gated ("UNSLOP"), not requested.

@@ -6,7 +6,7 @@ summary: "Sections meet at a torn-paper edge that separates to reveal the next."
 tags: ["animation", "transition", "visual-style"]
 aliases: ["torn paper", "paper tear reveal"]
 status: "mapped"
-source_ids: ["S173"]
+source_ids: ["S173", "S178"]
 updated: "2027-01-01"
 ---
 
@@ -31,3 +31,7 @@ Reduced motion: static torn divider. Ensure text never sits on the jagged edge; 
 ## Evidence
 
 [S173](../sources/S173.md). Caption/frame-mapped name and behaviour; no implementation tested.
+
+## S178 provenance
+
+Named "Torn Paper" in [S178](../sources/S178.md); duplicate, provenance only.

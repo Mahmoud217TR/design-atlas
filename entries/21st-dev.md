@@ -6,8 +6,8 @@ summary: "Community component discovery for React interfaces and AI-assisted bui
 tags: ["resources", "components", "react", "animation", "ai", "discovery"]
 aliases: ["21st.dev"]
 status: "researched"
-source_ids: ["S114", "S149"]
-updated: "2026-12-25"
+source_ids: ["S114", "S149", "S180"]
+updated: "2027-01-01"
 ---
 
 # 21st.dev
@@ -35,3 +35,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S114](../sources/S114.md). Caption claims and primary-page findings are distinguished above.
+
+## S180 provenance
+
+Named among 18 anti-slop libraries in [S180](../sources/S180.md); duplicate listing, provenance only. Caption "most open source" is a creator claim; links comment-gated ("LINKS"), not requested.

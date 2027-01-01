@@ -6,8 +6,8 @@ summary: "Resolve soft text into a sharp readable state."
 tags: ["animation", "typography"]
 aliases: ["blur in", "blur bounce"]
 status: "mapped"
-source_ids: ["S103"]
-updated: "2026-12-20"
+source_ids: ["S103", "S176"]
+updated: "2027-01-01"
 ---
 
 # Blur-to-clear text reveal
@@ -25,3 +25,7 @@ Adaptation advice is distinct from inspected source behavior. No working impleme
 ## Evidence
 
 [S103](../sources/S103.md). Read the source record for inspection scope and missing details.
+
+## S176 variant
+
+"Blur Text Swap" in [S176](../sources/S176.md): outgoing/incoming text cross-blur. Never blur-swap Arabic mid-word; swap whole phrases and keep a live-region text update.

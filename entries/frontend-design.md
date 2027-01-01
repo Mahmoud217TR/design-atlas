@@ -6,8 +6,8 @@ summary: "Anthropic's official Claude skill for committing to an aesthetic direc
 tags: ["resources", "ai", "design-tools", "workflow"]
 aliases: ["frontend-design", "claude-plugins-official"]
 status: "researched"
-source_ids: ["S149"]
-updated: "2026-12-25"
+source_ids: ["S149", "S186"]
+updated: "2027-01-01"
 ---
 
 # Frontend Design plugin
@@ -29,3 +29,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S149](../sources/S149.md). No installation or runtime test was performed.
+
+## S186 provenance
+
+Named in the seven-skill unslop stack in [S186](../sources/S186.md); caption counts are creator claims, not re-verified here; duplicate listing, provenance only. Full guide comment-gated ("UNSLOP"), not requested.

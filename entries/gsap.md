@@ -6,8 +6,8 @@ summary: "Scroll and timeline animation library; official skills cover ScrollTri
 tags: ["resources", "animation", "scroll", "ai"]
 aliases: ["greensock/gsap-skills", "ScrollTrigger"]
 status: "researched"
-source_ids: ["S038", "S110", "S139", "S148", "S159", "S167"]
-updated: "2026-12-29"
+source_ids: ["S038", "S110", "S139", "S148", "S159", "S167", "S179"]
+updated: "2027-01-01"
 ---
 # GSAP
 
@@ -42,3 +42,7 @@ Evidence: [S159](../sources/S159.md).
 Slide 4 of the selected-skills carousel; identity and licensing verified above from primary sources.
 
 Evidence: [S167](../sources/S167.md).
+
+## S179 provenance
+
+Named among five animation skills in [S179](../sources/S179.md); duplicate listing, provenance only.

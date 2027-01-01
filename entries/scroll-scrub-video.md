@@ -6,7 +6,7 @@ summary: "Video playback position is bound to scroll, so scrolling plays and rev
 tags: ["animation", "scroll", "video"]
 aliases: ["scroll scrub", "scrub video", "scroll-driven video"]
 status: "mapped"
-source_ids: ["S169"]
+source_ids: ["S169", "S176"]
 updated: "2027-01-01"
 ---
 
@@ -31,3 +31,7 @@ Reduced motion/data-saver: static poster with captions. Seeking cost on low-end 
 ## Evidence
 
 [S169](../sources/S169.md). Caption/frame-mapped name and behaviour; no implementation tested.
+
+## S176 variant
+
+"Video Reveal" in [S176](../sources/S176.md) maps to scroll-scrubbed/revealed video here; provenance only.

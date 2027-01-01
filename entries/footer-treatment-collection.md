@@ -6,8 +6,8 @@ summary: "Named footer directions with sampled scenic examples for further visua
 tags: ["resources", "footer", "inspiration", "visual-style"]
 aliases: []
 status: "partial"
-source_ids: ["S120"]
-updated: "2026-12-22"
+source_ids: ["S120", "S187"]
+updated: "2027-01-01"
 ---
 
 # Eight footer treatment references
@@ -25,3 +25,17 @@ Use this as a research candidate. Check the selected item’s current documentat
 ## Evidence
 
 [S120](../sources/S120.md). Primary text checks are dated 2026-12-22 where stated.
+
+## Seven footer patterns with domains (S187)
+
+Caption-mapped from @kopp ([S187](../sources/S187.md)); live sites **not inspected**, guide comment-gated ("MCP"), not requested. Pattern names are the reusable part:
+
+1. Frosted glass footer — deltacafes.com. Backdrop blur over page end; check contrast over busy imagery.
+2. Background reveal footer — zenarate.com. Same family as [Footer reveal](footer-reveal.md).
+3. Stretching letters footer — normalisboring.es. Giant wordmark stretches to fill width; never stretch joined Arabic letterforms — use Latin wordmark or spacing instead.
+4. Parallax footer — auar.io. Footer content moves at different rate; reduced-motion off.
+5. Blurred logo footer — visuvate.com. Oversized blurred mark as texture; keep real links sharp and labelled.
+6. Staircase footer — virugroup.com. Stepped link columns; in RTL steps descend from the right.
+7. Hover image footer — agencyhabitat.com. Link hover swaps a preview image; needs focus equivalent and touch fallback.
+
+Compare [Fuzzy footer reference](fuzzy-footer-reference.md) and [Illustrated footer](illustrated-footer.md) for catalogued visual studies.

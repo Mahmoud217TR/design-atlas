@@ -6,8 +6,8 @@ summary: "UI-motion library, component builder and agent-workflow reference."
 tags: ["resources", "components", "animation", "transition", "ai", "design-tools"]
 aliases: ["transitions.dev"]
 status: "mapped"
-source_ids: ["S105", "S129", "S160"]
-updated: "2026-12-25"
+source_ids: ["S105", "S129", "S160", "S179", "S180"]
+updated: "2027-01-01"
 ---
 
 # Transitions.dev
@@ -42,3 +42,11 @@ Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.
 Caption lists this among seven "UI motion libraries" (OrbUI, beUI, Bencho, Transitions.dev, HorizonX, Motion Brew, Tactile UI). Menu/modal/toast motion plus agent tooling; the reel groups it with component libraries, but its centre is transition patterns, not product controls. Provenance only; links were comment-gated ("MOTION") and not requested.
 
 Evidence: [S160](../sources/S160.md).
+
+## S179 provenance
+
+Named among five animation skills in [S179](../sources/S179.md); duplicate listing, provenance only.
+
+## S180 provenance
+
+Named among 18 anti-slop libraries in [S180](../sources/S180.md); duplicate listing, provenance only. Caption "most open source" is a creator claim; links comment-gated ("LINKS"), not requested.

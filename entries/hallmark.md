@@ -2,28 +2,24 @@
 id: "hallmark"
 title: "Hallmark"
 kind: "reference"
-summary: "Named design resource; canonical project unresolved."
-tags: ["resources"]
-aliases: []
-status: "partial"
-source_ids: ["S028"]
-updated: "2026-12-20"
+summary: "Anti-AI-slop design skill (Nutlope/hallmark); reach scoped for marketing pages and heroes."
+tags: ["resources", "ai", "design-tools", "critique"]
+aliases: ["Nutlope/hallmark", "usehallmark.com"]
+status: "researched"
+source_ids: ["S028", "S186"]
+updated: "2027-01-01"
 ---
 
 # Hallmark
 
-## What it does
+## Benefit analysis
 
-Identity was visible in a source caption or on-screen list. Before using it, resolve the official project, intended use, supported stack, license and current documentation. No installation or evaluation has been performed.
+Identity resolved and researched at primary sources 2027-01-01: Nutlope/hallmark, "Anti-AI-slop design skill for Claude Code, Cursor, and Codex" (README: made by Together AI), site usehallmark.com. Install `npx skills add nutlope/hallmark -g` (Node 18+; browser checks also need puppeteer-core + Chrome). No API key needed.
 
-## Apply it
+- **Verdict: reach (scoped).** Default candidate for new marketing/landing pages and hero prototypes; know-only for Laravel/Vue app screens, where its self-contained HTML/CSS output must be ported to Blade/Vue.
+- **What it adds:** deals three themes from a stated catalog of fifty materials (theme = material, not layout), pre-flight reads the project and asks once for real material — photos, screenshots, real numbers. Invented facts sit in a hard "Floor" gate tier with contrast/focus/reduced-motion; that is a skill instruction plus lint/review gate, not a proof the agent cannot err. Hero is built/rendered/reviewed cold before the rest; `sloplint --render` at eight widths plus fresh-context review; redesign mode keeps content/wiring with before/kept checks.
+- **Costs/risks:** fifty-theme count is primary-source-stated, not independently enumerated. Theme pages use fictional demo brands as illustration. Arabic/RTL output undocumented — encode RTL rules in the project design.md and smoke-test an Arabic hero before client use. Sits before building, like [Frontend Design](frontend-design.md); [Impeccable](impeccable.md) referees after, [Unslop](unslop.md) audits existing pages.
 
-Use as a research lead when the task needs this resource category; resolve its official identity before recommending it. This record catalogs a reference rather than teaching an interaction.
+## Evidence
 
-## Constraints
-
-Source popularity, star counts and marketing claims were not verified. Similar names can identify unrelated projects; do not invent a repository URL.
-
-## Evidence and next research
-
-[S028](../sources/S028.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+[S028](../sources/S028.md) name-only origin; [S186](../sources/S186.md) caption ("50 themes, never invents your facts" — mechanism verified, guarantee not). Not installed or runtime-tested.

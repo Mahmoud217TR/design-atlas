@@ -6,8 +6,8 @@ summary: "Agent skill producing brand-matched editorial diagrams as self-contain
 tags: ["resources", "ai", "design-tools", "documentation", "diagrams"]
 aliases: ["cathrynlavery/diagram-design", "diagramdesign.dev"]
 status: "researched"
-source_ids: ["S167"]
-updated: "2026-12-29"
+source_ids: ["S167", "S186"]
+updated: "2027-01-01"
 ---
 
 # Diagram Design
@@ -27,3 +27,7 @@ Slide 8 of [S167](../sources/S167.md). Checked 2026-12-29: Cathryn Lavery (Littl
 ## Evidence
 
 [S167](../sources/S167.md). No installation or runtime test was performed.
+
+## S186 provenance
+
+Named in the seven-skill unslop stack in [S186](../sources/S186.md); caption counts are creator claims, not re-verified here; duplicate listing, provenance only. Full guide comment-gated ("UNSLOP"), not requested.

@@ -6,7 +6,7 @@ summary: "Present successive cards as a progressively overlapping vertical stack
 tags: ["animation", "scroll", "cards", "layout"]
 aliases: ["stacking cards", "sticky card stack"]
 status: "mapped"
-source_ids: ["S107", "S130", "S169"]
+source_ids: ["S107", "S130", "S169", "S176"]
 updated: "2027-01-01"
 ---
 
@@ -39,3 +39,7 @@ Evidence: [S130](../sources/S130.md). No new runtime verification is claimed.
 ## Sticky stack (S169)
 
 @buildwithkiran.ai's "sticky stack" — cards pile up as you scroll ([S169](../sources/S169.md)) — is this pattern named for prompting. Provenance only.
+
+## S176 provenance
+
+Named "Sticky Stack" in [S176](../sources/S176.md); duplicate, provenance only.

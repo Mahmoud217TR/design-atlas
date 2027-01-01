@@ -6,8 +6,8 @@ summary: "Explore changing a card’s apparent scale and depth as a section prog
 tags: ["animation", "scroll", "cards", "depth"]
 aliases: ["3d card zoom"]
 status: "partial"
-source_ids: ["S107"]
-updated: "2026-12-21"
+source_ids: ["S107", "S176"]
+updated: "2027-01-01"
 ---
 
 # Scroll-linked card zoom study
@@ -29,3 +29,7 @@ The adaptation guidance is a proposed handoff, not recovered source code. No wor
 ## Related
 
 [Depth cues](depth-cues.md), [Carousel depth](carousel-depth.md).
+
+## S176 variant
+
+"Image Scale Up" in [S176](../sources/S176.md) maps to this entry; provenance only.

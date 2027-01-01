@@ -179,3 +179,19 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S173: Nine GetLayers section effects by name](S173.md) | thedzianis | caption-mapped | 9 | [Source](https://www.instagram.com/reel/Dhnue6dMFlP/) |
 | [S174: 20 things tell Claude to add](S174.md) | yatesvids | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DcCoWjpzkWC/) |
 | [S175: 17 anti-vibe-coded rules](S175.md) | aimn.dev | frame-mapped | 1 | [Source](https://www.instagram.com/reel/Dhbh8Hxh8hk/) |
+| [S176: 10 scroll effects](S176.md) | crownzdesigns | frame-mapped | 10 | [Source](https://www.instagram.com/reel/DhoVOGBh9VB/) |
+| [S177: 10 motion fixes for Claude](S177.md) | thedzianis | caption-mapped | 1 | [Source](https://www.instagram.com/reel/DhofRLrMbpr/) |
+| [S178: 10 page transitions](S178.md) | crownzdesigns | frame-mapped | 7 | [Source](https://www.instagram.com/reel/DhsMVslhFRH/) |
+| [S179: 5 animation skills](S179.md) | griffinwooldridge1 | caption-mapped | 5 | [Source](https://www.instagram.com/reel/Dhf_UyXlSru/) |
+| [S180: 18 anti-slop UI libraries](S180.md) | ui.martin | frame-mapped | 18 | [Source](https://www.instagram.com/p/DhdYfsljhIw/) |
+| [S181: 10 small UX rules](S181.md) | aimn.dev | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhikzjSq4uF/) |
+| [S182: Buzzy + ChatGPT Astra one-shot website claim](S182.md) | webbyvaris | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhXfFxtNnK-/) |
+| [S183: 6 motion UI libraries](S183.md) | shiv.remastered | caption-mapped | 5 | [Source](https://www.instagram.com/reel/DhZ_8zNGNum/) |
+| [S184: Mobile lane: Sleek, Expo Skills, Mobile MCP](S184.md) | thebotfather.ai | caption-mapped | 3 | [Source](https://www.instagram.com/reel/DhSh9b2DHWy/) |
+| [S185: 9 web app patterns](S185.md) | uirazzak | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhUaxb0vTyw/) |
+| [S186: Unslop stack: 7 free skills](S186.md) | shwetacreates | caption-mapped | 7 | [Source](https://www.instagram.com/reel/DgzvNDeG7qa/) |
+| [S187: 7 footers that do not feel like AI slop](S187.md) | kopp | caption-mapped | 1 | [Source](https://www.instagram.com/reel/DhYwmYmClgx/) |
+| [S188: 42 UI micro-interactions](S188.md) | mdabdurrouf1996 | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhfXTfvhJf_/) |
+| [S189: 16 loaders](S189.md) | uiximran | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhcFn48gVcJ/) |
+| [S190: 36 number effects](S190.md) | builtbyzeroth | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhcSMF-xDhd/) |
+| [S191: 5 UX laws](S191.md) | vamshi.work | frame-mapped | 6 | [Source](https://www.instagram.com/p/DhSr2tcH96n/) |

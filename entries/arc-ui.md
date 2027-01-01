@@ -6,8 +6,8 @@ summary: "React component registry and blocks with agent-facing docs and MCP."
 tags: ["resources", "react", "components", "animation", "ai", "design-systems"]
 aliases: ["uiarc.dev", "Arc UI React"]
 status: "researched"
-source_ids: ["S129"]
-updated: "2026-12-25"
+source_ids: ["S129", "S180"]
+updated: "2027-01-01"
 ---
 
 # Arc UI (uiarc.dev)
@@ -39,3 +39,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S129](../sources/S129.md). No complete audiovisual review or runtime test was performed.
+
+## S180 provenance
+
+Named UIARC in [S180](../sources/S180.md); duplicate of this entry, provenance only. Existing know-it-exists verdict stands.

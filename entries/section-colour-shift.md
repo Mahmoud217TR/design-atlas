@@ -6,7 +6,7 @@ summary: "Page background colour transitions as each section enters the viewport
 tags: ["animation", "scroll", "color", "layout"]
 aliases: ["colour shift", "color shift", "background shift sections"]
 status: "mapped"
-source_ids: ["S169"]
+source_ids: ["S169", "S176"]
 updated: "2027-01-01"
 ---
 
@@ -31,3 +31,7 @@ Reduced motion: instant swap at section boundary or static per-section backgroun
 ## Evidence
 
 [S169](../sources/S169.md). Caption/frame-mapped name and behaviour; no implementation tested.
+
+## S176 provenance
+
+Named "Colour Shift" in [S176](../sources/S176.md); duplicate of this entry, provenance only.

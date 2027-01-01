@@ -6,8 +6,8 @@ summary: "Animated React and React Native components with MIT core and optional 
 tags: ["resources", "components", "animation", "react", "build"]
 aliases: ["beUI"]
 status: "researched"
-source_ids: ["S113", "S129", "S160"]
-updated: "2026-12-25"
+source_ids: ["S113", "S129", "S160", "S180"]
+updated: "2027-01-01"
 ---
 
 # beUI
@@ -47,3 +47,7 @@ Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.
 Caption lists this among seven "UI motion libraries" (OrbUI, beUI, Bencho, Transitions.dev, HorizonX, Motion Brew, Tactile UI). Everyday React/RN product controls with translatable labels; contrast [OrbUI](orbui.md) (AI/voice presence), [Motion Brew](motion-brew.md) (product cards) and [Tactile UI](tactile-ui.md) (hardware-skeuomorphic, Vue-capable). Provenance only; links were comment-gated ("MOTION") and not requested.
 
 Evidence: [S160](../sources/S160.md).
+
+## S180 provenance
+
+Named among 18 anti-slop libraries in [S180](../sources/S180.md); duplicate listing, provenance only. Caption "most open source" is a creator claim; links comment-gated ("LINKS"), not requested.

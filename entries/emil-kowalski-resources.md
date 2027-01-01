@@ -6,8 +6,8 @@ summary: "MIT agent skills encoding Emil Kowalski's animation and interface-craf
 tags: ["resources", "ai", "animation", "interaction-design", "design-tools"]
 aliases: ["emilkowalski/skills", "emil-design-eng", "improve-animations"]
 status: "researched"
-source_ids: ["S009", "S025", "S028", "S167"]
-updated: "2026-12-29"
+source_ids: ["S009", "S025", "S028", "S167", "S179"]
+updated: "2027-01-01"
 ---
 
 # Emil Kowalski design engineering skills
@@ -27,3 +27,7 @@ Earlier sources named Emil Kowalski material without resolving it; slide 3 of [S
 ## Evidence
 
 [S009](../sources/S009.md), [S025](../sources/S025.md), [S028](../sources/S028.md), [S167](../sources/S167.md). No installation or runtime test was performed.
+
+## S179 provenance
+
+Named among five animation skills in [S179](../sources/S179.md); duplicate listing, provenance only.

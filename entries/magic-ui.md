@@ -6,8 +6,8 @@ summary: "Animated React components and effects intended to complement shadcn/ui
 tags: ["resources", "components", "react", "animation", "shadcn"]
 aliases: ["magicui.design"]
 status: "researched"
-source_ids: ["S038", "S115", "S117", "S139"]
-updated: "2026-12-25"
+source_ids: ["S038", "S115", "S117", "S139", "S183"]
+updated: "2027-01-01"
 ---
 
 # Magic UI
@@ -35,3 +35,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 [S038](../sources/S038.md), [S115](../sources/S115.md), [S117](../sources/S117.md). Read each source for its inspection limits.
 
 Also named in the caption list of [S139](../sources/S139.md); provenance only.
+
+## S183 provenance
+
+Named among six motion UI libraries in [S183](../sources/S183.md) (caption counts, e.g. component totals, are creator claims, not re-verified); duplicate listing, provenance only. The 6th library is comment-gated ("UI") and unnamed.

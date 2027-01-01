@@ -6,8 +6,8 @@ summary: "Roll digit columns to a new numeric value."
 tags: ["animation", "microinteraction", "css", "numbers"]
 aliases: ["odometer", "rolling counter", "animated digits"]
 status: "mapped"
-source_ids: ["S003", "S026", "S103", "S111", "S165"]
-updated: "2026-12-29"
+source_ids: ["S003", "S026", "S103", "S111", "S165", "S190"]
+updated: "2027-01-01"
 ---
 
 # Rolling number display
@@ -49,3 +49,9 @@ Evidence: [S111](../sources/S111.md). Caption or sampled-frame evidence does not
 ## Further source context
 
 [S165](../sources/S165.md) frame-shows an odometer-style number rolling as a slider changes — value tied to a continuous control, so digit columns must track interruption/reversal cleanly. Arabic-Indic digits (٠١٢٣) need their own column glyphs and tabular widths; do not assume Latin digit metrics.
+
+## 36 number effects (S190)
+
+Frame-mapped from @builtbyzeroth ([S190](../sources/S190.md)): 24 of 36 labels legible — Odometer, Flip Card, Slot Machine, Digit Roll, Push Up, Pop, Retype, Stagger, Countdown, Progress, Ring, Gauge, Delta Badge, Bar Labels, Sparkline, Big Count, Badge, Rating, Dice, Abacus, Calendar, Elevator, Dial, Ruler; "Count Up" position unverified, remaining labels illegible. The 8 promised libraries were not shown and are comment-gated ("NUMBER"), not requested.
+
+Judgement: odometer/digit-roll/count-up suit KPI changes; slot-machine/dice suit playful contexts only and must never obscure the true value; gauge/ring/sparkline are data-viz, see [Apache ECharts](apache-echarts.md) before hand-rolling. Arabic-Indic digits need tabular figures and correct direction; keep the final value as accessible text.

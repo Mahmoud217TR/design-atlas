@@ -6,7 +6,7 @@ summary: "A solid colour panel sweeps up to cover the screen and reveals the new
 tags: ["animation", "transition", "navigation"]
 aliases: ["curtain transition", "colour sweep page"]
 status: "mapped"
-source_ids: ["S168"]
+source_ids: ["S168", "S178"]
 updated: "2027-01-01"
 ---
 
@@ -31,3 +31,7 @@ Reduced motion: fade or cut. The panel is decorative: aria-hidden, pointer-event
 ## Evidence
 
 [S168](../sources/S168.md). Caption/frame-mapped name and behaviour; no implementation tested.
+
+## S178 variants
+
+"Curved Wipe", "Label Curtain" and "Soft Wipe" in [S178](../sources/S178.md) are curtain-family variants (curved/soft edge, page-name label on the curtain); provenance and variant notes only.
