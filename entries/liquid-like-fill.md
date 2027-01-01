@@ -6,8 +6,8 @@ summary: "Fill a favorite icon with a settling liquid effect."
 tags: ["animation", "microinteraction"]
 aliases: []
 status: "mapped"
-source_ids: ["S001"]
-updated: "2026-12-20"
+source_ids: ["S001", "S172"]
+updated: "2027-01-01"
 ---
 
 # Liquid like feedback
@@ -23,3 +23,7 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Evidence and next research
 
 [S001](../sources/S001.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+## Liquid heart (S172)
+
+@aimn.dev's "liquid heart" ([S172](../sources/S172.md)): a heart fills with liquid on like — the same fill behaviour as this entry applied to a heart glyph. Variant/provenance; keep the unfilled state legible and announce pressed state, not just fill level.

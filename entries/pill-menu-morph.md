@@ -6,8 +6,8 @@ summary: "Transform compact pill navigation into a menu."
 tags: ["animation", "navigation", "menus"]
 aliases: ["button to panel"]
 status: "mapped"
-source_ids: ["S018", "S096", "S109", "S164"]
-updated: "2026-12-25"
+source_ids: ["S018", "S096", "S109", "S164", "S172"]
+updated: "2027-01-01"
 ---
 
 # Pill-to-menu morph
@@ -43,3 +43,7 @@ Evidence: [S109](../sources/S109.md). Caption or sampled-frame evidence does not
 Caption lists three morph placements in this family: top morphing navigation (stays at top, grows into the menu with a little bounce), bottom morphing navigation (bar at the bottom grows up into the menu), and minimal top morph (small pill stretches into the menu). Same enclosing-surface transformation, different anchor — variants, not new patterns. Caption-level only; links comment-gated ("NAV"), not requested. Bottom-anchored morphs suit mobile-first marketing pages but must not fight OS gesture areas or sticky CTAs. RTL: pill anchor and growth direction mirror with inline direction.
 
 Evidence: [S164](../sources/S164.md).
+
+## Menu from the button (S172)
+
+@aimn.dev's "menu from the button" ([S172](../sources/S172.md)): the menu grows out of its trigger button rather than appearing beside it — origin-anchored variant of this morph. Transform-origin at the button, content fades in after the surface mostly arrives; closing reverses into the button. RTL: origin follows the button's real position; panel alignment logical.

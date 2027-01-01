@@ -6,8 +6,8 @@ summary: "Stretch a moving switch thumb, then restore its shape."
 tags: ["animation", "microinteraction"]
 aliases: []
 status: "mapped"
-source_ids: ["S001", "S165"]
-updated: "2026-12-29"
+source_ids: ["S001", "S165", "S172"]
+updated: "2027-01-01"
 ---
 
 # Squashing toggle
@@ -31,3 +31,7 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Further source context
 
 [S165](../sources/S165.md) frame-shows the same squash-and-stretch on a toggle knob flipping on, as one of ten high-craft transitions. Provenance/variant only; no new mechanics verified.
+
+## Toggle squash (S172)
+
+@aimn.dev lists "toggle squash" among named animations ([S172](../sources/S172.md)); same behaviour as this entry (and S165 squash-and-stretch). Provenance only.

@@ -6,8 +6,8 @@ summary: "Reveal loaded content through the loading shimmer."
 tags: ["animation", "microinteraction", "loading"]
 aliases: []
 status: "mapped"
-source_ids: ["S001"]
-updated: "2026-12-20"
+source_ids: ["S001", "S172"]
+updated: "2027-01-01"
 ---
 
 # Skeleton-to-content handoff
@@ -27,3 +27,7 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Related
 
 [Geometry-matched skeleton](geometry-matched-skeleton.md).
+
+## Skeleton handoff named (S172)
+
+@aimn.dev's "skeleton handoff" ([S172](../sources/S172.md)) names this exact pattern for prompting. Provenance only.

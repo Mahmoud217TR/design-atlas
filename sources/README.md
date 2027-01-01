@@ -171,3 +171,11 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S165: 10 high-craft transitions](S165.md) | charles.unemployed | frame-mapped | 11 | [Source](https://www.instagram.com/reel/Dhga_iNRW4_/) |
 | [S166: 20 ways to unslop AI designs](S166.md) | charles.unemployed | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DfcnAJFhAa1/) |
 | [S167: Selected Design skills Part 2](S167.md) | dailywebdesign | frame-mapped + researched | 11 | [Source](https://www.instagram.com/p/DhdkBm3DZK7/) |
+| [S168: Ten transitions to ask for by name](S168.md) | buildwithkiran.ai | caption-mapped | 10 | [Source](https://www.instagram.com/reel/Dhhz6jZvf8M/) |
+| [S169: Ten website effects worth knowing by name](S169.md) | buildwithkiran.ai | caption-mapped | 10 | [Source](https://www.instagram.com/reel/Dhm9gs8htwa/) |
+| [S170: Anti-generic stack: Unslop, UI UX Pro Max, React Bits](S170.md) | cindiezhu | frame-mapped + researched | 3 | [Source](https://www.instagram.com/reel/Dhc4RshxmV8/) |
+| [S171: Performance-fix prompt](S171.md) | ud.builds | frame-mapped | 1 | [Source](https://www.instagram.com/reel/Dhki4cetslJ/) |
+| [S172: 10 animations AI won't add unless you name them](S172.md) | aimn.dev | frame-mapped | 10 | [Source](https://www.instagram.com/reel/DhYWBX1KBbQ/) |
+| [S173: Nine GetLayers section effects by name](S173.md) | thedzianis | caption-mapped | 9 | [Source](https://www.instagram.com/reel/Dhnue6dMFlP/) |
+| [S174: 20 things tell Claude to add](S174.md) | yatesvids | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DcCoWjpzkWC/) |
+| [S175: 17 anti-vibe-coded rules](S175.md) | aimn.dev | frame-mapped | 1 | [Source](https://www.instagram.com/reel/Dhbh8Hxh8hk/) |

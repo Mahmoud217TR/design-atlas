@@ -6,8 +6,8 @@ summary: "Tilt a dragged item according to movement speed."
 tags: ["animation", "microinteraction"]
 aliases: []
 status: "mapped"
-source_ids: ["S001"]
-updated: "2026-12-20"
+source_ids: ["S001", "S172"]
+updated: "2027-01-01"
 ---
 
 # Velocity-based drag tilt
@@ -23,3 +23,7 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Evidence and next research
 
 [S001](../sources/S001.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+
+## Drag tilt (S172)
+
+@aimn.dev's "drag tilt" ([S172](../sources/S172.md)) is this velocity-based tilt named for prompting. Provenance only; see also [Pointer tilt card](tilt-card-pointer.md) for hover lean, a different behaviour.

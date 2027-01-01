@@ -2,28 +2,30 @@
 id: "ui-ux-pro-max"
 title: "UI UX Pro Max"
 kind: "reference"
-summary: "Named design skill in an on-screen resource list."
-tags: ["resources"]
-aliases: []
-status: "partial"
-source_ids: ["S028"]
-updated: "2026-12-20"
+summary: "MIT agent skill generating design systems from searchable style/palette/type catalogues, with documented RTL tagging."
+tags: ["resources", "ai", "design-tools", "design-systems", "workflow"]
+aliases: ["ui-ux-pro-max", "nextlevelbuilder/ui-ux-pro-max-skill"]
+status: "researched"
+source_ids: ["S028", "S170"]
+updated: "2027-01-01"
 ---
 
 # UI UX Pro Max
 
-## What it does
+## Identity and verified scope
 
-Identity was visible in a source caption or on-screen list. Before using it, resolve the official project, intended use, supported stack, license and current documentation. No installation or evaluation has been performed.
+Previously a partial name-only record from [S028](../sources/S028.md); named again in [S170](../sources/S170.md) (caption: 50 styles, fonts/colours, eight screen sizes). Identity resolved at primary source 2027-01-01: **nextlevelbuilder/ui-ux-pro-max-skill** on GitHub, MIT, ~177k stars (date-stamp; churns), actively maintained, free Basic tier with a paid Premium (uupm.cc; price not verified on primary pages here). It is an agent skill: a SKILL.md plus CSV design catalogues and a Python (stdlib-only, no network) BM25 search that generates a design system — pattern, style, palette, typography, effects, anti-patterns, pre-delivery checklist — before code. Primary README counts: 80 searchable styles (51 active), 194 industry reasoning rules/palettes, 74 font pairings, 34 landing patterns, 25 chart types, 141 UX guidelines, 23 stacks including Vue, Nuxt and Laravel. Install via Claude marketplace plugin, `ui-ux-pro-max-cli` (`uipro init`), or gh skill; Python 3 required. Caption numbers (50 styles / 8 sizes) are stale or creator-rounded against the README.
 
-## Apply it
+Notably, the README documents explicit RTL support: every style/product row carries an `rtl_level`, search accepts `--rtl` filters, previews can render `--lang ar --direction rtl`. That is a claim to smoke-test with real Arabic output, not proof — font pairings in particular must be checked for Arabic coverage, since most pairing catalogues are Latin-first.
 
-Use as a research lead when the task needs this resource category; resolve its official identity before recommending it. This record catalogs a reference rather than teaching an interaction.
+## Benefit analysis
 
-## Constraints
+- **What it adds:** A searchable design-system *generator* at brief time. Against [Frontend Design](frontend-design.md) (direction-setting judgement, no database), [Impeccable](impeccable.md) (detector/referee after build) and [Unslop](unslop.md) (corrective audit), this is the lookup step before any of them: concrete palette/type/pattern candidates per industry instead of model recall. The RTL tagging, if it holds up, is something none of the other three document.
+- **Benefit:** For client work across industries (QIT-style variety) it can shortlist a defensible system fast, in Vue/Laravel stacks, free and MIT. Dark+gold work still needs constraining — generated systems default to industry clichés unless the brief pins brand tokens.
+- **Costs/risks:** BM25 keyword ranking is not taste; output needs the same review as any generated design, and popular-skill output risks a new house style (everyone's spa gets the same palette). Large skill triggers broadly and costs context. Premium upsell; Arabic font/RTL quality unverified by us. No install or runtime test performed.
+- **Verdict:** reach for it as a brief-time lookup, paired with Frontend Design for direction and Unslop/Impeccable after — not as an autonomous designer. Smoke-test `--rtl=full` with an Arabic brief before trusting it on Arabic client work.
+- **Evidence:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill (checked 2027-01-01).
 
-Source popularity, star counts and marketing claims were not verified. Similar names can identify unrelated projects; do not invent a repository URL.
+## Evidence
 
-## Evidence and next research
-
-[S028](../sources/S028.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+[S028](../sources/S028.md), [S170](../sources/S170.md). Guide/start prompt comment-gated ("slop"), not requested.

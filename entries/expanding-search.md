@@ -6,8 +6,8 @@ summary: "Unfold a search icon into an editable field."
 tags: ["animation", "microinteraction", "search"]
 aliases: []
 status: "mapped"
-source_ids: ["S001", "S165"]
-updated: "2026-12-29"
+source_ids: ["S001", "S165", "S172"]
+updated: "2027-01-01"
 ---
 
 # Expanding search field
@@ -31,3 +31,7 @@ Suggested implementation approach: specify the resting, active, interrupted and 
 ## Further source context
 
 [S165](../sources/S165.md) frame-shows the magnifier icon itself expanding into the full search bar (icon-to-search-bar variant). RTL: expansion origin mirrors to inline-start; keep the icon anchored at the reading-start edge and move focus into the field once editable.
+
+## Search unroll (S172)
+
+@aimn.dev's "search unroll" ([S172](../sources/S172.md)): the search field unrolls/expands from its icon — variant of this entry and S165 icon-to-search-bar. Expansion origin at inline-start; mirror in RTL. Focus lands in the input on open, Esc collapses and returns focus to the trigger.

@@ -6,8 +6,8 @@ summary: "Reserve the shape of incoming results while loading."
 tags: ["search", "ux", "loading", "layout"]
 aliases: []
 status: "mapped"
-source_ids: ["S027", "S119"]
-updated: "2026-12-22"
+source_ids: ["S027", "S119", "S168"]
+updated: "2027-01-01"
 ---
 
 # Geometry-matched skeleton
@@ -33,3 +33,7 @@ Suggested application: adapt this concept to the actual task and content, then c
 The new source pairs a skeleton with reserved aspect ratio so loaded media does not move nearby content. This reinforces geometry reservation rather than requiring shimmer or a particular animation.
 
 Evidence: [S119](../sources/S119.md).
+
+## Grey shapes (S168)
+
+@buildwithkiran.ai names skeleton placeholders "grey shapes" that hold space until load ([S168](../sources/S168.md)). Provenance; geometry-matching remains the quality bar — grey boxes that don't match final layout cause the jump they exist to prevent.

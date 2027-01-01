@@ -166,3 +166,13 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 ## December 29 batch-5 intake
 
 - [S167](sources/S167.md): nine selected design skills frame-mapped and researched at primary sources (six new entries, three partial→researched upgrades, two enrichments); none installed or runtime-tested. Caption PROMPTS guide gated, not requested. Diagram Design 44/45 resolved as stale (live 54, 2026-12-29, churns fast); MiniMax "36 effects" count internally inconsistent (36/37/38); Frontend Slides PPTX is import, not export as slide claimed. Arabic/RTL undocumented or untested across all nine — Diagram Design needs an Arabic smoke test before Arabic client use. Refactoring UI Syria payment via Link by Stripe unverified; Craftwork Lifetime price not on current pricing page; Emil course prices not on primary pages.
+
+## January 1 batch-6 intake
+
+- [S168](sources/S168.md)/[S169](sources/S169.md): caption-mapped named transitions/effects (16 new patterns, 4 provenance); no durations/curves/code, implementations untested.
+- [S170](sources/S170.md): UI UX Pro Max identity resolved (nextlevelbuilder/ui-ux-pro-max-skill, MIT, researched; reach as brief-time lookup); caption counts stale; Premium price and Arabic/RTL output unverified — smoke-test `--rtl=full` before Arabic client use. Guide comment-gated ("slop"), not requested.
+- [S171](sources/S171.md): performance-fix prompt frame-mapped and judged; efficacy untested, verify numbers independently.
+- [S172](sources/S172.md): item 6 name clipped ("Button to progre…") — entry partial; skill comment-gated ("ANIMATE"), unnamed, not requested.
+- [S173](sources/S173.md): nine GetLayers section effects caption-mapped; links comment-gated ("SITES"), free/premium tier per effect unverified.
+- [S174](sources/S174.md): checklist items 19–20 clipped/unverified, not guessed.
+- [S175](sources/S175.md): 17 rules mapped onto unslop; coloured-shadows rule conflicts with two-layer-shadow black-shadow rule — attributed disagreement recorded. Resources comment-gated ("DESIGN"), not requested.

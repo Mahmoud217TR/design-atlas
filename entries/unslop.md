@@ -6,8 +6,8 @@ summary: "Named repository for AI-interface design review, plus a frame-mapped 2
 tags: ["resources", "critique", "ai-design"]
 aliases: ["heydamir/unslop"]
 status: "mapped"
-source_ids: ["S110", "S149", "S166"]
-updated: "2026-12-29"
+source_ids: ["S110", "S149", "S166", "S170", "S175"]
+updated: "2027-01-01"
 ---
 
 # Unslop
@@ -52,3 +52,31 @@ Frame-mapped from @charles.unemployed, "20 Ways to Unslop AI Designs" ([S166](..
 20. Animate useful feedback — see [Response feedback](response-feedback.md); decoration-only motion is the slop this rule targets.
 
 Rules 14, 17 and 18 are the most mechanically checkable additions (concentric radius formula, optical alignment, tabular figures); the rest are judgement heuristics — apply as review prompts, not universal law, and never as AI-authorship detection.
+
+## S170 provenance
+
+@cindiezhu's anti-generic stack ([S170](../sources/S170.md)) starts with Unslop (slop score, fix giveaways, leave good parts alone — creator claim), then [UI UX Pro Max](ui-ux-pro-max.md), then React Bits effects. Guide comment-gated ("slop"), not requested; which Unslop identity she means is not shown on screen.
+
+## 17 anti-vibe-coded rules (S175)
+
+Frame-mapped from @aimn.dev, "Hey Claude, don't let it look vibe coded" ([S175](../sources/S175.md)); skills/resources comment-gated ("DESIGN"), none named. Sibling checklist to the S166 twenty rules above — overlaps noted, additions are the value:
+
+1. Line everything up — alignment discipline; cf. S166.17 align by eye (optical) — the pair means grid first, optical correction second. See [Optical alignment](optical-alignment.md).
+2. Title and preview — every page/share gets a real title and social preview image. Addition.
+3. Smooth, or none — motion either polished or absent; half-eased animation reads cheaper than none. Cf. S166.20 animate useful feedback.
+4. One kind of grey — a single neutral ramp, not mixed warm/cool greys. Addition; cf. [Base and accent palette](base-and-accent-palette.md).
+5. Button on one line — labels never wrap inside buttons; size for the longest label (Arabic labels included). Addition.
+6. Soft gradients — low-contrast, few-stop gradients; cf. S166.13 remove embellishments.
+7. Slash the zeros — slashed zero (0̸) in mono/code contexts to distinguish O/0. Addition; check the Arabic/mono font actually has the glyph, and never in Arabic-Indic numerals.
+8. Fade it together — elements enter as a composed group, not piecemeal pops; cf. staggered reveal used sparingly.
+9. Readable text — size/contrast floor; cf. S166.15, [Text contrast](text-contrast.md).
+10. Use my colours — brand palette over model defaults; cf. S166.11 accent colour.
+11. Keep the outline — visible focus outlines preserved, not removed for looks. Addition, accessibility-critical.
+12. No side scroll — no horizontal overflow; test 320px and RTL mirroring, a common overflow source.
+13. No thin small text — light weights at small sizes are illegible, doubly for Arabic; cf. rule 9.
+14. Say what's wrong — error messages state the actual problem; cf. S166 form rules and [Website additions checklist](website-additions-checklist.md) item 16.
+15. No jumping page — reserve space (images, fonts, skeletons); cf. S166.19 loading states, [Geometry-matched skeleton](geometry-matched-skeleton.md).
+16. Coloured shadows — **conflicts** with [Two-layer shadow](two-layer-shadow.md)'s S145 rule (black at low opacity, never grey, because grey goes dirty on colour). Honest resolution: the two rules target different failures — S145 warns against grey/dirty halos; S175 presumably wants shadows tinted toward the surface/brand hue instead of flat black. A low-opacity shadow tinted with the background's hue can satisfy both; saturated coloured shadows on dark+gold would violate S145's intent. Treat as attributed disagreement, decide per surface, don't apply both blindly.
+17. Hang the quotes — hanging punctuation: opening quotes hang outside the text block so the text edge stays straight. Addition; Arabic punctuation/quotation marks differ — apply only where the script's convention supports it.
+
+Net additions over S166: title/preview, one grey ramp, one-line buttons, slashed zeros, keep the outline, no side scroll, no jumping page, hanging quotes. Same caveat as S166: review heuristics, not universal law or AI-authorship detection.

@@ -6,8 +6,8 @@ summary: "Present repeating content in moving rows."
 tags: ["animation", "layout", "marquee"]
 aliases: []
 status: "partial"
-source_ids: ["S082"]
-updated: "2026-12-20"
+source_ids: ["S082", "S169", "S173"]
+updated: "2027-01-01"
 ---
 
 # Marquee rows
@@ -23,3 +23,7 @@ This is an interpretation of a named thumbnail, not a recovered implementation. 
 ## Evidence
 
 [S082](../sources/S082.md). Read those records for inspection scope.
+
+## Marquee and curved marquee (S169, S173)
+
+@buildwithkiran.ai names the plain marquee ([S169](../sources/S169.md)); GetLayers' sections library adds a **curved marquee** ([S173](../sources/S173.md)) — the row follows an arc/path (SVG textPath or per-item rotation along a curve). Curved variant: keep text baseline legible, pause on hover/focus, duplicate content aria-hidden, and freeze under reduced motion. Arabic text on a curve: shaping along textPath can break joining in some renderers — test with real Arabic, or curve Latin display words only. Direction: travel direction should follow reading direction and mirror in RTL.

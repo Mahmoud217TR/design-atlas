@@ -6,8 +6,8 @@ summary: "Customizable animated React components and backgrounds with source var
 tags: ["resources", "react", "components", "animation"]
 aliases: []
 status: "researched"
-source_ids: ["S038", "S117", "S137", "S141", "S148"]
-updated: "2026-12-22"
+source_ids: ["S038", "S117", "S137", "S141", "S148", "S170"]
+updated: "2027-01-01"
 ---
 
 # React Bits
@@ -25,3 +25,7 @@ Research scope is published identity and purpose, checked 2026-12-22. Earlier so
 [S038](../sources/S038.md), [S117](../sources/S117.md). Read each source for its inspection limits.
 
 Also named in [S137](../sources/S137.md) (frame-confirmed with domain) and [S141](../sources/S141.md) (caption list); provenance only, no new verified scope.
+
+## S170 provenance
+
+@cindiezhu's stack ([S170](../sources/S170.md)) finishes with free GitHub effects — tilting cards and 3D moving backgrounds — frame shows the react-bits repo (owner cropped). Provenance; verdict unchanged. Guide comment-gated, not requested.

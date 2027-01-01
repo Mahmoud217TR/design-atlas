@@ -6,8 +6,8 @@ summary: "Cinematic templates, sections, 3D scenes, backgrounds and gradients as
 tags: ["resources", "3d", "animation", "ai", "design-tools"]
 aliases: []
 status: "researched"
-source_ids: ["S018", "S128", "S133", "S155", "S156"]
-updated: "2026-12-25"
+source_ids: ["S018", "S128", "S133", "S155", "S156", "S173"]
+updated: "2027-01-01"
 ---
 
 # GetLayers
@@ -60,3 +60,7 @@ Licence/IP: terms grant a non-exclusive worldwide licence, free and premium alik
 Carousel "Viral Website Prompts Part 31" frame-maps five layers with advertised prompt lengths: [KELDER](kelder-fintech-reference.md) (+6,281 lines), [ALTITUDE](altitude-cabin-reference.md) (+792), [SEED](seed-meadow-reference.md) (+2,301), [NORTHWALL](northwall-architecture-reference.md) (+1,160), [STRIDE](stride-finance-reference.md) (+1,227), each at getlayers.ai/layer/<name>. Prompts begin by instructing the model to reproduce the project exactly as one HTML file; slide 7 frames the workflow Copy/Rebuild/Remix/Ship. Prompt contents were comment-gated ("BUILD") and were not requested or copied; line counts are the creator's. Motion shown is recorded scroll, not live sites.
 
 Evidence: [S155](../sources/S155.md), [S156](../sources/S156.md). Yearly prices and per-template asset licences remain unverified.
+
+## December 31 sections effects (S173)
+
+@thedzianis lists nine named effects from the GetLayers sections library ([S173](../sources/S173.md)): rope physics, brush-stroke wipe, torn-paper transition, magnifier lens, instanced meshes, spring accordion, curved marquee, pendulum physics, cursor steering. Catalogued as patterns: [Rope and pendulum physics](rope-pendulum-physics.md), [Brush-stroke wipe](brush-stroke-wipe.md), [Torn-paper transition](torn-paper-transition.md), [Magnifier lens](magnifier-lens.md), [Instanced mesh field](instanced-mesh-field.md), [Spring accordion](spring-accordion.md), [Cursor steering](cursor-steering.md), curved variant on [Marquee rows](marquee-rows.md). Section links comment-gated ("SITES"), not requested; whether each effect is free or premium tier unverified. Verdict unchanged: reach free shelf, know paid.

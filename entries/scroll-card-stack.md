@@ -6,8 +6,8 @@ summary: "Present successive cards as a progressively overlapping vertical stack
 tags: ["animation", "scroll", "cards", "layout"]
 aliases: ["stacking cards", "sticky card stack"]
 status: "mapped"
-source_ids: ["S107", "S130"]
-updated: "2026-12-24"
+source_ids: ["S107", "S130", "S169"]
+updated: "2027-01-01"
 ---
 
 # Scroll-built card stack
@@ -35,3 +35,7 @@ The adaptation guidance is a proposed handoff, not recovered source code. No wor
 OH Architecture illustrates applying the overlapping scroll-built stack to successive service rows. This preserves the existing effect family rather than adding a second stack pattern.
 
 Evidence: [S130](../sources/S130.md). No new runtime verification is claimed.
+
+## Sticky stack (S169)
+
+@buildwithkiran.ai's "sticky stack" — cards pile up as you scroll ([S169](../sources/S169.md)) — is this pattern named for prompting. Provenance only.

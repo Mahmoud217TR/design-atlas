@@ -6,8 +6,8 @@ summary: "Keep current location clear with a selected-item treatment and optiona
 tags: ["animation", "microinteraction", "navigation", "tabs", "sidebar", "visual-style"]
 aliases: ["gliding active indicator", "liquid tabs", "sliding pill", "floating notch", "edge bar"]
 status: "mapped"
-source_ids: ["S001", "S002", "S085", "S089", "S092", "S095", "S099", "S108"]
-updated: "2026-12-22"
+source_ids: ["S001", "S002", "S085", "S089", "S092", "S095", "S099", "S108", "S168", "S172"]
+updated: "2027-01-01"
 ---
 
 # Active navigation indicator
@@ -37,3 +37,7 @@ Evidence: [S085](../sources/S085.md), [S089](../sources/S089.md), [S092](../sour
 Pagination pills, tracks and selected segments are further current-location treatments. Selection remains understandable without decorative movement.
 
 Evidence: [S108](../sources/S108.md). Caption or sampled-frame evidence does not establish a working implementation.
+
+## Tab glide / gliding tab (S168, S172)
+
+Two creators name the same behaviour in plain words: "tab glide" (@buildwithkiran.ai, [S168](../sources/S168.md)) and "gliding tab" (@aimn.dev, [S172](../sources/S172.md)) — the highlight slides to the picked tab. Provenance for this entry; the ask-by-name phrasing is the useful addition for prompting agents. RTL: indicator travels along inline axis; measure real tab rects rather than assuming order.
