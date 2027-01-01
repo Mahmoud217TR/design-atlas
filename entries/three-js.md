@@ -6,8 +6,8 @@ summary: "Named 3D tool in the observed resource list."
 tags: ["resources", "3d"]
 aliases: []
 status: "partial"
-source_ids: ["S038", "S139"]
-updated: "2026-12-20"
+source_ids: ["S038", "S139", "S167"]
+updated: "2026-12-29"
 ---
 
 # Three.js
@@ -29,3 +29,9 @@ Source popularity, star counts and marketing claims were not verified. Similar n
 [S038](../sources/S038.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
 
 Also named in the caption list of [S139](../sources/S139.md); provenance only.
+
+## December 29 provenance (S167)
+
+Slide 7's [MengTo build-threejs-scroll-worlds skill](mengto-skills.md) builds on Three.js; that skill is researched there. This entry remains a partial identity record for the library itself — no Three.js evaluation performed.
+
+Evidence: [S167](../sources/S167.md).

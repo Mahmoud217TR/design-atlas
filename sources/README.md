@@ -170,3 +170,4 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S164: Ten navigation patterns](S164.md) | kopp | caption-mapped | 8 | [Source](https://www.instagram.com/reel/DgbTe9aIbU8/) |
 | [S165: 10 high-craft transitions](S165.md) | charles.unemployed | frame-mapped | 11 | [Source](https://www.instagram.com/reel/Dhga_iNRW4_/) |
 | [S166: 20 ways to unslop AI designs](S166.md) | charles.unemployed | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DfcnAJFhAa1/) |
+| [S167: Selected Design skills Part 2](S167.md) | dailywebdesign | frame-mapped + researched | 11 | [Source](https://www.instagram.com/p/DhdkBm3DZK7/) |

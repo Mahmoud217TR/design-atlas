@@ -2,32 +2,26 @@
 id: "gsap"
 title: "GSAP"
 kind: "reference"
-summary: "Named animation tool in the observed resource list."
-tags: ["resources", "animation"]
-aliases: []
-status: "partial"
-source_ids: ["S038", "S110", "S139", "S148", "S159"]
-updated: "2026-12-25"
+summary: "Scroll and timeline animation library; official skills cover ScrollTrigger pin/scrub and framework cleanup."
+tags: ["resources", "animation", "scroll", "ai"]
+aliases: ["greensock/gsap-skills", "ScrollTrigger"]
+status: "researched"
+source_ids: ["S038", "S110", "S139", "S148", "S159", "S167"]
+updated: "2026-12-29"
 ---
-
 # GSAP
 
-## What it does
+## Purpose and verified scope
 
-Identity was visible in a source caption or on-screen list. Before using it, resolve the official project, intended use, supported stack, license and current documentation. No installation or evaluation has been performed.
+Slide 4 of [S167](../sources/S167.md) presented "GSAP ScrollTrigger" via gsap.com/scroll. Checked 2026-12-29: that URL is an official marketing landing page, not a skill or guide; canonical references are the ScrollTrigger docs and official `greensock/gsap-skills` (8 MIT skills including `gsap-scrolltrigger` cleanup and `gsap-frameworks` Vue lifecycle; 20,661 stars, pushed 2026-07-29). GSAP is 100% free including all former Club plugins since 3.13 (2025-04-29, Webflow), commercial use included, under a proprietary Standard no-charge license — not MIT; the only prohibition is a competing no-code visual animation builder. Library 33,343 stars, version 3.15.1 (2026-11-04).
 
-## Apply it
+## Benefit analysis
 
-Use as a research lead when the task needs this resource category; resolve its official identity before recommending it. This record catalogs a reference rather than teaching an interaction.
-
-## Constraints
-
-Source popularity, star counts and marketing claims were not verified. Similar names can identify unrelated projects; do not invent a repository URL.
-
-## Evidence and next research
-
-[S038](../sources/S038.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
-
+- **What it adds:** Scroll implementation mechanics — pin, scrub, timeline cleanup — where [Emil Kowalski skills](emil-kowalski-resources.md) judge motion and [LottieFiles tables](lottie-motion-design-skill.md) supply values. Official Vue lifecycle guidance removes the usual integration guesswork in Laravel+Vue.
+- **Benefit:** The scoped default for scroll storytelling pages; install the skills only on GSAP pages.
+- **Costs/risks:** SplitText character-splitting breaks Arabic letter joining — never char-split Arabic; horizontal scrub needs RTL sign checks. Proprietary license terms still apply despite zero price.
+- **Verdict:** reach for it, scoped — pin/scrub scroll storytelling in Vue/Blade/React.
+- **Evidence:** https://gsap.com/scroll ; https://github.com/greensock/gsap-skills
 
 ## Further source context
 
@@ -42,3 +36,9 @@ Also named in the caption list of [S139](../sources/S139.md); provenance only. F
 Frame inspection shows GSAP presented with ScrollTrigger/ScrollSmoother demos as one of three recommended GitHub repos. Owners were not shown on screen; no new implementation detail established. Provenance only.
 
 Evidence: [S159](../sources/S159.md).
+
+## December 29 provenance (S167)
+
+Slide 4 of the selected-skills carousel; identity and licensing verified above from primary sources.
+
+Evidence: [S167](../sources/S167.md).

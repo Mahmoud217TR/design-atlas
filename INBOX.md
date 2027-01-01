@@ -162,3 +162,7 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 
 - [S165](sources/S165.md): ten transitions frame-mapped (six new entries, four variants/provenance); stagger demo exact example unverified, narration not transcribed, durations/curves not extracted.
 - [S166](sources/S166.md): 20-rule unslop checklist frame-mapped onto the unslop entry; creator's skill comment-gated (not requested), no repo shown, identity with heydamir/unslop unverified; item 14 final letter cropped.
+
+## December 29 batch-5 intake
+
+- [S167](sources/S167.md): nine selected design skills frame-mapped and researched at primary sources (six new entries, three partial→researched upgrades, two enrichments); none installed or runtime-tested. Caption PROMPTS guide gated, not requested. Diagram Design 44/45 resolved as stale (live 54, 2026-12-29, churns fast); MiniMax "36 effects" count internally inconsistent (36/37/38); Frontend Slides PPTX is import, not export as slide claimed. Arabic/RTL undocumented or untested across all nine — Diagram Design needs an Arabic smoke test before Arabic client use. Refactoring UI Syria payment via Link by Stripe unverified; Craftwork Lifetime price not on current pricing page; Emil course prices not on primary pages.

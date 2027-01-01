@@ -1,29 +1,29 @@
 ---
 id: "mengto-skills"
-title: "MengTo Skills"
+title: "MengTo build-threejs-scroll-worlds skill"
 kind: "reference"
-summary: "Named design skills; canonical project unresolved."
-tags: ["resources"]
-aliases: []
-status: "partial"
-source_ids: ["S028"]
-updated: "2026-12-20"
+summary: "Agent skill procedure for one persistent Three.js world traversed by deterministic scroll."
+tags: ["resources", "ai", "3d", "animation", "scroll"]
+aliases: ["MengTo/Skills", "build-threejs-scroll-worlds"]
+status: "researched"
+source_ids: ["S028", "S167"]
+updated: "2026-12-29"
 ---
 
-# MengTo Skills
+# MengTo build-threejs-scroll-worlds skill
 
-## What it does
+## Purpose and verified scope
 
-Identity was visible in a source caption or on-screen list. Before using it, resolve the official project, intended use, supported stack, license and current documentation. No installation or evaluation has been performed.
+Previously a partial name-only record; slide 7 of [S167](../sources/S167.md) resolved it. Checked 2026-12-29: `agent-skills/web-design/build-threejs-scroll-worlds/` in MengTo/Skills, MIT, 14,594 stars, 270 commits, very active single-author 310-skill library. No official installer — copy or reference the folder (`npx skills` form is third-party only). It generates a procedure, not a component: one persistent [Three.js](three-js.md) world with deterministic reversible scroll state, world bible/chapter ledgers, portable `scroll-conductor.js`, measurable budgets, reduced-motion/poster fallbacks and a full QA matrix; the Kage demo is its quality bar.
 
-## Apply it
+## Benefit analysis
 
-Use as a research lead when the task needs this resource category; resolve its official identity before recommending it. This record catalogs a reference rather than teaching an interaction.
+- **What it adds:** Depth and reversibility discipline beyond [Scrolltide](scrolltide.md)'s free skill, and a different weight class from [ShaderGradient](shadergradient.md)'s preset background — a flagship-build method, not a landing-page default.
+- **Benefit:** A credible route to one portfolio-grade scroll world in Vue/Blade with budgets and fallbacks specified up front.
+- **Costs/risks:** Flagship cost (sibling examples run ~20h of agent time); no RTL guidance in SKILL.md — scroll direction and overlay layout need explicit Arabic checks. Single-author churn.
+- **Verdict:** know it exists — reach scoped to a flagship build.
+- **Evidence:** https://github.com/MengTo/Skills
 
-## Constraints
+## Evidence
 
-Source popularity, star counts and marketing claims were not verified. Similar names can identify unrelated projects; do not invent a repository URL.
-
-## Evidence and next research
-
-[S028](../sources/S028.md). Read each source record for inspection scope and missing details. Source-derived concepts are separated from the suggested application above. No working code has been tested.
+[S028](../sources/S028.md), [S167](../sources/S167.md). No installation or runtime test was performed.
