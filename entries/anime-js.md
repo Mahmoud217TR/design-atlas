@@ -6,8 +6,8 @@ summary: "Lightweight framework-agnostic animation engine with modular imports a
 tags: ["resources", "animation", "frontend", "vue", "scroll"]
 aliases: ["animejs.com"]
 status: "researched"
-source_ids: ["S137"]
-updated: "2026-12-25"
+source_ids: ["S137", "S203"]
+updated: "2027-01-01"
 ---
 
 # Anime.js
@@ -29,3 +29,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S137](../sources/S137.md). No installation or runtime test was performed.
+
+## January 1 source variation
+
+[S203](../sources/S203.md) (@saad.b.ai) lists this among 8 links to give Claude before building, with the advice to pick one hero moment and keep the rest calm — provenance only, verdict unchanged. Guide comment-gated ("MOTION"), not requested.

@@ -195,3 +195,23 @@ One canonical record per URL. Coverage describes extraction, not implementation 
 | [S189: 16 loaders](S189.md) | uiximran | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhcFn48gVcJ/) |
 | [S190: 36 number effects](S190.md) | builtbyzeroth | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhcSMF-xDhd/) |
 | [S191: 5 UX laws](S191.md) | vamshi.work | frame-mapped | 6 | [Source](https://www.instagram.com/p/DhSr2tcH96n/) |
+| [S192: Emails, covers & systems references](S192.md) | textura.eu | caption-mapped | 4 | [Source](https://www.instagram.com/p/DhgKKMrjuot/) |
+| [S193: 56 micro-animations](S193.md) | fahimfaysal09 | frame-mapped | 1 | [Source](https://www.instagram.com/reel/Dhc4nBUJ1ny/) |
+| [S194: 9 UI/UX priorities for 2027](S194.md) | uiux.subash | caption-mapped | 1 | [Source](https://www.instagram.com/p/Dg957iyPoYt/) |
+| [S195: 36 text effects, 8 libraries](S195.md) | builtbyzeroth | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhpKlItRKtW/) |
+| [S196: Design skills stack (10 tools)](S196.md) | thebotfather.ai | frame-mapped | 11 | [Source](https://www.instagram.com/p/DgHQCYdlBOq/) |
+| [S197: 12 creative web layouts](S197.md) | uirazzak | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhXUqtav5o_/) |
+| [S198: 3 dashboard skills](S198.md) | duncanrogoff | frame-mapped | 0 | [Source](https://www.instagram.com/reel/DhlKBJHjUxU/) |
+| [S199: 42 ways to open a menu](S199.md) | uiximran | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhniJeFAi8K/) |
+| [S200: 8 creative toggle interactions](S200.md) | faros.agency | frame-mapped | 1 | [Source](https://www.instagram.com/reel/Dgf5-HLNLme/) |
+| [S201: AI waiting states](S201.md) | uirazzak | caption-mapped | 1 | [Source](https://www.instagram.com/reel/DhmgZSKv6O3/) |
+| [S202: 3 website inspiration sites](S202.md) | aletmp.design | caption-mapped | 3 | [Source](https://www.instagram.com/reel/DhiIs8yJcTR/) |
+| [S203: 8 links for Claude websites](S203.md) | saad.b.ai | caption-mapped | 8 | [Source](https://www.instagram.com/reel/DhIfwZ1h02o/) |
+| [S204: 36 button effects](S204.md) | fahimfaysal09 | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhfbdOPpnqE/) |
+| [S205: AI thinking loaders](S205.md) | builtbyzeroth | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhR-3qwxFGy/) |
+| [S206: 8 chart/dashboard libraries](S206.md) | om_ux.design | caption-mapped | 9 | [Source](https://www.instagram.com/reel/DhpXcIiN6rp/) |
+| [S207: 3 free UI design tools](S207.md) | aletmp.design | caption-mapped | 3 | [Source](https://www.instagram.com/reel/Dhix5guJQzP/) |
+| [S208: 16 success states](S208.md) | uiximran | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhiTsrAgKUO/) |
+| [S209: Best UI resources carousel](S209.md) | dailywebdesign | frame-mapped | 4 | [Source](https://www.instagram.com/p/Dhpv8ZlJVs5/) |
+| [S210: 3 UI animation resources](S210.md) | aletmp.design | caption-mapped | 3 | [Source](https://www.instagram.com/reel/DhnSNudJ1Qs/) |
+| [S211: 30 micro-interactions](S211.md) | uiximran | frame-mapped | 1 | [Source](https://www.instagram.com/reel/DhZtdYbgEjF/) |

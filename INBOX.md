@@ -194,3 +194,25 @@ S108–S113 are mapped from captions and sampled frames. [S110](sources/S110.md)
 - [S189](sources/S189.md): 16 loaders frame-mapped; two labels cropped/unverified.
 - [S190](sources/S190.md): 24/36 number-effect labels legible, rest illegible; 8 libraries comment-gated ("NUMBER"), not shown, not requested.
 - [S191](sources/S191.md): 5 UX laws frame-mapped to principle entries with wrong/right examples; heuristics, not measured standards.
+
+## January 1 batch-8 intake
+
+- [S192](sources/S192.md): Email Inspire/Coverjunkie know, Design Systems Repo noise (stale 2018–2020), GetLayers provenance; links comment-gated ("REFS"), not requested. Email Inspire price primary-unverified; no Arabic coverage in any of the four.
+- [S193](sources/S193.md)/[S211](sources/S211.md): 56 + 30 micro-interactions frame-mapped onto micro-interaction catalog; a few labels cropped/unverified, not completed as fact.
+- [S194](sources/S194.md): 9 priorities caption-mapped as attributed heuristics, not standards.
+- [S195](sources/S195.md): 24/36 text-effect labels legible; 8 libraries comment-gated ("TEXT"), none named on screen, not requested. Arabic letter-splitting warning recorded.
+- [S196](sources/S196.md): 10 design tools frame-mapped and researched (Interfaces Skills/tweakcn/interface-design/motion-graphics-skills reach scoped; Dembrandt/oil-ui/Agentation/design-for-ai/OpenDesign know; getdesign.md counts disagree same-day, licence conflict unresolved). Link lists comment-gated ("DESIGN"/"SKILLS"), not requested. Motion pack is 15 skills, not 13 as slide claimed.
+- [S197](sources/S197.md): 12 layouts frame-mapped; left-column labels cropped/unverified.
+- [S198](sources/S198.md): generic skill names (ui-library/brand-kit/deploy) frame-mapped; distribution comment-gated ("CCC"), not requested; no entries created for unnamed gated skills.
+- [S199](sources/S199.md): 42 menu opens frame-mapped; right-edge labels unverified.
+- [S200](sources/S200.md): 8 toggles frame-mapped; caption agency framing vs specimen-board frames noted.
+- [S201](sources/S201.md): AI waiting checklist caption-mapped onto ai-work-status.
+- [S202](sources/S202.md): One Page Love reach (free MCP), SaaS Landing Page reach narrowly, Httpster know ("fresh" false, static since May 2025). No Arabic/RTL filters verified.
+- [S203](sources/S203.md): 7 existing libraries provenance + Bklit UI researched know; guide comment-gated ("MOTION"), not requested.
+- [S204](sources/S204.md): 30/36 button names legible, left column cropped; list comment-gated ("BUTTON"), not requested.
+- [S205](sources/S205.md): AI loaders frame-mapped, board count inferred (~25), outer columns cropped; set comment-gated ("loader"), not requested.
+- [S206](sources/S206.md): 8 chart libraries researched (GridStack/Unovis/COBE reach scoped; rest know; EvilCharts updated). "All open source free" verified for code with basemap/asset/copy-in/pre-1.0 caveats. Links comment-gated ("BREEZE"), not requested. RTL undocumented for most; GridStack full RTL documented, runtime untested.
+- [S207](sources/S207.md): Lucide reach (no RTL mirroring — manual flip list), Typescale/Fontshare updated know (Fontshare no Arabic coverage found).
+- [S208](sources/S208.md): 16 success states frame-mapped 16/16.
+- [S209](sources/S209.md): OrbUI/Bencho/BoardUI provenance, Hover.dev know; Awesmos identity unresolved (no canonical domain/repo found) — no guessed entry. Guide comment-gated ("PROMPTS"), not requested.
+- [S210](sources/S210.md): LottieFiles/Animista/Easings.net researched know; LottieFiles free-tier commercial-creation trap recorded.

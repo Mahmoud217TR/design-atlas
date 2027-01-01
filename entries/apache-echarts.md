@@ -6,8 +6,8 @@ summary: "Framework-agnostic JavaScript chart engine with 20+ chart types and da
 tags: ["resources", "charts", "dashboard", "data-display", "frontend", "vue"]
 aliases: ["echarts.apache.org", "ECharts"]
 status: "researched"
-source_ids: ["S137"]
-updated: "2026-12-25"
+source_ids: ["S137", "S206"]
+updated: "2027-01-01"
 ---
 
 # Apache ECharts
@@ -29,3 +29,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S137](../sources/S137.md). No installation or runtime test was performed; vendor performance figures are untested here.
+
+## January 1 comparison note
+
+[S206](../sources/S206.md) 8-library chart roundup researched 2027-01-01: ECharts remains the Vue default; complements are [GridStack](gridstack.md) (arranging widgets, full RTL) and [Unovis](unovis.md) (component-style Vue charts, CSS-var theming); [COBE](cobe.md) for hero globes; React-only set ([Liveline](liveline.md), [Tremor](tremor.md), [EvilCharts](evilcharts.md), [React Activity Calendar](react-activity-calendar.md)) and heavy [deck.gl](deck-gl.md) are know-it-exists for Vue work. Caption "all eight open source and free" verified for code (MIT/Apache-2.0) with basemap-tile, map-asset, copy-in-maintenance and pre-1.0 caveats.

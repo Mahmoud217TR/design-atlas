@@ -6,8 +6,8 @@ summary: "Typography-scale editor and CSS handoff resource."
 tags: ["resources", "design-tools", "typography"]
 aliases: ["Type Scale tool", "Typescale"]
 status: "mapped"
-source_ids: ["S118"]
-updated: "2026-12-22"
+source_ids: ["S118", "S207"]
+updated: "2027-01-01"
 ---
 
 # Typescale tool
@@ -23,3 +23,7 @@ Use this as a research candidate. Check the selected item’s current documentat
 ## Evidence
 
 [S118](../sources/S118.md). Primary text checks are dated 2026-12-22 where stated.
+
+## Benefit analysis update (2027-01-01)
+
+[S207](../sources/S207.md) caption "pick a ratio, get every heading size plus CSS" is mostly true with a gate: free preset-ratio preview; Pro ($6/mo or $36/yr, Nov 2026 check) gates custom ratios, responsive scales and CSS/variables export — secondary reports conflict on whether basic CSS export is free, treat export as Pro-gated until checked live. **Verdict: know it exists**; free tier enough, do not pay (Syria payment plus trivially replicable math). Arabic needs larger line-height/x-height allowance than the Latin preview shows. Not runtime-tested.

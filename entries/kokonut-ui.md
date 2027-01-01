@@ -6,7 +6,7 @@ summary: "Open-source copy-in React components centred on AI chat and agent inte
 tags: ["resources", "components", "react", "animation", "ai", "chat"]
 aliases: ["kokonutui.com", "Coconut UI"]
 status: "researched"
-source_ids: ["S091", "S137", "S183"]
+source_ids: ["S091", "S137", "S183", "S203"]
 updated: "2027-01-01"
 ---
 
@@ -33,3 +33,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## S183 provenance
 
 Named among six motion UI libraries in [S183](../sources/S183.md) (caption counts, e.g. component totals, are creator claims, not re-verified); duplicate listing, provenance only. The 6th library is comment-gated ("UI") and unnamed.
+
+## January 1 source variation
+
+[S203](../sources/S203.md) (@saad.b.ai) lists this among 8 links to give Claude before building, with the advice to pick one hero moment and keep the rest calm — provenance only, verdict unchanged. Guide comment-gated ("MOTION"), not requested.

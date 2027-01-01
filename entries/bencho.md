@@ -6,7 +6,7 @@ summary: "Interactive React component reference with agent-oriented discovery."
 tags: ["resources", "components", "react", "microinteraction", "ai"]
 aliases: ["bencho.dev"]
 status: "researched"
-source_ids: ["S105", "S129", "S160", "S180"]
+source_ids: ["S105", "S129", "S160", "S180", "S209"]
 updated: "2027-01-01"
 ---
 
@@ -56,3 +56,7 @@ Evidence: [S160](../sources/S160.md).
 ## S180 provenance
 
 Named among 18 anti-slop libraries in [S180](../sources/S180.md); duplicate listing, provenance only. Caption "most open source" is a creator claim; links comment-gated ("LINKS"), not requested.
+
+## January 1 source variation
+
+[S209](../sources/S209.md) (@dailywebdesign by @suraj.dsgn, "Best UI Resources for Modern Interfaces") lists this (interface inspiration) — provenance only, verdict unchanged. MVP guide comment-gated ("PROMPTS"), not requested.

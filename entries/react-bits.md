@@ -6,7 +6,7 @@ summary: "Customizable animated React components and backgrounds with source var
 tags: ["resources", "react", "components", "animation"]
 aliases: []
 status: "researched"
-source_ids: ["S038", "S117", "S137", "S141", "S148", "S170"]
+source_ids: ["S038", "S117", "S137", "S141", "S148", "S170", "S203"]
 updated: "2027-01-01"
 ---
 
@@ -29,3 +29,7 @@ Also named in [S137](../sources/S137.md) (frame-confirmed with domain) and [S141
 ## S170 provenance
 
 @cindiezhu's stack ([S170](../sources/S170.md)) finishes with free GitHub effects — tilting cards and 3D moving backgrounds — frame shows the react-bits repo (owner cropped). Provenance; verdict unchanged. Guide comment-gated, not requested.
+
+## January 1 source variation
+
+[S203](../sources/S203.md) (@saad.b.ai) lists this among 8 links to give Claude before building, with the advice to pick one hero moment and keep the rest calm — provenance only, verdict unchanged. Guide comment-gated ("MOTION"), not requested.

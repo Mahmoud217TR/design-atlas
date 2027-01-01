@@ -6,8 +6,8 @@ summary: "Indian Type Foundry font catalog with separate open and proprietary fr
 tags: ["resources", "typography", "design-tools"]
 aliases: ["Fontshare.com"]
 status: "researched"
-source_ids: ["S124"]
-updated: "2026-12-24"
+source_ids: ["S124", "S207"]
+updated: "2027-01-01"
 ---
 
 # Fontshare
@@ -29,3 +29,7 @@ Choose the family after checking actual language coverage (especially Arabic), w
 ## Evidence
 
 [S124](../sources/S124.md). No complete audiovisual review or runtime test was performed.
+
+## Benefit analysis update (2027-01-01)
+
+[S207](../sources/S207.md) caption "Satoshi free for personal and commercial use" is true but incomplete: Satoshi is ITF Free Font License (closed-source), not OFL — commercial use worldwide and self-hosting OK, but no modify/subset/convert/redistribute or sharing files with clients/contractors. Catalog ~100 families split ITF-FFL vs SIL OFL; check per family. **Arabic coverage: none found** — Fontshare is Latin-focused, Satoshi is Latin-only; do not plan Arabic type from Fontshare, pair with an OFL Arabic face from elsewhere. **Verdict: know it exists** (Latin display/UI shelf for English surfaces).

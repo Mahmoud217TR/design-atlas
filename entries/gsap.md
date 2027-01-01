@@ -6,7 +6,7 @@ summary: "Scroll and timeline animation library; official skills cover ScrollTri
 tags: ["resources", "animation", "scroll", "ai"]
 aliases: ["greensock/gsap-skills", "ScrollTrigger"]
 status: "researched"
-source_ids: ["S038", "S110", "S139", "S148", "S159", "S167", "S179"]
+source_ids: ["S038", "S110", "S139", "S148", "S159", "S167", "S179", "S203"]
 updated: "2027-01-01"
 ---
 # GSAP
@@ -46,3 +46,7 @@ Evidence: [S167](../sources/S167.md).
 ## S179 provenance
 
 Named among five animation skills in [S179](../sources/S179.md); duplicate listing, provenance only.
+
+## January 1 source variation
+
+[S203](../sources/S203.md) (@saad.b.ai) lists this among 8 links to give Claude before building, with the advice to pick one hero moment and keep the rest calm — provenance only, verdict unchanged. Guide comment-gated ("MOTION"), not requested.

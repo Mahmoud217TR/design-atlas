@@ -6,7 +6,7 @@ summary: "Motion animation library plus official AI Kit; free skill/MCP reach sc
 tags: ["resources", "animation"]
 aliases: []
 status: "researched"
-source_ids: ["S038", "S113", "S139", "S179"]
+source_ids: ["S038", "S113", "S139", "S179", "S203"]
 updated: "2027-01-01"
 ---
 
@@ -44,3 +44,7 @@ Researched at primary sources 2027-01-01. Caption pitches motion.dev/docs/ai-kit
 - **Verdict: reach for it, scoped, free tier only.** Install the free skill + docs MCP when a project actually uses Motion/`motion-v` or needs CSS `linear()` springs (which need no library). Motion+ ($399) is noise at Marlo's budget.
 - **What it adds:** current-docs grounding so agents stop inventing Motion APIs; complements [Emil Kowalski resources](emil-kowalski-resources.md) (judgement) and [GSAP](gsap.md) skills (GSAP mechanics) rather than replacing them.
 - **Costs/risks:** premium examples are gated; Vue support is via motion-v, check parity before committing a Vue project. Arabic/RTL guidance undocumented — keep atlas RTL rules authoritative.
+
+## January 1 source variation
+
+[S203](../sources/S203.md) (@saad.b.ai) lists this among 8 links to give Claude before building, with the advice to pick one hero moment and keep the rest calm — provenance only, verdict unchanged. Guide comment-gated ("MOTION"), not requested.

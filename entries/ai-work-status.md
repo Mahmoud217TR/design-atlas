@@ -6,8 +6,8 @@ summary: "Indicate active generation while leaving progress claims grounded in r
 tags: ["ai", "loading", "feedback", "animation"]
 aliases: ["thinking shimmer", "image generating"]
 status: "mapped"
-source_ids: ["S088"]
-updated: "2026-12-20"
+source_ids: ["S088", "S201"]
+updated: "2027-01-01"
 ---
 
 # AI work status
@@ -29,3 +29,7 @@ The adaptation advice is a handoff for future work, not recovered source code. N
 ## Related
 
 [Submission pending state](submission-pending-state.md), [Geometry matched skeleton](geometry-matched-skeleton.md).
+
+## AI waiting checklist (S201)
+
+Caption-mapped from @uirazzak ([S201](../sources/S201.md)): a spinner says "wait", good AI design says why — Thinking: show elapsed time; Web search: count sources; Tool use: name the app; Task plan: show current step; Listening: move with the voice; Image making: let the picture come into focus; Code writing: show lines added; Stop button: always give a way out. All values must be real state, never invented progress or fake reasoning; pair with [Loader patterns](loader-patterns.md) and a reduced-motion static status. Arabic status text stays whole-phrase.

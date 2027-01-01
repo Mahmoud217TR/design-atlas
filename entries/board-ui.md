@@ -6,8 +6,8 @@ summary: "React design-system reference for dashboards, charts and agent interfa
 tags: ["resources", "components", "react", "design-systems", "dashboard", "charts", "ai"]
 aliases: ["boardui.com", "Board UI"]
 status: "researched"
-source_ids: ["S105", "S129"]
-updated: "2026-12-25"
+source_ids: ["S105", "S129", "S209"]
+updated: "2027-01-01"
 ---
 
 # BoardUI
@@ -46,3 +46,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 Caption recommends it as a dashboard resource and mentions free and Pro access. Existing BoardUI entry already records the React dashboard focus, so no duplicate entry or hard-coded counts.
 
 Evidence: [S129](../sources/S129.md). No new runtime verification is claimed.
+
+## January 1 source variation
+
+[S209](../sources/S209.md) (@dailywebdesign by @suraj.dsgn, "Best UI Resources for Modern Interfaces") lists this (React design system for finance; slide claims 105 components incl. 19 charts, Canvas early access, Pro — small-print claims unverified) — provenance only, verdict unchanged. MVP guide comment-gated ("PROMPTS"), not requested.

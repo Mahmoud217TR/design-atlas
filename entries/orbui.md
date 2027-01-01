@@ -6,8 +6,8 @@ summary: "Animated React components for AI/voice/agent interfaces — chat, stre
 tags: ["resources", "components", "animation", "react", "ai", "chat"]
 aliases: ["orbui.dev"]
 status: "researched"
-source_ids: ["S160"]
-updated: "2026-12-25"
+source_ids: ["S160", "S209"]
+updated: "2027-01-01"
 ---
 
 # OrbUI
@@ -33,3 +33,7 @@ Checked 2026-12-25 against primary sources. Judged on what it adds and its benef
 ## Evidence
 
 [S160](../sources/S160.md). No installation or runtime test was performed.
+
+## January 1 source variation
+
+[S209](../sources/S209.md) (@dailywebdesign by @suraj.dsgn, "Best UI Resources for Modern Interfaces") lists this (Animated UI library for AI products) — provenance only, verdict unchanged. MVP guide comment-gated ("PROMPTS"), not requested.

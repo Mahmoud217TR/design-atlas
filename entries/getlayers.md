@@ -6,7 +6,7 @@ summary: "Cinematic templates, sections, 3D scenes, backgrounds and gradients as
 tags: ["resources", "3d", "animation", "ai", "design-tools"]
 aliases: []
 status: "researched"
-source_ids: ["S018", "S128", "S133", "S155", "S156", "S173"]
+source_ids: ["S018", "S128", "S133", "S155", "S156", "S173", "S192"]
 updated: "2027-01-01"
 ---
 
@@ -64,3 +64,7 @@ Evidence: [S155](../sources/S155.md), [S156](../sources/S156.md). Yearly prices 
 ## December 31 sections effects (S173)
 
 @thedzianis lists nine named effects from the GetLayers sections library ([S173](../sources/S173.md)): rope physics, brush-stroke wipe, torn-paper transition, magnifier lens, instanced meshes, spring accordion, curved marquee, pendulum physics, cursor steering. Catalogued as patterns: [Rope and pendulum physics](rope-pendulum-physics.md), [Brush-stroke wipe](brush-stroke-wipe.md), [Torn-paper transition](torn-paper-transition.md), [Magnifier lens](magnifier-lens.md), [Instanced mesh field](instanced-mesh-field.md), [Spring accordion](spring-accordion.md), [Cursor steering](cursor-steering.md), curved variant on [Marquee rows](marquee-rows.md). Section links comment-gated ("SITES"), not requested; whether each effect is free or premium tier unverified. Verdict unchanged: reach free shelf, know paid.
+
+## January 1 source variation
+
+[S192](../sources/S192.md) (@textura.eu) lists GetLayers fourth after Email Inspire/Coverjunkie/Design Systems Repo, claiming 65 templates with rebuild prompts — count is a dated vendor/creator claim and churns (77 verified 2026-12-25); verdict unchanged: reach free shelf, know paid, transform-don't-ship. Links comment-gated ("REFS"), not requested.
